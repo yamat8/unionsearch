@@ -156,6 +156,21 @@ def artist_overlap(sa, da):
     return False
 
 
+def same_artist_ok(sa, da):
+    """別タイトル一覧用の厳しめの判定: 名前全体が一致するものだけ。"""
+    core = norm(strip_brackets(core_artist(sa)))
+    if not core:
+        return False
+    segs = {norm(strip_brackets(x)) for x in re.split(r"\s*(?:/|&|,|\+|\band\b|\bwith\b)\s*", da, flags=re.I)}
+    if core in segs or tight(core) in {s.replace(" ", "") for s in segs}:
+        return True
+    if any(is_cjk(c) for c in core):
+        return core.replace(" ", "") in tight(da)
+    if len(core.split()) >= 2:
+        return re.search(r"(^| )" + re.escape(core) + r"( |$)", norm(strip_brackets(da))) is not None
+    return False
+
+
 def is_va(a):
     return norm(a) in VA_NAMES or not norm(a)
 
@@ -164,6 +179,22 @@ def split_artist(a):
     parts = re.split(r"\s+(?:\+|&|/|with|feat\.?|featuring|and|und|et|y|e)\s+|\s*,\s*|\s*/\s*", a,
                      flags=re.I)
     return [p.strip() for p in parts if p.strip()]
+
+
+ENSEMBLE_TAIL = re.compile(
+    r"(\s+(big band|band|trio|quartet|quartett|quintet|quintett|sextet|septet|octet|seven|"
+    r"group|groupe|orchestra|orchestre|ensemble|unit|cie|company))+$", re.I)
+
+
+def core_artist(a):
+    """先頭のアーティストから末尾の編成名 (Trio, Big Band 等) を外したもの。"""
+    comps = split_artist(a)
+    first = comps[0] if comps else a
+    return ENSEMBLE_TAIL.sub("", first).strip() or first
+
+
+def self_titled(t):
+    return norm(t["title"]) == norm(t["artist"]) or norm(t["title"]) == norm(core_artist(t["artist"]))
 
 
 # ---------------------------------------------------------------- 取得
@@ -317,7 +348,8 @@ def judge(item, cand, va=False):
     dfull = du_title_variants(cand["title"])
     if sfull & dfull:
         return "確実"
-    if va:
+    if va or self_titled(item):
+        # セルフタイトル作品は部分一致だと別作品を拾いやすい
         return None
     st = {x.replace(" ", "") for x in sfull | sparts}
     dt = {x.replace(" ", "") for x in dfull}
@@ -394,6 +426,11 @@ def main():
                     if len(q2) >= 4:
                         used_q = q2
                         count, items = du.page(q2)
+            if count == 0:
+                q3 = query_text(core_artist(a))
+                if len(q3) >= 4 and q3 not in (q, used_q):
+                    used_q = q3
+                    count, items = du.page(q3)
             if 0 < count <= ARTIST_MAX_PAGES * DU_PAGE and count > len(items):
                 count, items = du.all(used_q, ARTIST_MAX_PAGES)
         return a, used_q, count, items
@@ -427,30 +464,37 @@ def main():
     # 4) タイトル検索 (未一致のもの / V.A.)
     todo = [t for t in named if (norm(t["artist"]), norm(t["title"])) not in matches] + va
 
-    def title_query(t):
+    def title_queries(t):
+        """短いタイトルは「タイトル + アーティスト」を先に、だめならタイトルだけで。"""
         q = query_text(strip_brackets(t["title"])) or query_text(t["title"])
-        if not is_va(t["artist"]):
-            toks = q.split()
-            if len(toks) < 2 or len(q) < 8:
-                at = sorted(artist_tokens(query_text(t["artist"])), key=len, reverse=True)
-                if at:
-                    q = f"{q} {at[0]}"
-        return q
+        if not q:
+            return []
+        if is_va(t["artist"]):
+            return [q]
+        if len(q.split()) < 2 or len(q) < 8:
+            core = query_text(core_artist(t["artist"]))
+            qs = [f"{q} {core}"] if core else []
+            return qs + ([q] if len(q) >= 4 else [])
+        return [q]
 
     def do_title(t):
-        q = title_query(t)
-        if not q:
-            return t, q, 0, []
-        count, items = du.all(q, TITLE_MAX_PAGES)
-        return t, q, count, items
+        va_ = is_va(t["artist"])
+        found = []
+        for q in title_queries(t):
+            count, items = du.all(q, TITLE_MAX_PAGES)
+            for cand in items:
+                conf = judge(t, cand, va=va_)
+                if conf:
+                    found.append((conf, cand))
+            if found:
+                break
+        return t, found
 
     t0 = time.time()
     with cf.ThreadPoolExecutor(args.workers) as ex:
-        for i, (t, q, count, items) in enumerate(ex.map(do_title, todo), 1):
-            for cand in items:
-                conf = judge(t, cand, va=is_va(t["artist"]))
-                if conf:
-                    add(t, conf, cand, "title")
+        for i, (t, found) in enumerate(ex.map(do_title, todo), 1):
+            for conf, cand in found:
+                add(t, conf, cand, "title")
             if i % 100 == 0 or i == len(todo):
                 print(f"title {i}/{len(todo)} net={du.n_net} {time.time() - t0:.0f}s", flush=True)
 
@@ -478,7 +522,7 @@ def main():
             continue
         for c in r["items"]:
             code = c["url"].rstrip("/").split("/")[-1]
-            if code in matched_codes or not artist_overlap(a, c["artist"]):
+            if code in matched_codes or not same_artist_ok(a, c["artist"]):
                 continue
             same.setdefault(code, {"list_artist": a, **c})
     fields = ["c", "a", "t", "sp", "da", "dt", "p", "n", "g", "lb", "co", "fm", "cat", "y", "ge", "u", "new", "va"]

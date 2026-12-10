@@ -16,6 +16,7 @@ OUTDIR に以下を書き出す:
 import argparse
 import concurrent.futures as cf
 import csv
+import difflib
 import hashlib
 import json
 import os
@@ -40,12 +41,6 @@ TITLE_MAX_PAGES = 3
 
 VA_NAMES = {"va", "v a", "various", "various artists", "unknown artist", "unknown",
             "omnibus", "オムニバス"}
-STOP = {"the", "and", "with", "von", "und", "des", "der", "die", "das", "les", "los",
-        "las", "del", "della", "de", "di", "da", "du", "la", "le", "el", "il", "et",
-        "of", "for", "feat", "featuring", "trio", "quartet", "quartett", "quintet",
-        "ensemble", "orchestra", "group", "band", "duo", "sextet", "septet", "octet",
-        "big", "new", "music", "musique", "orchestre", "his", "her", "their", "y", "e"}
-
 TITLE_STOP = {"the", "and", "of", "de", "des", "du", "la", "le", "les", "el", "los", "las",
               "del", "della", "di", "da", "der", "die", "das", "und", "et", "for", "von",
               "vol", "no", "part", "with", "from", "music", "musique", "musik"}
@@ -130,45 +125,64 @@ def du_title_variants(t):
     return full
 
 
-def artist_tokens(a):
-    toks = set()
-    for w in norm(a).split():
-        if any(is_cjk(c) for c in w):
-            toks.add(w)
-        elif len(w) >= 3 and w not in STOP:
-            toks.add(w)
-    return toks
+def _split_names(p):
+    segs = set()
+    for x in re.split(r"\s*(?:/|&|,|\+|\band\b|\bwith\b|\bfeat\.?)\s*", p, flags=re.I):
+        n = norm(strip_brackets(x))
+        if n:
+            segs.add(n)
+            stripped = ENSEMBLE_TAIL.sub("", n).strip()
+            if stripped:
+                segs.add(stripped)
+    return segs
 
 
-def artist_overlap(sa, da):
-    """sheyeye のアーティストと diskunion のアーティストが同一らしいか。"""
-    st = artist_tokens(sa)
-    dn = norm(da)
-    dt = set(dn.split())
-    if not st:
-        return tight(sa) and tight(sa) in tight(da)
-    for w in st:
-        if any(is_cjk(c) for c in w):
-            if w in tight(da):
+def _segments(da):
+    """diskunion のアーティスト表記を名前ごとに分ける。
+    (本体の名前, 括弧内の名前) を返す。括弧内は「(GER)」「(TRAX)」のような注記も多い。"""
+    main = _split_names(da) | _split_names(strip_brackets(da))
+    inner = set()
+    for p in re.findall(r"[\(\[（]([^\)\]）]+)[\)\]）]", da):
+        inner |= _split_names(p)
+    return main, inner - main
+
+
+def _components(sa):
+    comps = {sa, core_artist(sa)}
+    for c in split_artist(sa):
+        comps.add(c)
+        comps.add(ENSEMBLE_TAIL.sub("", c).strip())
+    return {n for n in (norm(strip_brackets(c)) for c in comps) if n}
+
+
+def artist_match(sa, da, fuzzy=True):
+    """リストのアーティストと diskunion のアーティストが同一人物/グループらしいか。
+    名前ごとに、完全一致・語順どおりの包含 (2語以上)・20文字での途中切れを見る。
+    fuzzy=True なら軽い綴り違い (類似度0.8以上) も認める (タイトルも一致するとき用)。"""
+    main, inner = _segments(da)
+    tda = tight(da)
+    truncated = len(strip_brackets(da.split(" / ")[0]).strip()) in (19, 20, 21)
+    for c in _components(sa):
+        tc = c.replace(" ", "")
+        if any(is_cjk(ch) for ch in c):
+            if len(tc) >= 2 and tc in tda:
                 return True
-        elif w in dt:
-            return True
+            continue
+        # 括弧内の名前は2語以上の名前のときだけ照合する
+        for s in main | (inner if len(c.split()) >= 2 else set()):
+            if c == s or tc == s.replace(" ", ""):
+                return True
+            if len(c.split()) >= 2 and re.search(r"(^| )" + re.escape(c) + r"( |$)", s):
+                return True
+            if truncated and len(s) >= 8 and c.startswith(s):
+                return True
+            if fuzzy and len(c) >= 6 and len(s) >= 6 and difflib.SequenceMatcher(None, c, s).ratio() >= 0.8:
+                return True
     return False
 
 
 def same_artist_ok(sa, da):
-    """別タイトル一覧用の厳しめの判定: 名前全体が一致するものだけ。"""
-    core = norm(strip_brackets(core_artist(sa)))
-    if not core:
-        return False
-    segs = {norm(strip_brackets(x)) for x in re.split(r"\s*(?:/|&|,|\+|\band\b|\bwith\b)\s*", da, flags=re.I)}
-    if core in segs or tight(core) in {s.replace(" ", "") for s in segs}:
-        return True
-    if any(is_cjk(c) for c in core):
-        return core.replace(" ", "") in tight(da)
-    if len(core.split()) >= 2:
-        return re.search(r"(^| )" + re.escape(core) + r"( |$)", norm(strip_brackets(da))) is not None
-    return False
+    return artist_match(sa, da, fuzzy=False)
 
 
 def is_va(a):
@@ -342,7 +356,7 @@ def judge(item, cand, va=False):
         if not re.search(r"\bv\s*a\b|various|omnibus|オムニバス|compilation", norm(cand["artist"]) + " "
                          + cand["artist"].lower()):
             return None
-    elif not artist_overlap(item["artist"], cand["artist"]):
+    elif not artist_match(item["artist"], cand["artist"]):
         return None
     sfull, sparts = title_variants(item["title"])
     dfull = du_title_variants(cand["title"])

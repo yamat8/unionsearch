@@ -1,0 +1,80 @@
+name: sheyeye-union-search
+
+# sheyeye のリストを毎日 diskunion の「レコード・中古在庫あり」で検索し、
+# 新しく出た盤・在庫が増えた盤を ntfy に通知する。月に一度 sheyeye の新入荷をリストに足す。
+on:
+  schedule:
+    # 13:00 JST を目安に起動。GitHub の定時実行は遅れたり飛んだりするので何度か起動をかけ、
+    # その日すでに実行済みならすぐ終える。
+    - cron: "3 4 * * *"    # JST 13:03
+    - cron: "33 4 * * *"   # JST 13:33
+    - cron: "17 5 * * *"   # JST 14:17
+    - cron: "47 6 * * *"   # JST 15:47
+    - cron: "17 9 * * *"   # JST 18:17
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "今日すでに実行済みでも実行する"
+        type: boolean
+        default: false
+      update_list:
+        description: "sheyeye リストの更新 (auto は月に一度)"
+        type: choice
+        options: ["auto", "yes", "no"]
+        default: "auto"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: union-sheyeye
+  cancel-in-progress: false
+
+jobs:
+  search:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Already ran today?
+        id: check
+        run: |
+          git pull --ff-only origin "${GITHUB_REF_NAME}" || true
+          today=$(TZ=Asia/Tokyo date +%F)
+          last=$(python3 -c "import json; print(json.load(open('union/state.json')).get('last_run', ''))")
+          if [ "$last" = "$today" ] && [ "${{ inputs.force }}" != "true" ]; then
+            echo "already ran on $today"
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/setup-python@v5
+        if: steps.check.outputs.skip != 'true'
+        with:
+          python-version: "3.12"
+      - if: steps.check.outputs.skip != 'true'
+        run: pip install requests beautifulsoup4
+      - name: Search
+        if: steps.check.outputs.skip != 'true'
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: >-
+          python sheyeye_union_search.py daily --dir union --workers 4
+          --update-list "${{ inputs.update_list || 'auto' }}"
+          ${{ inputs.force && '--force' || '' }}
+      - name: Commit results
+        if: steps.check.outputs.skip != 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add union
+          git diff --staged --quiet && echo "no change" && exit 0
+          git commit -m "update union search"
+          for i in 1 2 3; do
+            git push && exit 0
+            echo "push rejected, syncing..."
+            git pull --rebase -X theirs origin "${GITHUB_REF_NAME}"
+          done
+          git push

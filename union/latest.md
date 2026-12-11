@@ -1,0 +1,35 @@
+# sheyeye × diskunion 新着の履歴
+
+最終実行: 2026-12-10（毎日13時ごろ）。いま販売中 101点 → [一覧](matches.md)
+
+
+## 2026-12-10
+
+- **V.A.** / Gabon Chantres Du Quotidien / Chantres De L'Epopee — [GABON CHANTRES DU QUOTIDIEN / CHANTRES DE L'EPOPEE](https://diskunion.net/used/detail/1007860114) 盤質B+ ¥3,850より 在庫1点（新規）
+- **V.A.** / Ossiach Live — [OSSIACH LIVE](https://diskunion.net/used/detail/1002604106) 盤質B ¥3,850より 在庫1点（新規）
+- **Billy Green** / Stone — [STONE](https://diskunion.net/used/detail/1001214264) 盤質S ¥3,550より 在庫1点（新規）
+- **V.A.** / New Music For Electronic And Recorded Media — [NEW MUSIC FOR ELECTRONIC AND RECORDED MEDIA](https://diskunion.net/used/detail/1008888321) 盤質B+ ¥3,850より 在庫1点（新規）
+- **Anode/Cathode** / Punkanachrock — [Punkanachrock (7"*2) / Punkanachrock (7"×2)](https://diskunion.net/used/detail/1008815318) 盤質B ¥3,250より 在庫1点（新規）
+- **Grattons-Labeur** / Le Bal Des Sorciers — [LE BAL DES SORCIERS](https://diskunion.net/used/detail/1006931581) 盤質B ¥12,350より 在庫1点（新規）
+- **V.A.** / トンコリ - 滅びの五弦琴 - — [トンコリ 滅びの五弦琴](https://diskunion.net/used/detail/1006528274) 盤質B ¥16,850より 在庫1点（新規）
+- **Robin Taylor** / Essay — [ESSAY](https://diskunion.net/used/detail/1007988764) 盤質B ¥3,850より 在庫1点（新規）
+- **V.A.** / Welcome To Dreamland — [WELCOME TO DREAMLAND](https://diskunion.net/used/detail/1003063153) 盤質B ¥4,650より 在庫1点（新規）
+- **Anima** / Anima — [ANIMA](https://diskunion.net/used/detail/1005243168) 盤質B+ ¥32,850より 在庫1点（新規）
+- **Heiner Goebbels + Alfred Harth** / Der Durchdrungene Mensch / Indianer Fur Morgen — [DER DURCHDRUNGENE MENSCH / INDIANER FUR MORGEN](https://diskunion.net/used/detail/1009295946) 盤質B ¥3,450より 在庫1点（新規）
+- **Between** / Contemplation — [CONTEMPLATION](https://diskunion.net/used/detail/1005335586) 盤質B+ ¥4,650より 在庫1点（新規）
+- **Orquesta De Las Nubes** / Manual Del Usario ("Owner's Manual") — [MANUAL DEL USARIO](https://diskunion.net/used/detail/1007602749) 盤質B ¥14,850より 在庫1点（新規）
+- **Carl Orff + Gunild Keetman** / Street Song (Gassenhauer) — [STREET SONG "GASSENHAUER"](https://diskunion.net/used/detail/1008128082) 盤質B ¥1,100より 在庫1点（新規）
+- **Andre Jaume Quartet + Groupe Tavagna** / :Incontru — [:INCONTRU](https://diskunion.net/used/detail/1008279786) 盤質B ¥4,150より 在庫1点（新規）
+- **V.A.** / Thailande — [THAILANDE](https://diskunion.net/used/detail/1006287200) 盤質B+ ¥1,500より 在庫1点（新規）
+- **L'atelier Populaire De Chanson** / Grain De Pave — [GRAIN DE PAVE](https://diskunion.net/used/detail/1009258277) 盤質B ¥15,850より 在庫1点（新規）
+- **Byard Lancaster + Keno Speller** / Exactement Volume 1 — [EXACTEMENT (2LP)](https://diskunion.net/used/detail/1009247184) 盤質S ¥6,850より 在庫1点（新規・要確認）
+- **Roland Becker** / Fallaen — [FALLAEN](https://diskunion.net/used/detail/1006114777) 盤質B ¥1,500より 在庫1点（新規）
+- **V.A.** / Jamiila - Songs From A Somali City — [JAMIILA SONGS FROM A SOMALI CITY](https://diskunion.net/used/detail/1003181908) 盤質B ¥14,850より 在庫1点（新規）
+- **Bernt Rosengren Big Band** / First Moves — [FIRST MOVES](https://diskunion.net/used/detail/1002916459) 盤質B ¥3,850より 在庫1点（新規）
+- **Jordi Sabates** / Ocells Del Mes Enlla — [OCELLS DEL MES ENLLA](https://diskunion.net/used/detail/1007339544) 盤質B ¥12,850より 在庫1点（新規）
+- **Bernt Rosengren** / Notes From Underground — [NOTES FROM UNDERGROUND](https://diskunion.net/used/detail/1007734866) 盤質B ¥26,000より 在庫1点（新規）
+- **Max Eastley / Steve Beresford / Paul Burwell / David Toop** / Whirled Music — [WHIRLED MUSIC](https://diskunion.net/used/detail/1008698358) 盤質B ¥12,850より 在庫2点（新規）
+- **Mauro Pagani** / Mauro Pagani — [MAURO PAGANI](https://diskunion.net/used/detail/1009253116) 盤質B ¥1,700より 在庫2点（新規）
+- **Tom Phillips + Gavin Bryars + Fred Orton** / Irma — [IRMA](https://diskunion.net/used/detail/1005270748) 盤質B+ ¥7,250より 在庫1点（新規）
+- **Aksak Maboul** / Un peu de l'ame des bandits — [UN PEU DE L'AME DES BANDITS](https://diskunion.net/used/detail/1002655942) 盤質B ¥9,850より 在庫3点（新規）
+- **Musica Elettronica Viva** / Leave The City — [LEAVE THE CITY](https://diskunion.net/used/detail/1005125270) 盤質B+ ¥13,850より 在庫1点（新規）

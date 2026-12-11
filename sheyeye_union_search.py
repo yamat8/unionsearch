@@ -1,17 +1,22 @@
-"""sheyeye の新入荷リスト全件を diskunion の「レコード・中古在庫あり」で検索する。
+"""sheyeye の新入荷リストを diskunion の「レコード・中古在庫あり」で検索する。
 
-使い方:
-    python sheyeye_union_search.py OUTDIR [--cache DIR] [--prev prev_ids.json] [--workers 4]
+毎日の自動実行 (GitHub Actions から):
+    python sheyeye_union_search.py daily --dir union
 
-OUTDIR に以下を書き出す:
-    sheyeye_list.json   sheyeye から取得した全商品 (pid, artist, title)
-    matches.json        リストのタイトルと一致した diskunion 中古レコード
-    matches.csv         同上 (CSV)
-    same_artist.csv     同じアーティストの別タイトルの中古レコード
-    summary.json        件数など
+    union/sheyeye_list.json  検索するリスト (月に一度 sheyeye の新入荷を足す)
+    union/state.json         これまでに見つけた diskunion 中古盤と在庫数、新着の履歴
+    union/latest.md          新着の履歴 (GitHub 上でそのまま読める)
+    union/matches.md         いま販売中の一致盤の一覧
+    union/matches.csv        同上 (CSV)
+    union/matches.json       同上 (JSON)
+    union/same_artist.csv    同じアーティストの別タイトルの中古盤
+    union/summary.json       件数など
 
---prev に前回の diskunion 商品ID一覧 (JSON 配列) を渡すと、
-今回はじめて見つかったものに new=true が付き、消えたものが summary に入る。
+    新しく見つかった盤や在庫が増えた盤があれば ntfy (環境変数 NTFY_TOPIC) に通知する。
+    その日すでに実行済みなら何もしない (--force で再実行)。
+
+手動で一度だけ検索する:
+    python sheyeye_union_search.py search OUTDIR [--cache DIR] [--prev prev_ids.json] [--sheyeye-json FILE]
 """
 import argparse
 import concurrent.futures as cf
@@ -320,9 +325,13 @@ class DU_Search:
         self.cache_dir = cache_dir
         os.makedirs(cache_dir, exist_ok=True)
         self.n_net = 0
+        self.failed = 0
+        self.keys = set()
 
     def page(self, kw, pageno=1):
         key = hashlib.sha1(f"{kw}\t{pageno}".encode()).hexdigest()
+        with _lock:
+            self.keys.add(key)
         path = os.path.join(self.cache_dir, key + ".json")
         if os.path.exists(path):
             with open(path, encoding="utf-8") as f:
@@ -334,7 +343,13 @@ class DU_Search:
                   "base_search[disp_number]": str(DU_PAGE)}
         if pageno > 1:
             params["pageno"] = str(pageno)
-        count, items = parse_du(get(DU_SEARCH, params))
+        try:
+            count, items = parse_du(get(DU_SEARCH, params))
+        except Exception as e:  # noqa: BLE001
+            with _lock:
+                self.failed += 1
+            print(f"  FAILED {kw!r} p{pageno}: {e}", flush=True)
+            return 0, []
         with _lock:
             self.n_net += 1
         with open(path, "w", encoding="utf-8") as f:
@@ -389,32 +404,48 @@ def judge(item, cand, va=False):
     return None
 
 
-def main():
-    ap = argparse.ArgumentParser()
-    ap.add_argument("outdir")
-    ap.add_argument("--cache", default=None)
-    ap.add_argument("--prev", default=None)
-    ap.add_argument("--workers", type=int, default=4)
-    ap.add_argument("--sheyeye-json", default=None, help="取得済みの sheyeye リストを使う")
-    args = ap.parse_args()
-    os.makedirs(args.outdir, exist_ok=True)
-    du = DU_Search(args.cache or os.path.join(args.outdir, "cache"))
+def parse_list_text(txt):
+    txt = re.sub(r"\s+", " ", txt.replace("‎", "")).strip()
+    m = re.match(r"^(.*?)\s+:\s+(.*)$", txt) or re.match(r"^([^:]{2,}?):\s+(.*)$", txt)
+    a, t = (m.group(1).strip(), m.group(2).strip()) if m else ("", txt)
+    return {"artist": a, "title": t, "text": txt}
 
-    # 1) sheyeye リスト
-    if args.sheyeye_json:
-        with open(args.sheyeye_json, encoding="utf-8") as f:
-            raw = json.load(f)
-        lst = []
-        for x in raw:
-            txt = re.sub(r"\s+", " ", x["text"].replace("‎", "")).strip()
-            m = re.match(r"^(.*?)\s+:\s+(.*)$", txt) or re.match(r"^([^:]{2,}?):\s+(.*)$", txt)
-            a, t = (m.group(1).strip(), m.group(2).strip()) if m else ("", txt)
-            lst.append({"pid": x["pid"], "artist": a, "title": t, "text": txt})
-    else:
-        lst = fetch_sheyeye()
-    with open(os.path.join(args.outdir, "sheyeye_list.json"), "w", encoding="utf-8") as f:
-        json.dump(lst, f, ensure_ascii=False, indent=0)
-    # 同じ (artist, title) はまとめる
+
+def load_list(path):
+    with open(path, encoding="utf-8") as f:
+        raw = json.load(f)
+    return [{"pid": x["pid"], **parse_list_text(x["text"])} for x in raw]
+
+
+def update_list(lst, max_pages=50):
+    """sheyeye の新入荷を新しい順に読み、リストに無い商品を先頭に足す。
+    1ページ (20点) 丸ごと既知になったところで止める。"""
+    known = {x["pid"] for x in lst}
+    added, page = [], 1
+    while page <= max_pages:
+        url = SHEYEYE_LIST + (f"&page={page}" if page > 1 else "")
+        html = get(url, encoding="euc-jp")
+        soup = BeautifulSoup(html, "html.parser")
+        found = {}
+        for a in soup.select('a[href*="pid="]'):
+            m = re.search(r"[?&]pid=(\d+)", a.get("href", ""))
+            txt = a.get_text(" ", strip=True)
+            if m and txt and len(txt) > len(found.get(m.group(1), "")):
+                found[m.group(1)] = txt
+        fresh = [(pid, txt) for pid, txt in found.items() if pid not in known]
+        for pid, txt in fresh:
+            known.add(pid)
+            added.append({"pid": pid, **parse_list_text(txt)})
+        print(f"sheyeye page {page}: {len(found)} items, {len(fresh)} new", flush=True)
+        if not found or not fresh:
+            break
+        page += 1
+        time.sleep(1.0)
+    return added + lst
+
+
+def run_search(lst, du, workers):
+    """リスト全体を検索して (rows, same, info) を返す。"""
     uniq = {}
     for x in lst:
         k = (norm(x["artist"]), norm(x["title"]))
@@ -422,9 +453,9 @@ def main():
     titles = list(uniq.values())
     named = [t for t in titles if not is_va(t["artist"])]
     va = [t for t in titles if is_va(t["artist"])]
-    print(f"sheyeye: {len(lst)} items, {len(titles)} titles ({len(named)} named, {len(va)} V.A.)", flush=True)
+    print(f"list: {len(lst)} items, {len(titles)} titles ({len(named)} named, {len(va)} V.A.)", flush=True)
 
-    # 2) アーティスト検索
+    # 1) アーティスト検索
     artists = sorted({t["artist"] for t in named})
     art_res = {}
 
@@ -450,15 +481,16 @@ def main():
         return a, used_q, count, items
 
     t0 = time.time()
-    with cf.ThreadPoolExecutor(args.workers) as ex:
+    with cf.ThreadPoolExecutor(workers) as ex:
         for i, (a, q, count, items) in enumerate(ex.map(do_artist, artists), 1):
             art_res[a] = {"q": q, "count": count, "items": items,
                           "broad": count > ARTIST_MAX_PAGES * DU_PAGE}
-            if i % 50 == 0 or i == len(artists):
-                print(f"artist {i}/{len(artists)} net={du.n_net} {time.time() - t0:.0f}s", flush=True)
+            if i % 200 == 0 or i == len(artists):
+                print(f"artist {i}/{len(artists)} net={du.n_net} failed={du.failed} {time.time() - t0:.0f}s",
+                      flush=True)
 
-    # 3) 照合 (アーティスト検索結果)
-    matches = {}  # (title key) -> list of (conf, cand)
+    # 2) 照合 (アーティスト検索結果)
+    matches = {}
 
     def add(t, conf, cand, how):
         k = (norm(t["artist"]), norm(t["title"]))
@@ -475,7 +507,7 @@ def main():
             if conf:
                 add(t, conf, cand, "artist")
 
-    # 4) タイトル検索 (未一致のもの / V.A.)
+    # 3) タイトル検索 (未一致のもの / V.A.)
     todo = [t for t in named if (norm(t["artist"]), norm(t["title"])) not in matches] + va
 
     def title_queries(t):
@@ -505,29 +537,25 @@ def main():
         return t, found
 
     t0 = time.time()
-    with cf.ThreadPoolExecutor(args.workers) as ex:
+    with cf.ThreadPoolExecutor(workers) as ex:
         for i, (t, found) in enumerate(ex.map(do_title, todo), 1):
             for conf, cand in found:
                 add(t, conf, cand, "title")
-            if i % 100 == 0 or i == len(todo):
-                print(f"title {i}/{len(todo)} net={du.n_net} {time.time() - t0:.0f}s", flush=True)
+            if i % 500 == 0 or i == len(todo):
+                print(f"title {i}/{len(todo)} net={du.n_net} failed={du.failed} {time.time() - t0:.0f}s",
+                      flush=True)
 
-    # 5) 出力
-    prev = set()
-    if args.prev and os.path.exists(args.prev):
-        with open(args.prev, encoding="utf-8") as f:
-            prev = set(json.load(f))
+    # 4) 結果
     rows = []
     for t in titles:
         k = (norm(t["artist"]), norm(t["title"]))
         for conf, c, how in matches.get(k, []):
-            code = c["url"].rstrip("/").split("/")[-1]
             rows.append({
                 "c": conf, "va": is_va(t["artist"]), "a": t["artist"], "t": t["title"],
                 "sp": t["pids"][0], "da": c["artist"], "dt": c["title"], "p": c["price"],
                 "n": c["stock"], "g": " ".join(c["ranks"]), "lb": c["label"], "co": c["country"],
                 "fm": c["format"], "cat": c["cat"], "y": c["year"], "ge": c["genre"],
-                "u": c["url"], "id": code, "new": bool(prev) and code not in prev, "how": how,
+                "u": c["url"], "id": c["url"].rstrip("/").split("/")[-1], "how": how,
             })
     matched_codes = {r["id"] for r in rows}
     same = {}
@@ -539,40 +567,254 @@ def main():
             if code in matched_codes or not same_artist_ok(a, c["artist"]):
                 continue
             same.setdefault(code, {"list_artist": a, **c})
-    fields = ["c", "a", "t", "sp", "da", "dt", "p", "n", "g", "lb", "co", "fm", "cat", "y", "ge", "u", "new", "va"]
-    with open(os.path.join(args.outdir, "matches.json"), "w", encoding="utf-8") as f:
+    info = {
+        "list_items": len(lst), "titles": len(titles), "named_titles": len(named), "va_titles": len(va),
+        "matched_titles": len({(r["a"], r["t"]) for r in rows}),
+        "matched_titles_named": len({(r["a"], r["t"]) for r in rows if not r["va"]}),
+        "rows": len(rows), "sure": sum(r["c"] == "確実" for r in rows),
+        "check": sum(r["c"] == "要確認" for r in rows), "same_artist_rows": len(same),
+        "du_requests": du.n_net, "du_queries": len(du.keys), "du_failed": du.failed,
+        "broad_artists": [a for a, r in art_res.items() if r["broad"]],
+    }
+    return rows, same, info
+
+
+# ---------------------------------------------------------------- 書き出し
+MATCH_HEAD = ["確度", "リストのアーティスト", "リストのタイトル", "sheyeye URL", "diskunion アーティスト",
+              "diskunion タイトル", "中古最安(円)", "在庫", "盤質", "レーベル", "国", "形態", "品番", "年",
+              "ジャンル", "diskunion URL", "V.A."]
+
+
+def match_csv_row(r):
+    return [r["c"], r["a"], r["t"], SHEYEYE_ITEM + r["sp"], r["da"], r["dt"], r["p"], r["n"],
+            r["g"], r["lb"], r["co"], r["fm"], r["cat"], r["y"], r["ge"], r["u"], "V.A." if r["va"] else ""]
+
+
+def write_tables(outdir, rows, same, extra_cols=None):
+    with open(os.path.join(outdir, "matches.json"), "w", encoding="utf-8") as f:
         json.dump(rows, f, ensure_ascii=False, indent=0)
-    with open(os.path.join(args.outdir, "matches.csv"), "w", encoding="utf-8-sig", newline="") as f:
+    with open(os.path.join(outdir, "matches.csv"), "w", encoding="utf-8-sig", newline="") as f:
         w = csv.writer(f)
-        w.writerow(["確度", "リストのアーティスト", "リストのタイトル", "sheyeye URL", "diskunion アーティスト",
-                    "diskunion タイトル", "中古最安(円)", "在庫", "盤質", "レーベル", "国", "形態", "品番", "年",
-                    "ジャンル", "diskunion URL", "前回から新規", "V.A."])
+        w.writerow(MATCH_HEAD + [h for h, _ in (extra_cols or [])])
         for r in rows:
-            w.writerow([r["c"], r["a"], r["t"], SHEYEYE_ITEM + r["sp"], r["da"], r["dt"], r["p"], r["n"],
-                        r["g"], r["lb"], r["co"], r["fm"], r["cat"], r["y"], r["ge"], r["u"],
-                        "新規" if r["new"] else "", "V.A." if r["va"] else ""])
-    with open(os.path.join(args.outdir, "same_artist.csv"), "w", encoding="utf-8-sig", newline="") as f:
+            w.writerow(match_csv_row(r) + [fn(r) for _, fn in (extra_cols or [])])
+    with open(os.path.join(outdir, "same_artist.csv"), "w", encoding="utf-8-sig", newline="") as f:
         w = csv.writer(f)
         w.writerow(["リストのアーティスト", "diskunion アーティスト", "diskunion タイトル", "中古最安(円)", "在庫",
                     "盤質", "レーベル", "国", "形態", "品番", "年", "ジャンル", "diskunion URL"])
         for c in sorted(same.values(), key=lambda c: (c["list_artist"].lower(), c["title"])):
             w.writerow([c["list_artist"], c["artist"], c["title"], c["price"], c["stock"], " ".join(c["ranks"]),
                         c["label"], c["country"], c["format"], c["cat"], c["year"], c["genre"], c["url"]])
-    gone = sorted(prev - matched_codes) if prev else []
-    summary = {
-        "sheyeye_items": len(lst), "titles": len(titles), "named_titles": len(named), "va_titles": len(va),
-        "matched_titles": len({(r["a"], r["t"]) for r in rows}),
-        "matched_titles_named": len({(r["a"], r["t"]) for r in rows if not r["va"]}),
-        "rows": len(rows), "sure": sum(r["c"] == "確実" for r in rows),
-        "check": sum(r["c"] == "要確認" for r in rows), "new_rows": sum(r["new"] for r in rows),
-        "same_artist_rows": len(same), "gone_prev_ids": gone, "du_requests": du.n_net,
-        "broad_artists": [a for a, r in art_res.items() if r["broad"]],
-    }
+
+
+def md_cell(s):
+    return str(s if s is not None else "").replace("|", "／").replace("\n", " ")
+
+
+def yen(p):
+    return f"¥{p:,}" if isinstance(p, int) else "—"
+
+
+def event_line(e):
+    kind = "新規" if e["kind"] == "new" else f"在庫+{e['plus']}"
+    chk = "・要確認" if e["c"] == "要確認" else ""
+    return (f"- **{md_cell(e['a'])}** / {md_cell(e['t'])} — [{md_cell(e['dt'])}]({e['u']}) "
+            f"盤質{md_cell(e['g'] or '—')} {yen(e['p'])}より 在庫{e['n']}点（{kind}{chk}）")
+
+
+def write_markdown(d, rows, state, info, today, added):
+    codes = state["codes"]
+    first = lambda r: codes.get(r["id"], {}).get("first", "")
+    rs = sorted(sorted(rows, key=lambda r: r["a"].lower()), key=first, reverse=True)
+    lines = [f"# sheyeye × diskunion いま販売中の中古盤（{len(rows)}点）", "",
+             f"{today} 時点。sheyeye リスト {info['list_items']:,}点（V.A.を除く {info['named_titles']:,}タイトル）のうち "
+             f"{info['matched_titles_named']}タイトルが diskunion で中古販売中です。"
+             f"確実 {info['sure']}点・要確認 {info['check']}点。新しく見つかった順。", "",
+             "[新着の履歴](latest.md) ・ [CSV](matches.csv) ・ [同じアーティストの別タイトル（CSV）](same_artist.csv)", "",
+             "| 初出 | 確度 | リストの名前 | diskunionの表記 | 盤質 | 在庫 | 中古価格 |",
+             "|---|---|---|---|---|---|---|"]
+    for r in rs:
+        lines.append(f"| {first(r)} | {r['c']} | **{md_cell(r['a'])}**<br>{md_cell(r['t'])} | "
+                     f"[{md_cell(r['dt'])}]({r['u']})<br>{md_cell(r['da'])} | {md_cell(r['g'] or '—')} | "
+                     f"{r['n']}点 | {yen(r['p'])}より |")
+    with open(os.path.join(d, "matches.md"), "w", encoding="utf-8") as f:
+        f.write("\n".join(lines) + "\n")
+
+    hist = state.get("history", [])
+    lines = ["# sheyeye × diskunion 新着の履歴", "",
+             f"最終実行: {today}（毎日13時ごろ）。いま販売中 {len(rows)}点 → [一覧](matches.md)", ""]
+    if added:
+        lines += [f"{today}: sheyeye リストに {len(added)}点を追加しました。", ""]
+    if not hist:
+        lines.append("まだ新着はありません。")
+    day = None
+    for e in hist:
+        if e["date"] != day:
+            day = e["date"]
+            lines += ["", f"## {day}", ""]
+        lines.append(event_line(e))
+    with open(os.path.join(d, "latest.md"), "w", encoding="utf-8") as f:
+        f.write("\n".join(lines) + "\n")
+
+
+def ntfy(title, message, click=None, tags=None):
+    topic = os.environ.get("NTFY_TOPIC")
+    if not topic:
+        print(f"NTFY_TOPIC undefined; skip notify:\n{title}\n{message}")
+        return
+    payload = {"topic": topic, "title": title, "message": message, "tags": tags or []}
+    if click:
+        payload["click"] = click
+    requests.post("https://ntfy.sh/", data=json.dumps(payload, ensure_ascii=False).encode("utf-8"),
+                  headers={"Content-Type": "application/json"}, timeout=30).raise_for_status()
+
+
+def repo_url(path):
+    server, repo = os.environ.get("GITHUB_SERVER_URL"), os.environ.get("GITHUB_REPOSITORY")
+    ref = os.environ.get("GITHUB_REF_NAME") or "main"
+    return f"{server}/{repo}/blob/{ref}/{path}" if server and repo else None
+
+
+def notify(events, added, d):
+    if events:
+        body, more = [], 0
+        for e in events:
+            kind = "新規" if e["kind"] == "new" else f"在庫+{e['plus']}"
+            chk = "・要確認" if e["c"] == "要確認" else ""
+            item = (f"・{e['a']} / {e['t']}\n  {e['g'] or '—'} {yen(e['p'])} 在庫{e['n']}点（{kind}{chk}）\n  {e['u']}")
+            if len("\n".join(body + [item]).encode("utf-8")) > 3300:
+                more += 1
+            else:
+                body.append(item)
+        if more:
+            body.append(f"…ほか {more}点（リンク先の履歴を見てください）")
+        click = events[0]["u"] if len(events) == 1 else repo_url(f"{d}/latest.md")
+        ntfy(f"sheyeye×union 新着 {len(events)}点", "\n".join(body), click, ["cd", "bell"])
+    if added:
+        names = "\n".join(f"・{x['text']}" for x in added[:15])
+        if len(added) > 15:
+            names += f"\n…ほか {len(added) - 15}点"
+        ntfy(f"sheyeyeリストに {len(added)}点を追加", names, repo_url(f"{d}/latest.md"), ["memo"])
+
+
+def jst_today():
+    from zoneinfo import ZoneInfo
+    import datetime
+    return datetime.datetime.now(ZoneInfo("Asia/Tokyo")).date().isoformat()
+
+
+def cmd_daily(args):
+    d = args.dir
+    list_path, state_path = os.path.join(d, "sheyeye_list.json"), os.path.join(d, "state.json")
+    state = {"last_run": None, "list_updated": None, "codes": {}, "history": []}
+    if os.path.exists(state_path):
+        with open(state_path, encoding="utf-8") as f:
+            state.update(json.load(f))
+    today = args.today or jst_today()
+    if state.get("last_run") == today and not args.force:
+        print(f"already ran on {today}; nothing to do.")
+        return 0
+
+    lst = load_list(list_path)
+    added = []
+    if args.update_list == "yes" or (args.update_list == "auto" and state.get("list_updated") != today[:7]):
+        new_lst = update_list(lst)
+        added = new_lst[:len(new_lst) - len(lst)]
+        lst = new_lst
+        with open(list_path, "w", encoding="utf-8") as f:
+            json.dump([{"pid": x["pid"], "text": x["text"]} for x in lst], f, ensure_ascii=False, indent=0)
+        state["list_updated"] = today[:7]
+        print(f"list updated: +{len(added)}", flush=True)
+
+    import tempfile
+    du = DU_Search(args.cache or tempfile.mkdtemp(prefix="du-cache-"))
+    rows, same, info = run_search(lst, du, args.workers)
+    if du.failed > max(30, len(du.keys) // 50):
+        print(f"too many failed requests ({du.failed}/{len(du.keys)}); state not updated.")
+        return 1
+    partial = du.failed > 0
+
+    # 前回との差分: 新しく出た盤、在庫が増えた盤
+    codes, events, now = state["codes"], [], {}
+    for r in rows:
+        now.setdefault(r["id"], r)
+    for code, r in now.items():
+        n = r["n"] or 1
+        old = codes.get(code)
+        oldn = old["n"] if old else 0
+        if n > oldn:
+            events.append({**{k: r[k] for k in ("a", "t", "da", "dt", "p", "n", "g", "c", "u", "id")},
+                           "n": n, "plus": n - oldn, "kind": "new" if oldn == 0 else "more", "date": today})
+        codes[code] = {"n": n, "first": old["first"] if old and oldn > 0 else today, "last": today,
+                       "a": r["a"], "t": r["t"], "p": r["p"], "c": r["c"]}
+    if not partial:
+        for code, v in codes.items():
+            if code not in now and v["n"] > 0:
+                v["n"], v["gone"] = 0, today
+    import datetime
+    cutoff = (datetime.date.fromisoformat(today) - datetime.timedelta(days=400)).isoformat()
+    state["codes"] = {k: v for k, v in codes.items() if v["n"] > 0 or v["last"] >= cutoff}
+    state["history"] = (events + state.get("history", []))[:300]
+    state["last_run"] = today
+
+    write_tables(d, rows, same, [("初出", lambda r: state["codes"].get(r["id"], {}).get("first", ""))])
+    write_markdown(d, rows, state, info, today, added)
+    info.update({"date": today, "events": len(events), "list_added": len(added), "partial": partial})
+    with open(os.path.join(d, "summary.json"), "w", encoding="utf-8") as f:
+        json.dump(info, f, ensure_ascii=False, indent=1)
+    if not args.no_notify:
+        notify(events, added, d)
+    with open(state_path, "w", encoding="utf-8") as f:
+        json.dump(state, f, ensure_ascii=False, indent=1)
+    print(json.dumps({k: v for k, v in info.items() if k != "broad_artists"}, ensure_ascii=False))
+    for e in events:
+        print("EVENT", e["kind"], e["a"], "/", e["t"], "=>", e["dt"], e["u"])
+    return 0
+
+
+def cmd_search(args):
+    os.makedirs(args.outdir, exist_ok=True)
+    du = DU_Search(args.cache or os.path.join(args.outdir, "cache"))
+    lst = load_list(args.sheyeye_json) if args.sheyeye_json else fetch_sheyeye()
+    with open(os.path.join(args.outdir, "sheyeye_list.json"), "w", encoding="utf-8") as f:
+        json.dump(lst, f, ensure_ascii=False, indent=0)
+    rows, same, info = run_search(lst, du, args.workers)
+    prev = set()
+    if args.prev and os.path.exists(args.prev):
+        with open(args.prev, encoding="utf-8") as f:
+            prev = set(json.load(f))
+    for r in rows:
+        r["new"] = bool(prev) and r["id"] not in prev
+    write_tables(args.outdir, rows, same, [("前回から新規", lambda r: "新規" if r["new"] else "")])
+    matched = {r["id"] for r in rows}
+    info.update({"new_rows": sum(r["new"] for r in rows), "gone_prev_ids": sorted(prev - matched) if prev else []})
     with open(os.path.join(args.outdir, "summary.json"), "w", encoding="utf-8") as f:
-        json.dump(summary, f, ensure_ascii=False, indent=1)
-    print(json.dumps({k: v for k, v in summary.items() if k not in ("gone_prev_ids", "broad_artists")},
+        json.dump(info, f, ensure_ascii=False, indent=1)
+    print(json.dumps({k: v for k, v in info.items() if k not in ("gone_prev_ids", "broad_artists")},
                      ensure_ascii=False))
-    print("gone:", len(gone), "broad:", summary["broad_artists"][:20])
+    return 0
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    sub = ap.add_subparsers(dest="cmd", required=True)
+    d = sub.add_parser("daily", help="毎日の自動実行")
+    d.add_argument("--dir", default="union")
+    d.add_argument("--workers", type=int, default=3)
+    d.add_argument("--update-list", choices=["auto", "yes", "no"], default="auto",
+                   help="auto: その月にまだ更新していなければ sheyeye の新入荷をリストに足す")
+    d.add_argument("--force", action="store_true", help="今日すでに実行済みでも実行する")
+    d.add_argument("--no-notify", action="store_true")
+    d.add_argument("--cache", default=None, help="(テスト用) 検索結果のキャッシュ")
+    d.add_argument("--today", default=None, help="(テスト用) 日付 YYYY-MM-DD")
+    s = sub.add_parser("search", help="一度だけ全件検索する")
+    s.add_argument("outdir")
+    s.add_argument("--cache", default=None)
+    s.add_argument("--prev", default=None)
+    s.add_argument("--workers", type=int, default=4)
+    s.add_argument("--sheyeye-json", default=None, help="取得済みの sheyeye リストを使う")
+    args = ap.parse_args()
+    return cmd_daily(args) if args.cmd == "daily" else cmd_search(args)
 
 
 if __name__ == "__main__":

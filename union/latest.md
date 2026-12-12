@@ -1,7 +1,20 @@
 # sheyeye × diskunion 新着の履歴
 
-最終実行: 2026-12-10（毎日13時ごろ）。いま販売中 101点 → [一覧](matches.md)
+最終実行: 2026-12-13（毎日13時ごろ）。いま販売中 101点 → [一覧](matches.md)
 
+
+## 2026-12-13
+
+- **Aurora Moreno** / Aynadamar — [AYNADAMAR](https://diskunion.net/used/detail/1002892486) 盤質B ¥2,850より 在庫1点（新規）
+- **Thick Pigeon** / Too Crazy Cowboys — [TOO CRAZY COWBOYS](https://diskunion.net/used/detail/1002559625) 盤質B ¥6,750より 在庫1点（新規）
+- **Mick Ness** / De Ark I Tot IX — [DE ARK I TOT IX](https://diskunion.net/used/detail/1002947773) 盤質B ¥5,750より 在庫1点（新規）
+- **Acezantez** / Acezantez — [ACEZANTEZ](https://diskunion.net/used/detail/1007773308) 盤質B ¥2,650より 在庫1点（新規）
+- **Luc Ferrari** / Presque Rien No 2 — [PRESQUE RIEN](https://diskunion.net/used/detail/1005084486) 盤質B ¥4,250より 在庫1点（新規・要確認）
+- **Kudsi Erguner + Xavier Bellenger** / Ney & Kena: Conference Des Roseaux — [NEY & KENA CONFERENCE DES ROSEAUX](https://diskunion.net/used/detail/1002594785) 盤質B ¥2,450より 在庫3点（在庫+1）
+- **Brahim Izri** / D'Ifrax-I-N'Ella (Nous Sommes Des Oiseaux) — [D'IFRAX-I-N'ELLA](https://diskunion.net/used/detail/1005450980) 盤質B ¥8,850より 在庫1点（新規）
+- **John Van Rymenant** / Memory Stop — [MEMORY STOP](https://diskunion.net/used/detail/1007956086) 盤質B+ ¥12,850より 在庫1点（新規）
+- **Anima** / Der Regt Mich Auf / A Controversy — [DER REGT MICH AUF](https://diskunion.net/used/detail/1005054255) 盤質B+ ¥14,850より 在庫1点（新規・要確認）
+- **Wolfgang Dauner Group** / This Is Wolfgang Dauner — [WOLFGANG DAUNER / EBERHARD WEBER / JURGEN KARG / FRED BRACEFUL](https://diskunion.net/used/detail/1002606576) 盤質B ¥12,850より 在庫1点（新規・要確認）
 
 ## 2026-12-10
 

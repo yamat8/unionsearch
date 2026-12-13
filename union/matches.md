@@ -1,17 +1,19 @@
 # sheyeye × diskunion いま販売中の中古盤（101点）
 
-2026-12-13 時点。sheyeye リスト 3,675点（V.A.を除く 3,151タイトル）のうち 93タイトルが diskunion で中古販売中です。確実 87点・要確認 14点。新しく見つかった順。
+2026-12-14 時点。sheyeye リスト 3,675点（V.A.を除く 3,151タイトル）のうち 93タイトルが diskunion で中古販売中です。確実 87点・要確認 14点。新しく見つかった順。
 
 [新着の履歴](latest.md) ・ [CSV](matches.csv) ・ [同じアーティストの別タイトル（CSV）](same_artist.csv)
 
 | 初出 | 確度 | リストの名前 | diskunionの表記 | 盤質 | 在庫 | 中古価格 |
 |---|---|---|---|---|---|---|
-| 2026-12-13 | 確実 | **Acezantez**<br>Acezantez | [ACEZANTEZ](https://diskunion.net/used/detail/1007773308)<br>ACEZANTEZ | B | 1点 | ¥2,650より |
+| 2026-12-14 | 確実 | **El Babaku**<br>Live At The Jazz Galerie | [LIVE AT THE JAZZ GALERIE](https://diskunion.net/used/detail/1005231372)<br>EL BABAKU | B | 1点 | ¥11,000より |
+| 2026-12-14 | 確実 | **Francis Bebey**<br>Ballades Africaines | [BALLADES AFRICAINES](https://diskunion.net/used/detail/1006803007)<br>FRANCIS BEBEY | B+ | 1点 | ¥19,850より |
+| 2026-12-14 | 確実 | **Interior**<br>Interior | [INTERIOR](https://diskunion.net/used/detail/1006847814)<br>INTERIOR | B+ | 1点 | ¥5,450より |
+| 2026-12-14 | 確実 | **King Zerand Orchestra**<br>King Zerand | [KING ZERAND](https://diskunion.net/used/detail/1007673034)<br>KING ZERAND ORCHESTRA | B | 1点 | ¥14,850より |
+| 2026-12-14 | 要確認 | **Thomas Mera Gartz**<br>Luftsånger = Cloudsongs | [LUFTSANGER](https://diskunion.net/used/detail/1008264778)<br>THOMAS MERA GARTZ | B+ | 1点 | ¥39,900より |
 | 2026-12-13 | 要確認 | **Anima**<br>Der Regt Mich Auf / A Controversy | [DER REGT MICH AUF](https://diskunion.net/used/detail/1005054255)<br>ANIMA / アニマ | B+ | 1点 | ¥14,850より |
 | 2026-12-13 | 確実 | **Aurora Moreno**<br>Aynadamar | [AYNADAMAR](https://diskunion.net/used/detail/1002892486)<br>AURORA MORENO / アウロラ・モレーノ | B | 1点 | ¥2,850より |
-| 2026-12-13 | 確実 | **Brahim Izri**<br>D'Ifrax-I-N'Ella (Nous Sommes Des Oiseaux) | [D'IFRAX-I-N'ELLA](https://diskunion.net/used/detail/1005450980)<br>BRAHIM IZRI | B | 1点 | ¥8,850より |
 | 2026-12-13 | 確実 | **John Van Rymenant**<br>Memory Stop | [MEMORY STOP](https://diskunion.net/used/detail/1007956086)<br>JOHN VAN RYMENANT | B+ | 1点 | ¥12,850より |
-| 2026-12-13 | 要確認 | **Luc Ferrari**<br>Presque Rien No 2 | [PRESQUE RIEN](https://diskunion.net/used/detail/1005084486)<br>LUC FERRARI / リュック・フェラーリ | B | 1点 | ¥4,250より |
 | 2026-12-13 | 確実 | **Mick Ness**<br>De Ark I Tot IX | [DE ARK I TOT IX](https://diskunion.net/used/detail/1002947773)<br>MICK NESS | B | 1点 | ¥5,750より |
 | 2026-12-13 | 確実 | **Thick Pigeon**<br>Too Crazy Cowboys | [TOO CRAZY COWBOYS](https://diskunion.net/used/detail/1002559625)<br>THICK PIGEON | B | 1点 | ¥6,750より |
 | 2026-12-13 | 要確認 | **Wolfgang Dauner Group**<br>This Is Wolfgang Dauner | [WOLFGANG DAUNER / EBERHARD WEBER / JURGEN KARG / FRED BRACEFUL](https://diskunion.net/used/detail/1002606576)<br>WOLFGANG DAUNER / ウォルフガング・ダウナー | B | 1点 | ¥12,850より |
@@ -19,12 +21,11 @@
 | 2026-12-10 | 確実 | **Aksak Maboul**<br>Un peu de l'ame des bandits | [UN PEU DE L'AME DES BANDITS](https://diskunion.net/used/detail/1002655942)<br>AQSAK MABOUL | B | 3点 | ¥9,850より |
 | 2026-12-10 | 確実 | **Alan Silva**<br>Inner Song | [INNER SONG](https://diskunion.net/used/detail/1005112335)<br>ALAN SILVA / アラン・シルヴァ | B | 1点 | ¥5,050より |
 | 2026-12-10 | 確実 | **Alia Musica**<br>Alia Musica | [ALIA MUSICA](https://diskunion.net/used/detail/1005103346)<br>ALIA MUSICA | B+ | 1点 | ¥28,850より |
-| 2026-12-10 | 要確認 | **Alvin Lucier**<br>Music For Solo Performer | [Appearance/Music for Solo Performer: Compositions by Toshi Ichiyanagi and Alvin Lucier, featuring John Cage and David Tudor / Appearance / Music for Solo Performer: Compositions by Toshi Ichiyanagi and Alvin Lucier, featuring John Cage and David Tudor](https://diskunion.net/used/detail/1009143033)<br>John Cage, Lowell Cross, Toshi Ichiyanagi, Alvin Lucier and David Tudor | S | 3点 | ¥3,080より |
+| 2026-12-10 | 要確認 | **Alvin Lucier**<br>Music For Solo Performer | [Appearance/Music for Solo Performer: Compositions by Toshi Ichiyanagi and Alvin Lucier, featuring John Cage and David Tudor / Appearance / Music for Solo Performer: Compositions by Toshi Ichiyanagi and Alvin Lucier, featuring John Cage and David Tudor](https://diskunion.net/used/detail/1009143033)<br>John Cage, Lowell Cross, Toshi Ichiyanagi, Alvin Lucier and David Tudor | S | 2点 | ¥3,465より |
 | 2026-12-10 | 確実 | **Andre Jaume Quartet + Groupe Tavagna**<br>:Incontru | [:INCONTRU](https://diskunion.net/used/detail/1008279786)<br>ANDRÉ JAUME QUARTET/GROUPE TAVAGNA | B | 1点 | ¥4,150より |
 | 2026-12-10 | 確実 | **Andrew Cyrille & Maono**<br>Celebration | [CELEBRATION](https://diskunion.net/used/detail/1002693939)<br>ANDREW CYRILLE / アンドリュー・シリル | B | 2点 | ¥8,850より |
 | 2026-12-10 | 確実 | **Anima**<br>Anima | [ANIMA](https://diskunion.net/used/detail/1005243168)<br>ANIMA / アニマ | B+ | 1点 | ¥32,850より |
 | 2026-12-10 | 確実 | **Anode/Cathode**<br>Punkanachrock | [Punkanachrock (7"*2) / Punkanachrock (7"×2)](https://diskunion.net/used/detail/1008815318)<br>ANODE/CATHODE / アノード・カソード | B | 1点 | ¥3,250より |
-| 2026-12-10 | 確実 | **Barney Wilen**<br>Moshi | [MOSHI](https://diskunion.net/used/detail/1002597799)<br>BARNEY WILEN / バルネ・ウィラン | B+ | 1点 | ¥10,850より |
 | 2026-12-10 | 確実 | **Barre Phillips**<br>Basse Barre | [BASSE BARRE](https://diskunion.net/used/detail/1002589883)<br>BARRE PHILLIPS / バール・フィリップス | B | 1点 | ¥4,650より |
 | 2026-12-10 | 要確認 | **Bent Lorentzen**<br>Water - Electronic Music For Children | [ELECTRONIC MUSIC](https://diskunion.net/used/detail/1008066798)<br>BENT LORENTZEN | B+ | 1点 | ¥2,850より |
 | 2026-12-10 | 確実 | **Bernt Rosengren**<br>Notes From Underground | [NOTES FROM UNDERGROUND](https://diskunion.net/used/detail/1007734866)<br>BERNT ROSENGREN / ベルント・ローゼングレン | B | 1点 | ¥26,000より |
@@ -44,7 +45,7 @@
 | 2026-12-10 | 確実 | **Egberto Gismonti**<br>Agua & Vinho | [AGUA & VINHO](https://diskunion.net/used/detail/1002502445)<br>EGBERTO GISMONTI / エグベルト・ジスモンチ | B | 1点 | ¥9,850より |
 | 2026-12-10 | 確実 | **Gontiti**<br>脇役であるとも知らずに | [脇役であるとも知らずに](https://diskunion.net/used/detail/1002735171)<br>GONTITI / ゴンチチ | B+ | 2点 | ¥4,250より |
 | 2026-12-10 | 確実 | **Grattons-Labeur**<br>Le Bal Des Sorciers | [LE BAL DES SORCIERS](https://diskunion.net/used/detail/1006931581)<br>GRATTONS LABEUR | B | 1点 | ¥12,350より |
-| 2026-12-10 | 確実 | **Gregorio Paniagua**<br>La Folia De La Spagna | [LA FOLIA DE LA SPAGNA](https://diskunion.net/used/detail/1006594500)<br>GREGORIO PANIAGUA / グレゴリオ・パニアグワ | B | 4点 | ¥5,250より |
+| 2026-12-10 | 確実 | **Gregorio Paniagua**<br>La Folia De La Spagna | [LA FOLIA DE LA SPAGNA](https://diskunion.net/used/detail/1006594500)<br>GREGORIO PANIAGUA / グレゴリオ・パニアグワ | B | 6点 | ¥5,250より |
 | 2026-12-10 | 確実 | **Hajime Mizoguchi**<br>Halfinch Dessert | [Halfinch Dessert / ハーフインチ･デザート](https://diskunion.net/used/detail/1007733750)<br>HAJIME MIZOGUCHI / 溝口肇 | B | 1点 | ¥4,850より |
 | 2026-12-10 | 確実 | **Hans Otte**<br>Das Buch Der Klange / The Book Of Sounds | [DAS BUCH DER KLANGE / THE BOOK OF SOUNDS](https://diskunion.net/used/detail/1008106201)<br>HANS OTTE / ハンス・オッテ | B | 1点 | ¥3,650より |
 | 2026-12-10 | 確実 | **Heiner Goebbels + Alfred Harth**<br>Der Durchdrungene Mensch / Indianer Fur Morgen | [DER DURCHDRUNGENE MENSCH / INDIANER FUR MORGEN](https://diskunion.net/used/detail/1009295946)<br>HEINER GOEBBELS / ハイナー・ゲッベルス | B | 1点 | ¥3,450より |
@@ -73,7 +74,7 @@
 | 2026-12-10 | 確実 | **Pierre Favre Quartett**<br>Pierre Favre Quartett | [PIERRE FAVRE QUARTETT](https://diskunion.net/used/detail/1000536527)<br>PIERRE FAVRE / ピエール・ファヴレ | B | 1点 | ¥5,950より |
 | 2026-12-10 | 要確認 | **Pierre Henry + Pierre Schaeffer + Philippe Arthuys**<br>Panorama De Musique Concrete | [PANORAMA OF MUSIQUE CONCRETE NO. 2 (WORKS BY HENRY, SCHAEFFER AND PHILIPPOT)](https://diskunion.net/used/detail/1009297106)<br>PIERRE HENRY / PIERRE SCHAEFFER / MICHEL PHILIPPOT | B | 1点 | ¥16,850より |
 | 2026-12-10 | 確実 | **Popol Vuh**<br>In Den Garten Pharaos | [IN DEN GARTEN PHARAOS](https://diskunion.net/used/detail/1000215429)<br>POPOL VUH (GER) / ポポル・ヴー | B | 1点 | ¥2,850より |
-| 2026-12-10 | 要確認 | **Popol Vuh**<br>In Den Garten Pharaos | [IN DEN GARTEN PHARAO](https://diskunion.net/used/detail/1002640454)<br>POPOL VUH (GER) / ポポル・ヴー | B+ | 1点 | ¥4,850より |
+| 2026-12-10 | 要確認 | **Popol Vuh**<br>In Den Garten Pharaos | [IN DEN GARTEN PHARAO](https://diskunion.net/used/detail/1002640454)<br>POPOL VUH (GER) / ポポル・ヴー | B+ | 3点 | ¥4,850より |
 | 2026-12-10 | 要確認 | **Prima Materia**<br>La Coda Della Tigre - Tail Of The Tiger | [TAIL OF THE TIGER](https://diskunion.net/used/detail/1007142037)<br>PRIMA MATERIA / プライマ・マテリア | B | 1点 | ¥5,350より |
 | 2026-12-10 | 確実 | **Revolutionary Ensemble**<br>The Psyche | [PSYCHE](https://diskunion.net/used/detail/1002698672)<br>REVOLUTIONARY ENSEMBLE / レヴォリューショナリー・アンサンブル | B | 1点 | ¥5,250より |
 | 2026-12-10 | 確実 | **Richard Abrams**<br>Levels And Degrees Of Light | [LEVELS AND DEGREES OF LIGHT](https://diskunion.net/used/detail/1006228211)<br>MUHAL RICHARD ABRAMS / ムハール・リチャード・エイブラムス | B | 2点 | ¥3,200より |
@@ -85,7 +86,7 @@
 | 2026-12-10 | 確実 | **Sonny Sharrock**<br>Black Woman | [BLACK WOMAN](https://diskunion.net/used/detail/1003170063)<br>SONNY SHARROCK / ソニー・シャーロック | B | 2点 | ¥22,850より |
 | 2026-12-10 | 確実 | **Steve Lacy Seven**<br>Prospectus | [PROSPECTUS](https://diskunion.net/used/detail/1002629016)<br>STEVE LACY / スティーヴ・レイシー | B | 1点 | ¥4,350より |
 | 2026-12-10 | 確実 | **Steve Tibbetts**<br>Yr | [YR](https://diskunion.net/used/detail/1007244474)<br>STEVE TIBBETTS / スティーヴ・ティべッツ | B | 1点 | ¥14,850より |
-| 2026-12-10 | 確実 | **Sylvia Moore**<br>Jungle Magic | [JUNGLE MAGIC](https://diskunion.net/used/detail/1006462286)<br>SYLVIA MOORE | B | 1点 | ¥18,850より |
+| 2026-12-10 | 確実 | **Sylvia Moore**<br>Jungle Magic | [JUNGLE MAGIC](https://diskunion.net/used/detail/1006462286)<br>SYLVIA MOORE | B | 2点 | ¥18,850より |
 | 2026-12-10 | 確実 | **Todd Barton + Ursula K. Le Guin**<br>Music & Poetry Of The Kesh | [MUSIC AND POETRY OF THE KESH](https://diskunion.net/used/detail/1007600786)<br>URSULA K. LE GUIN & TODD BARTON / アーシュラ・K・ル=グウィン & トッド・バートン | B | 1点 | ¥6,050より |
 | 2026-12-10 | 確実 | **Tom Phillips + Gavin Bryars + Fred Orton**<br>Irma | [IRMA](https://diskunion.net/used/detail/1005270748)<br>TOMAS PHILLIPS / トーマス・フィリップス | B+ | 1点 | ¥7,250より |
 | 2026-12-10 | 要確認 | **Tran Van Khe, Tran Quang Hai, Tran Thi Thuy Ngoc**<br>Viet-Nam | [VIET-NAM: IMPROVISATIONS](https://diskunion.net/used/detail/1005036454)<br>TRAN VAN KHE | B | 1点 | ¥3,750より |
@@ -99,7 +100,6 @@
 | 2026-12-10 | 確実 | **Wha-Ha-Ha**<br>げたはいてこなくちゃ | [げたはいてこなくちゃ](https://diskunion.net/used/detail/1002716569)<br>WHA-HA-HA | B | 1点 | ¥4,250より |
 | 2026-12-10 | 確実 | **Wha-ha-ha**<br>死ぬ時は別 | [死ぬ時は別](https://diskunion.net/used/detail/1002716550)<br>WHA-HA-HA | B | 2点 | ¥780より |
 | 2026-12-10 | 確実 | **Willem Breuker**<br>Baal Brecht Breuker | [BAAL BRECHT BREUKER](https://diskunion.net/used/detail/1002654894)<br>WILLEM BREUKER / ウィレム・ブロイカー | B | 1点 | ¥4,550より |
-| 2026-12-10 | 確実 | **Wolfgang Dauner Trio**<br>Music Zounds | [MUSIC ZOUNDS](https://diskunion.net/used/detail/1008151961)<br>WOLFGANG DAUNER | B | 1点 | ¥2,850より |
 | 2026-12-10 | 確実 | **Zeit**<br>Un Giorno In Una Piazza Del Mediterraneo | [UN GIORNO IN UNA PIAZZA DEL MEDITERRANEO [LP]](https://diskunion.net/used/detail/1007331996)<br>ZEIT | S | 1点 | ¥3,250より |
 | 2026-12-10 | 確実 | **伊平たけ**<br>しかたなしの極楽 | [しかたなしの極楽](https://diskunion.net/used/detail/1006555487)<br>TAKE IHIRA / 伊平たけ | B | 1点 | ¥9,850より |
 | 2026-12-10 | 確実 | **佐久間正英**<br>Lisa | [LISA](https://diskunion.net/used/detail/1003238959)<br>MASAHIDE SAKUMA / 佐久間正英 | B | 1点 | ¥3,650より |

@@ -8,9 +8,9 @@
  "rows": 101,
  "sure": 87,
  "check": 14,
- "same_artist_rows": 1085,
- "du_requests": 7374,
- "du_queries": 7305,
+ "same_artist_rows": 1100,
+ "du_requests": 7365,
+ "du_queries": 7303,
  "du_failed": 0,
  "broad_artists": [
   "'Are'are",
@@ -20,6 +20,7 @@
   "Anne et Gilles",
   "Dan",
   "Do-Po",
+  "I.A.O.",
   "It",
   "Mind / Body / Split",
   "Mon",
@@ -32,8 +33,8 @@
   "Wha-ha-ha",
   "□9"
  ],
- "date": "2026-12-13",
- "events": 10,
+ "date": "2026-12-14",
+ "events": 8,
  "list_added": 0,
  "partial": false
 }

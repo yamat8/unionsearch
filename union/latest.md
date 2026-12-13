@@ -1,7 +1,18 @@
 # sheyeye × diskunion 新着の履歴
 
-最終実行: 2026-12-13（毎日13時ごろ）。いま販売中 101点 → [一覧](matches.md)
+最終実行: 2026-12-14（毎日13時ごろ）。いま販売中 101点 → [一覧](matches.md)
 
+
+## 2026-12-14
+
+- **Popol Vuh** / In Den Garten Pharaos — [IN DEN GARTEN PHARAO](https://diskunion.net/used/detail/1002640454) 盤質B+ ¥4,850より 在庫3点（在庫+2・要確認）
+- **Thomas Mera Gartz** / Luftsånger = Cloudsongs — [LUFTSANGER](https://diskunion.net/used/detail/1008264778) 盤質B+ ¥39,900より 在庫1点（新規・要確認）
+- **Sylvia Moore** / Jungle Magic — [JUNGLE MAGIC](https://diskunion.net/used/detail/1006462286) 盤質B ¥18,850より 在庫2点（在庫+1）
+- **King Zerand Orchestra** / King Zerand — [KING ZERAND](https://diskunion.net/used/detail/1007673034) 盤質B ¥14,850より 在庫1点（新規）
+- **Interior** / Interior — [INTERIOR](https://diskunion.net/used/detail/1006847814) 盤質B+ ¥5,450より 在庫1点（新規）
+- **Gregorio Paniagua** / La Folia De La Spagna — [LA FOLIA DE LA SPAGNA](https://diskunion.net/used/detail/1006594500) 盤質B ¥5,250より 在庫6点（在庫+2）
+- **Francis Bebey** / Ballades Africaines — [BALLADES AFRICAINES](https://diskunion.net/used/detail/1006803007) 盤質B+ ¥19,850より 在庫1点（新規）
+- **El Babaku** / Live At The Jazz Galerie — [LIVE AT THE JAZZ GALERIE](https://diskunion.net/used/detail/1005231372) 盤質B ¥11,000より 在庫1点（新規）
 
 ## 2026-12-13
 

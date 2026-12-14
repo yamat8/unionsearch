@@ -1,7 +1,12 @@
 # sheyeye × diskunion 新着の履歴
 
-最終実行: 2026-12-14（毎日13時ごろ）。いま販売中 101点 → [一覧](matches.md)
+最終実行: 2026-12-15（毎日13時ごろ）。いま販売中 101点 → [一覧](matches.md)
 
+
+## 2026-12-15
+
+- **Michael Nyman** / Decay Music — [DECAY MUSIC](https://diskunion.net/used/detail/1005208770) 盤質B ¥3,850より 在庫1点（新規）
+- **Aksak Maboul** / Un peu de l'ame des bandits — [UN PEU DE L'AME DES BANDITS](https://diskunion.net/used/detail/1002655942) 盤質B ¥9,850より 在庫4点（在庫+1）
 
 ## 2026-12-14
 

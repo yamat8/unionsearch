@@ -1,11 +1,12 @@
 # sheyeye × diskunion いま販売中の中古盤（101点）
 
-2026-12-14 時点。sheyeye リスト 3,675点（V.A.を除く 3,151タイトル）のうち 93タイトルが diskunion で中古販売中です。確実 87点・要確認 14点。新しく見つかった順。
+2026-12-15 時点。sheyeye リスト 3,675点（V.A.を除く 3,151タイトル）のうち 93タイトルが diskunion で中古販売中です。確実 87点・要確認 14点。新しく見つかった順。
 
 [新着の履歴](latest.md) ・ [CSV](matches.csv) ・ [同じアーティストの別タイトル（CSV）](same_artist.csv)
 
 | 初出 | 確度 | リストの名前 | diskunionの表記 | 盤質 | 在庫 | 中古価格 |
 |---|---|---|---|---|---|---|
+| 2026-12-15 | 確実 | **Michael Nyman**<br>Decay Music | [DECAY MUSIC](https://diskunion.net/used/detail/1005208770)<br>MICHAEL NYMAN / マイケル・ナイマン | B | 1点 | ¥3,850より |
 | 2026-12-14 | 確実 | **El Babaku**<br>Live At The Jazz Galerie | [LIVE AT THE JAZZ GALERIE](https://diskunion.net/used/detail/1005231372)<br>EL BABAKU | B | 1点 | ¥11,000より |
 | 2026-12-14 | 確実 | **Francis Bebey**<br>Ballades Africaines | [BALLADES AFRICAINES](https://diskunion.net/used/detail/1006803007)<br>FRANCIS BEBEY | B+ | 1点 | ¥19,850より |
 | 2026-12-14 | 確実 | **Interior**<br>Interior | [INTERIOR](https://diskunion.net/used/detail/1006847814)<br>INTERIOR | B+ | 1点 | ¥5,450より |
@@ -13,12 +14,11 @@
 | 2026-12-14 | 要確認 | **Thomas Mera Gartz**<br>Luftsånger = Cloudsongs | [LUFTSANGER](https://diskunion.net/used/detail/1008264778)<br>THOMAS MERA GARTZ | B+ | 1点 | ¥39,900より |
 | 2026-12-13 | 要確認 | **Anima**<br>Der Regt Mich Auf / A Controversy | [DER REGT MICH AUF](https://diskunion.net/used/detail/1005054255)<br>ANIMA / アニマ | B+ | 1点 | ¥14,850より |
 | 2026-12-13 | 確実 | **Aurora Moreno**<br>Aynadamar | [AYNADAMAR](https://diskunion.net/used/detail/1002892486)<br>AURORA MORENO / アウロラ・モレーノ | B | 1点 | ¥2,850より |
-| 2026-12-13 | 確実 | **John Van Rymenant**<br>Memory Stop | [MEMORY STOP](https://diskunion.net/used/detail/1007956086)<br>JOHN VAN RYMENANT | B+ | 1点 | ¥12,850より |
 | 2026-12-13 | 確実 | **Mick Ness**<br>De Ark I Tot IX | [DE ARK I TOT IX](https://diskunion.net/used/detail/1002947773)<br>MICK NESS | B | 1点 | ¥5,750より |
 | 2026-12-13 | 確実 | **Thick Pigeon**<br>Too Crazy Cowboys | [TOO CRAZY COWBOYS](https://diskunion.net/used/detail/1002559625)<br>THICK PIGEON | B | 1点 | ¥6,750より |
 | 2026-12-13 | 要確認 | **Wolfgang Dauner Group**<br>This Is Wolfgang Dauner | [WOLFGANG DAUNER / EBERHARD WEBER / JURGEN KARG / FRED BRACEFUL](https://diskunion.net/used/detail/1002606576)<br>WOLFGANG DAUNER / ウォルフガング・ダウナー | B | 1点 | ¥12,850より |
 | 2026-12-10 | 確実 | **0.720 Aleacion**<br>0.720 Aleacion | [0.720 ALEACION](https://diskunion.net/used/detail/1003245032)<br>0.720 ALEACION | B | 1点 | ¥3,650より |
-| 2026-12-10 | 確実 | **Aksak Maboul**<br>Un peu de l'ame des bandits | [UN PEU DE L'AME DES BANDITS](https://diskunion.net/used/detail/1002655942)<br>AQSAK MABOUL | B | 3点 | ¥9,850より |
+| 2026-12-10 | 確実 | **Aksak Maboul**<br>Un peu de l'ame des bandits | [UN PEU DE L'AME DES BANDITS](https://diskunion.net/used/detail/1002655942)<br>AQSAK MABOUL | B | 4点 | ¥9,850より |
 | 2026-12-10 | 確実 | **Alan Silva**<br>Inner Song | [INNER SONG](https://diskunion.net/used/detail/1005112335)<br>ALAN SILVA / アラン・シルヴァ | B | 1点 | ¥5,050より |
 | 2026-12-10 | 確実 | **Alia Musica**<br>Alia Musica | [ALIA MUSICA](https://diskunion.net/used/detail/1005103346)<br>ALIA MUSICA | B+ | 1点 | ¥28,850より |
 | 2026-12-10 | 要確認 | **Alvin Lucier**<br>Music For Solo Performer | [Appearance/Music for Solo Performer: Compositions by Toshi Ichiyanagi and Alvin Lucier, featuring John Cage and David Tudor / Appearance / Music for Solo Performer: Compositions by Toshi Ichiyanagi and Alvin Lucier, featuring John Cage and David Tudor](https://diskunion.net/used/detail/1009143033)<br>John Cage, Lowell Cross, Toshi Ichiyanagi, Alvin Lucier and David Tudor | S | 2点 | ¥3,465より |

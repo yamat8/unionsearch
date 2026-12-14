@@ -8,8 +8,8 @@
  "rows": 101,
  "sure": 87,
  "check": 14,
- "same_artist_rows": 1100,
- "du_requests": 7365,
+ "same_artist_rows": 1095,
+ "du_requests": 7352,
  "du_queries": 7303,
  "du_failed": 0,
  "broad_artists": [
@@ -33,8 +33,8 @@
   "Wha-ha-ha",
   "□9"
  ],
- "date": "2026-12-14",
- "events": 8,
+ "date": "2026-12-15",
+ "events": 2,
  "list_added": 0,
  "partial": false
 }

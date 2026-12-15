@@ -3,14 +3,14 @@
  "titles": 3636,
  "named_titles": 3151,
  "va_titles": 485,
- "matched_titles": 99,
- "matched_titles_named": 93,
- "rows": 101,
- "sure": 87,
+ "matched_titles": 100,
+ "matched_titles_named": 94,
+ "rows": 102,
+ "sure": 88,
  "check": 14,
- "same_artist_rows": 1095,
- "du_requests": 7352,
- "du_queries": 7303,
+ "same_artist_rows": 1104,
+ "du_requests": 7367,
+ "du_queries": 7301,
  "du_failed": 0,
  "broad_artists": [
   "'Are'are",
@@ -37,5 +37,5 @@
  "events": 2,
  "list_added": 0,
  "partial": false,
- "same_artist_new": 14
+ "same_artist_new": 30
 }

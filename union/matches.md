@@ -1,12 +1,13 @@
-# sheyeye × diskunion いま販売中の中古盤（101点）
+# sheyeye × diskunion いま販売中の中古盤（102点）
 
-2026-12-15 時点。sheyeye リスト 3,675点（V.A.を除く 3,151タイトル）のうち 93タイトルが diskunion で中古販売中です。確実 87点・要確認 14点。新しく見つかった順。
+2026-12-15 時点。sheyeye リスト 3,675点（V.A.を除く 3,151タイトル）のうち 94タイトルが diskunion で中古販売中です。確実 88点・要確認 14点。新しく見つかった順。
 
 [新着の履歴](latest.md) ・ [CSV](matches.csv) ・ [同じアーティストの別タイトル（新着順）](same_artist.md)
 
 | 初出 | 確度 | リストの名前 | diskunionの表記 | 盤質 | 在庫 | 中古価格 |
 |---|---|---|---|---|---|---|
-| 2026-12-15 | 確実 | **Michael Nyman**<br>Decay Music | [DECAY MUSIC](https://diskunion.net/used/detail/1005208770)<br>MICHAEL NYMAN / マイケル・ナイマン | B | 1点 | ¥3,850より |
+| 2026-12-15 | 確実 | **Beverly Glenn-Copeland**<br>Beverly Glenn-Copeland | [BEVERLY GLENN-COPELAND](https://diskunion.net/used/detail/1009067857)<br>BEVERLY GLENN-COPELAND / ビバリー・グレン・コープランド | A | 1点 | ¥4,850より |
+| 2026-12-15 | 確実 | **Okay Temiz**<br>Drummer Of Two Worlds | [DRUMMER OF TWO WORLDS](https://diskunion.net/used/detail/1008792937)<br>OKAY TEMIZ / オカイ・テミズ | S | 1点 | ¥3,650より |
 | 2026-12-14 | 確実 | **El Babaku**<br>Live At The Jazz Galerie | [LIVE AT THE JAZZ GALERIE](https://diskunion.net/used/detail/1005231372)<br>EL BABAKU | B | 1点 | ¥11,000より |
 | 2026-12-14 | 確実 | **Francis Bebey**<br>Ballades Africaines | [BALLADES AFRICAINES](https://diskunion.net/used/detail/1006803007)<br>FRANCIS BEBEY | B+ | 1点 | ¥19,850より |
 | 2026-12-14 | 確実 | **Interior**<br>Interior | [INTERIOR](https://diskunion.net/used/detail/1006847814)<br>INTERIOR | B+ | 1点 | ¥5,450より |
@@ -37,7 +38,7 @@
 | 2026-12-10 | 確実 | **Claudio Rocchi**<br>La Norma Del Cielo (Volo Magico N. 2) | [LA NORMA DEL CIELO](https://diskunion.net/used/detail/1006381953)<br>CLAUDIO ROCCHI / クラウディオ・ロッキ | B+ | 1点 | ¥13,850より |
 | 2026-12-10 | 確実 | **Conrad Schnitzler**<br>Con | [CON](https://diskunion.net/used/detail/1006614042)<br>CONRAD SCHNITZLER / コンラッド・シュニッツラー | B+ | 1点 | ¥32,850より |
 | 2026-12-10 | 確実 | **Conrad Schnitzler**<br>Con 3 | [CON 3](https://diskunion.net/used/detail/1002643641)<br>CONRAD SCHNITZLER / コンラッド・シュニッツラー | B+ | 1点 | ¥12,850より |
-| 2026-12-10 | 確実 | **D-Day**<br>Grape Iris | [GRAPE IRIS](https://diskunion.net/used/detail/1002706819)<br>D-DAY / ディーデイ | B | 4点 | ¥4,650より |
+| 2026-12-10 | 確実 | **D-Day**<br>Grape Iris | [GRAPE IRIS](https://diskunion.net/used/detail/1002706819)<br>D-DAY / ディーデイ | B | 3点 | ¥5,750より |
 | 2026-12-10 | 確実 | **David Behrman**<br>On The Other Ocean | [ON THE OTHER OCEAN](https://diskunion.net/used/detail/1003123711)<br>DAVID BEHRMAN / デヴィッド・バーマン | S | 1点 | ¥30,850より |
 | 2026-12-10 | 確実 | **David Toop / Max Eastley**<br>New And Rediscovered Musical Instruments | [NEW AND REDISCOVERED MUSICAL INSTRUMENTS](https://diskunion.net/used/detail/1002564506)<br>MAX EASTLEY / DAVID TOOP | B | 1点 | ¥7,850より |
 | 2026-12-10 | 要確認 | **Don Cherry**<br>Organic Music Society | [ORGANIC MUSIC](https://diskunion.net/used/detail/1002916216)<br>DON CHERRY / ドン・チェリー | B | 1点 | ¥49,850より |
@@ -56,7 +57,7 @@
 | 2026-12-10 | 確実 | **John Lurie**<br>Down By Law | [DOWN BY LAW](https://diskunion.net/used/detail/1001091431)<br>JOHN LURIE / ジョン・ルーリー | B | 1点 | ¥8,450より |
 | 2026-12-10 | 確実 | **John Lurie**<br>Down By Law | [DOWN BY LAW](https://diskunion.net/used/detail/1002548349)<br>JOHN LURIE / ジョン・ルーリー | B | 2点 | ¥5,250より |
 | 2026-12-10 | 確実 | **Jordi Sabates**<br>Ocells Del Mes Enlla | [OCELLS DEL MES ENLLA](https://diskunion.net/used/detail/1007339544)<br>JORDI SABATES | B | 1点 | ¥12,850より |
-| 2026-12-10 | 確実 | **Kudsi Erguner + Xavier Bellenger**<br>Ney & Kena: Conference Des Roseaux | [NEY & KENA CONFERENCE DES ROSEAUX](https://diskunion.net/used/detail/1002594785)<br>KUDSI ERGUNER / クドシ・エルグネル | B | 3点 | ¥2,450より |
+| 2026-12-10 | 確実 | **Kudsi Erguner + Xavier Bellenger**<br>Ney & Kena: Conference Des Roseaux | [NEY & KENA CONFERENCE DES ROSEAUX](https://diskunion.net/used/detail/1002594785)<br>KUDSI ERGUNER / クドシ・エルグネル | B | 2点 | ¥2,450より |
 | 2026-12-10 | 確実 | **L'atelier Populaire De Chanson**<br>Grain De Pave | [GRAIN DE PAVE](https://diskunion.net/used/detail/1009258277)<br>L' ATELIER POPULAIRE DE CHANSON | B | 1点 | ¥15,850より |
 | 2026-12-10 | 確実 | **La Lionetta**<br>Danze E Ballate Dell'Area Celtica Italiana | [DANZE E BALLATE DELL'AREA CELTICA ITALIANA](https://diskunion.net/used/detail/1002893327)<br>LA LIONETTA | B | 1点 | ¥1,500より |
 | 2026-12-10 | 確実 | **Los Deu Larvath**<br>Istoria Au Corn Deu Temps | [ISTORIA AU CORN DEU TEMPS](https://diskunion.net/used/detail/1005546271)<br>LOS DEU LARVATH | B+ | 1点 | ¥8,850より |

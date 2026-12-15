@@ -1,12 +1,14 @@
 # sheyeye × diskunion 新着の履歴
 
-最終実行: 2026-12-15（毎日13時ごろ）。いま販売中 101点 → [一覧](matches.md)
+最終実行: 2026-12-15（毎日13時ごろ）。いま販売中 102点 → [一覧](matches.md)
 
-同じアーティストの別タイトル: 今回の新着 14点 → [新着順の一覧](same_artist.md)
+同じアーティストの別タイトル: 今回の新着 30点 → [新着順の一覧](same_artist.md)
 
 
 ## 2026-12-15
 
+- **Okay Temiz** / Drummer Of Two Worlds — [DRUMMER OF TWO WORLDS](https://diskunion.net/used/detail/1008792937) 盤質S ¥3,650より 在庫1点（新規）
+- **Beverly Glenn-Copeland** / Beverly Glenn-Copeland — [BEVERLY GLENN-COPELAND](https://diskunion.net/used/detail/1009067857) 盤質A ¥4,850より 在庫1点（新規）
 - **Michael Nyman** / Decay Music — [DECAY MUSIC](https://diskunion.net/used/detail/1005208770) 盤質B ¥3,850より 在庫1点（新規）
 - **Aksak Maboul** / Un peu de l'ame des bandits — [UN PEU DE L'AME DES BANDITS](https://diskunion.net/used/detail/1002655942) 盤質B ¥9,850より 在庫4点（在庫+1）
 

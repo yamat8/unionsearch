@@ -9,7 +9,8 @@
     union/matches.md         いま販売中の一致盤の一覧
     union/matches.csv        同上 (CSV)
     union/matches.json       同上 (JSON)
-    union/same_artist.csv    同じアーティストの別タイトルの中古盤
+    union/same_artist.md     同じアーティストの別タイトルの中古盤 (初めて見つかった日の新しい順)
+    union/same_artist.csv    同上 (CSV)
     union/summary.json       件数など
 
     新しく見つかった盤や在庫が増えた盤があれば ntfy (環境変数 NTFY_TOPIC) に通知する。
@@ -590,7 +591,15 @@ def match_csv_row(r):
             r["g"], r["lb"], r["co"], r["fm"], r["cat"], r["y"], r["ge"], r["u"], "V.A." if r["va"] else ""]
 
 
-def write_tables(outdir, rows, same, extra_cols=None):
+def sorted_same(same, same_first=None):
+    """同じアーティストの別タイトルを (code, 盤) で返す。same_first があれば初出の新しい順。"""
+    items = sorted(same.items(), key=lambda kv: (kv[1]["list_artist"].lower(), kv[1]["title"]))
+    if same_first is not None:
+        items.sort(key=lambda kv: same_first.get(kv[0], ""), reverse=True)
+    return items
+
+
+def write_tables(outdir, rows, same, extra_cols=None, same_first=None):
     with open(os.path.join(outdir, "matches.json"), "w", encoding="utf-8") as f:
         json.dump(rows, f, ensure_ascii=False, indent=0)
     with open(os.path.join(outdir, "matches.csv"), "w", encoding="utf-8-sig", newline="") as f:
@@ -600,11 +609,39 @@ def write_tables(outdir, rows, same, extra_cols=None):
             w.writerow(match_csv_row(r) + [fn(r) for _, fn in (extra_cols or [])])
     with open(os.path.join(outdir, "same_artist.csv"), "w", encoding="utf-8-sig", newline="") as f:
         w = csv.writer(f)
-        w.writerow(["リストのアーティスト", "diskunion アーティスト", "diskunion タイトル", "中古最安(円)", "在庫",
-                    "盤質", "レーベル", "国", "形態", "品番", "年", "ジャンル", "diskunion URL"])
-        for c in sorted(same.values(), key=lambda c: (c["list_artist"].lower(), c["title"])):
-            w.writerow([c["list_artist"], c["artist"], c["title"], c["price"], c["stock"], " ".join(c["ranks"]),
-                        c["label"], c["country"], c["format"], c["cat"], c["year"], c["genre"], c["url"]])
+        head = ["リストのアーティスト", "diskunion アーティスト", "diskunion タイトル", "中古最安(円)", "在庫",
+                "盤質", "レーベル", "国", "形態", "品番", "年", "ジャンル", "diskunion URL"]
+        w.writerow((["初出"] if same_first is not None else []) + head)
+        for code, c in sorted_same(same, same_first):
+            row = [c["list_artist"], c["artist"], c["title"], c["price"], c["stock"], " ".join(c["ranks"]),
+                   c["label"], c["country"], c["format"], c["cat"], c["year"], c["genre"], c["url"]]
+            w.writerow(([same_first.get(code, "")] if same_first is not None else []) + row)
+
+
+def write_same_markdown(d, same, same_first, today, baseline=None):
+    """同じアーティストの別タイトルを、初出の日ごとに新しい順で並べる。
+    baseline: 最初に記録を始めた日 (その日の分は「それ以前から在庫があったもの」を含む)"""
+    items = sorted_same(same, same_first)
+    n_new = sum(same_first.get(code) == today for code, _ in items)
+    lines = [f"# sheyeye × diskunion 同じアーティストの別タイトル（{len(items):,}点）", "",
+             f"{today} 時点。sheyeye リストのアーティストの、リストにないタイトルで diskunion に中古在庫があるもの。"
+             f"初めて見つかった日の新しい順（今回の新着 {n_new}点）。", "",
+             "[新着の履歴](latest.md) ・ [一致盤の一覧](matches.md) ・ [CSV](same_artist.csv)"]
+    day = None
+    for code, c in items:
+        first = same_first.get(code, "") or "日付なし"
+        if first != day:
+            day = first
+            cnt = sum(1 for k, _ in items if (same_first.get(k, "") or "日付なし") == day)
+            label = f"{day} 以前から" if day == baseline else day
+            lines += ["", f"## {label}（{cnt}点）", ""]
+        meta = " / ".join(x for x in (c["format"], c["label"], c["country"], c["year"]) if x)
+        lines.append(f"- **{md_cell(c['list_artist'])}** — [{md_cell(c['title'])}]({c['url']})"
+                     f"（{md_cell(c['artist'])}）{md_cell(meta)} 盤質{md_cell(' '.join(c['ranks']) or '—')} "
+                     f"{yen(c['price'])}より 在庫{c['stock'] or 1}点")
+    with open(os.path.join(d, "same_artist.md"), "w", encoding="utf-8") as f:
+        f.write("\n".join(lines) + "\n")
+    return n_new
 
 
 def md_cell(s):
@@ -622,7 +659,7 @@ def event_line(e):
             f"盤質{md_cell(e['g'] or '—')} {yen(e['p'])}より 在庫{e['n']}点（{kind}{chk}）")
 
 
-def write_markdown(d, rows, state, info, today, added):
+def write_markdown(d, rows, state, info, today, added, n_same_new=None):
     codes = state["codes"]
     first = lambda r: codes.get(r["id"], {}).get("first", "")
     rs = sorted(sorted(rows, key=lambda r: r["a"].lower()), key=first, reverse=True)
@@ -630,7 +667,8 @@ def write_markdown(d, rows, state, info, today, added):
              f"{today} 時点。sheyeye リスト {info['list_items']:,}点（V.A.を除く {info['named_titles']:,}タイトル）のうち "
              f"{info['matched_titles_named']}タイトルが diskunion で中古販売中です。"
              f"確実 {info['sure']}点・要確認 {info['check']}点。新しく見つかった順。", "",
-             "[新着の履歴](latest.md) ・ [CSV](matches.csv) ・ [同じアーティストの別タイトル（CSV）](same_artist.csv)", "",
+             "[新着の履歴](latest.md) ・ [CSV](matches.csv) ・ "
+             "[同じアーティストの別タイトル（新着順）](same_artist.md)", "",
              "| 初出 | 確度 | リストの名前 | diskunionの表記 | 盤質 | 在庫 | 中古価格 |",
              "|---|---|---|---|---|---|---|"]
     for r in rs:
@@ -643,6 +681,8 @@ def write_markdown(d, rows, state, info, today, added):
     hist = state.get("history", [])
     lines = ["# sheyeye × diskunion 新着の履歴", "",
              f"最終実行: {today}（毎日13時ごろ）。いま販売中 {len(rows)}点 → [一覧](matches.md)", ""]
+    if n_same_new is not None:
+        lines += [f"同じアーティストの別タイトル: 今回の新着 {n_same_new}点 → [新着順の一覧](same_artist.md)", ""]
     if added:
         lines += [f"{today}: sheyeye リストに {len(added)}点を追加しました。", ""]
     if not hist:
@@ -757,9 +797,27 @@ def cmd_daily(args):
     state["history"] = (events + state.get("history", []))[:300]
     state["last_run"] = today
 
-    write_tables(d, rows, same, [("初出", lambda r: state["codes"].get(r["id"], {}).get("first", ""))])
-    write_markdown(d, rows, state, info, today, added)
-    info.update({"date": today, "events": len(events), "list_added": len(added), "partial": partial})
+    # 同じアーティストの別タイトル: 初めて見つかった日 (売り切れて再び出たらその日) を記録する
+    if "same" not in state:
+        state["same_baseline"] = today
+    sstate = state.get("same", {})
+    for code, c in same.items():
+        old = sstate.get(code)
+        first = old["first"] if old and old.get("n", 0) > 0 else today
+        sstate[code] = {"n": c["stock"] or 1, "first": first, "last": today}
+    if not partial:
+        for code, v in sstate.items():
+            if code not in same and v["n"] > 0:
+                v["n"], v["gone"] = 0, today
+    state["same"] = {k: v for k, v in sstate.items() if v["n"] > 0 or v["last"] >= cutoff}
+    same_first = {k: v["first"] for k, v in state["same"].items()}
+
+    write_tables(d, rows, same, [("初出", lambda r: state["codes"].get(r["id"], {}).get("first", ""))],
+                 same_first=same_first)
+    n_same_new = write_same_markdown(d, same, same_first, today, state.get("same_baseline"))
+    write_markdown(d, rows, state, info, today, added, n_same_new)
+    info.update({"date": today, "events": len(events), "list_added": len(added), "partial": partial,
+                 "same_artist_new": n_same_new})
     with open(os.path.join(d, "summary.json"), "w", encoding="utf-8") as f:
         json.dump(info, f, ensure_ascii=False, indent=1)
     if not args.no_notify:

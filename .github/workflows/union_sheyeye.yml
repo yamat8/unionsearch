@@ -11,6 +11,11 @@ on:
     - cron: "17 5 * * *"   # JST 14:17
     - cron: "47 6 * * *"   # JST 15:47
     - cron: "17 9 * * *"   # JST 18:17
+  # union/run_request.txt を書き換えて main に push すると、その場で強制実行する
+  # (Claude から検索を起動するための入口。中身は記録用で、何が書いてあってもよい)
+  push:
+    branches: [main]
+    paths: ["union/run_request.txt"]
   workflow_dispatch:
     inputs:
       force:
@@ -40,11 +45,13 @@ jobs:
           fetch-depth: 0
       - name: Already ran today?
         id: check
+        env:
+          FORCE: ${{ github.event_name == 'push' || inputs.force }}
         run: |
           git pull --ff-only origin "${GITHUB_REF_NAME}" || true
           today=$(TZ=Asia/Tokyo date +%F)
           last=$(python3 -c "import json; print(json.load(open('union/state.json')).get('last_run', ''))")
-          if [ "$last" = "$today" ] && [ "${{ inputs.force }}" != "true" ]; then
+          if [ "$last" = "$today" ] && [ "$FORCE" != "true" ]; then
             echo "already ran on $today"
             echo "skip=true" >> "$GITHUB_OUTPUT"
           else
@@ -63,7 +70,7 @@ jobs:
         run: >-
           python sheyeye_union_search.py daily --dir union --workers 4
           --update-list "${{ inputs.update_list || 'auto' }}"
-          ${{ inputs.force && '--force' || '' }}
+          ${{ (github.event_name == 'push' || inputs.force) && '--force' || '' }}
       - name: Commit results
         if: steps.check.outputs.skip != 'true'
         run: |

@@ -1,12 +1,11 @@
-# sheyeye × diskunion いま販売中の中古盤（102点）
+# sheyeye × diskunion いま販売中の中古盤（99点）
 
-2026-12-15 時点。sheyeye リスト 3,675点（V.A.を除く 3,151タイトル）のうち 94タイトルが diskunion で中古販売中です。確実 88点・要確認 14点。新しく見つかった順。
+2026-12-16 時点。sheyeye リスト 3,675点（V.A.を除く 3,151タイトル）のうち 92タイトルが diskunion で中古販売中です。確実 85点・要確認 14点。新しく見つかった順。
 
 [新着の履歴](latest.md) ・ [CSV](matches.csv) ・ [同じアーティストの別タイトル（新着順）](same_artist.md)
 
 | 初出 | 確度 | リストの名前 | diskunionの表記 | 盤質 | 在庫 | 中古価格 |
 |---|---|---|---|---|---|---|
-| 2026-12-15 | 確実 | **Beverly Glenn-Copeland**<br>Beverly Glenn-Copeland | [BEVERLY GLENN-COPELAND](https://diskunion.net/used/detail/1009067857)<br>BEVERLY GLENN-COPELAND / ビバリー・グレン・コープランド | A | 1点 | ¥4,850より |
 | 2026-12-15 | 確実 | **Okay Temiz**<br>Drummer Of Two Worlds | [DRUMMER OF TWO WORLDS](https://diskunion.net/used/detail/1008792937)<br>OKAY TEMIZ / オカイ・テミズ | S | 1点 | ¥3,650より |
 | 2026-12-14 | 確実 | **El Babaku**<br>Live At The Jazz Galerie | [LIVE AT THE JAZZ GALERIE](https://diskunion.net/used/detail/1005231372)<br>EL BABAKU | B | 1点 | ¥11,000より |
 | 2026-12-14 | 確実 | **Francis Bebey**<br>Ballades Africaines | [BALLADES AFRICAINES](https://diskunion.net/used/detail/1006803007)<br>FRANCIS BEBEY | B+ | 1点 | ¥19,850より |
@@ -32,7 +31,6 @@
 | 2026-12-10 | 確実 | **Bernt Rosengren**<br>Notes From Underground | [NOTES FROM UNDERGROUND](https://diskunion.net/used/detail/1007734866)<br>BERNT ROSENGREN / ベルント・ローゼングレン | B | 1点 | ¥26,000より |
 | 2026-12-10 | 確実 | **Bernt Rosengren Big Band**<br>First Moves | [FIRST MOVES](https://diskunion.net/used/detail/1002916459)<br>BERNT ROSENGREN / ベルント・ローゼングレン | B | 1点 | ¥3,850より |
 | 2026-12-10 | 確実 | **Between**<br>Contemplation | [CONTEMPLATION](https://diskunion.net/used/detail/1005335586)<br>BETWEEN / ビトウィーン | B+ | 1点 | ¥4,650より |
-| 2026-12-10 | 確実 | **Billy Green**<br>Stone | [STONE](https://diskunion.net/used/detail/1001214264)<br>BILLY GREEN | S | 1点 | ¥3,550より |
 | 2026-12-10 | 要確認 | **Byard Lancaster + Keno Speller**<br>Exactement Volume 1 | [EXACTEMENT (2LP)](https://diskunion.net/used/detail/1009247184)<br>BYARD LANCASTER / バイアード・ランカスター | S | 1点 | ¥6,850より |
 | 2026-12-10 | 確実 | **Christopher Hobbs / John Adams / Gavin Bryars**<br>Ensemble Pieces | [ENSEMBLE PIECES](https://diskunion.net/used/detail/1002573115)<br>CHRISTOPHER HOBBS / クリストファー・ホブス | B+ | 1点 | ¥4,650より |
 | 2026-12-10 | 確実 | **Claudio Rocchi**<br>La Norma Del Cielo (Volo Magico N. 2) | [LA NORMA DEL CIELO](https://diskunion.net/used/detail/1006381953)<br>CLAUDIO ROCCHI / クラウディオ・ロッキ | B+ | 1点 | ¥13,850より |
@@ -57,7 +55,7 @@
 | 2026-12-10 | 確実 | **John Lurie**<br>Down By Law | [DOWN BY LAW](https://diskunion.net/used/detail/1001091431)<br>JOHN LURIE / ジョン・ルーリー | B | 1点 | ¥8,450より |
 | 2026-12-10 | 確実 | **John Lurie**<br>Down By Law | [DOWN BY LAW](https://diskunion.net/used/detail/1002548349)<br>JOHN LURIE / ジョン・ルーリー | B | 2点 | ¥5,250より |
 | 2026-12-10 | 確実 | **Jordi Sabates**<br>Ocells Del Mes Enlla | [OCELLS DEL MES ENLLA](https://diskunion.net/used/detail/1007339544)<br>JORDI SABATES | B | 1点 | ¥12,850より |
-| 2026-12-10 | 確実 | **Kudsi Erguner + Xavier Bellenger**<br>Ney & Kena: Conference Des Roseaux | [NEY & KENA CONFERENCE DES ROSEAUX](https://diskunion.net/used/detail/1002594785)<br>KUDSI ERGUNER / クドシ・エルグネル | B | 2点 | ¥2,450より |
+| 2026-12-10 | 確実 | **Kudsi Erguner + Xavier Bellenger**<br>Ney & Kena: Conference Des Roseaux | [NEY & KENA CONFERENCE DES ROSEAUX](https://diskunion.net/used/detail/1002594785)<br>KUDSI ERGUNER / クドシ・エルグネル | B | 1点 | ¥3,050より |
 | 2026-12-10 | 確実 | **L'atelier Populaire De Chanson**<br>Grain De Pave | [GRAIN DE PAVE](https://diskunion.net/used/detail/1009258277)<br>L' ATELIER POPULAIRE DE CHANSON | B | 1点 | ¥15,850より |
 | 2026-12-10 | 確実 | **La Lionetta**<br>Danze E Ballate Dell'Area Celtica Italiana | [DANZE E BALLATE DELL'AREA CELTICA ITALIANA](https://diskunion.net/used/detail/1002893327)<br>LA LIONETTA | B | 1点 | ¥1,500より |
 | 2026-12-10 | 確実 | **Los Deu Larvath**<br>Istoria Au Corn Deu Temps | [ISTORIA AU CORN DEU TEMPS](https://diskunion.net/used/detail/1005546271)<br>LOS DEU LARVATH | B+ | 1点 | ¥8,850より |
@@ -67,15 +65,14 @@
 | 2026-12-10 | 確実 | **Mauro Pagani**<br>Mauro Pagani | [MAURO PAGANI](https://diskunion.net/used/detail/1009253116)<br>MAURO PAGANI / マウロ・パガーニ | B | 1点 | ¥1,700より |
 | 2026-12-10 | 確実 | **Max Eastley / Steve Beresford / Paul Burwell / David Toop**<br>Whirled Music | [WHIRLED MUSIC](https://diskunion.net/used/detail/1008698358)<br>MAX EASTLEY / マックス・イーストリー | B | 2点 | ¥12,850より |
 | 2026-12-10 | 確実 | **Meredith Monk**<br>Our Lady Of Late | [OUR LADY OF LATE](https://diskunion.net/used/detail/1005105342)<br>MEREDITH MONK / メレディス・モンク | B | 1点 | ¥7,850より |
-| 2026-12-10 | 確実 | **Metabolist**<br>Hansten Klork | [HANSTEN KLORK](https://diskunion.net/used/detail/1002947673)<br>METABOLIST / メタボリスト | B | 4点 | ¥4,650より |
+| 2026-12-10 | 確実 | **Metabolist**<br>Hansten Klork | [HANSTEN KLORK](https://diskunion.net/used/detail/1002947673)<br>METABOLIST / メタボリスト | B | 3点 | ¥4,650より |
 | 2026-12-10 | 確実 | **Musica Elettronica Viva**<br>Leave The City | [LEAVE THE CITY](https://diskunion.net/used/detail/1005125270)<br>MUSICA ELETTTONICA V | B+ | 1点 | ¥13,850より |
 | 2026-12-10 | 確実 | **Nicola**<br>Me Leis Enfants - Paraulas D'ier Per Enfants De Deman | [ME LEIS ENFANTS - PARAULAS D'IER PER ENFANTS DE DEMAN](https://diskunion.net/used/detail/1009327788)<br>NICOLA | B | 1点 | ¥3,050より |
 | 2026-12-10 | 確実 | **Paul Bley**<br>Improvisie | [IMPROVISIE](https://diskunion.net/used/detail/1005275642)<br>PAUL BLEY / ポール・ブレイ | B | 1点 | ¥5,250より |
 | 2026-12-10 | 確実 | **Phantom Band**<br>Freedom Of Speech | [FREEDOM OF SPEECH](https://diskunion.net/used/detail/1002643644)<br>PHANTOM BAND (DEU) / ファントム・バンド | B | 1点 | ¥6,850より |
 | 2026-12-10 | 確実 | **Pierre Favre Quartett**<br>Pierre Favre Quartett | [PIERRE FAVRE QUARTETT](https://diskunion.net/used/detail/1000536527)<br>PIERRE FAVRE / ピエール・ファヴレ | B | 1点 | ¥5,950より |
 | 2026-12-10 | 要確認 | **Pierre Henry + Pierre Schaeffer + Philippe Arthuys**<br>Panorama De Musique Concrete | [PANORAMA OF MUSIQUE CONCRETE NO. 2 (WORKS BY HENRY, SCHAEFFER AND PHILIPPOT)](https://diskunion.net/used/detail/1009297106)<br>PIERRE HENRY / PIERRE SCHAEFFER / MICHEL PHILIPPOT | B | 1点 | ¥16,850より |
-| 2026-12-10 | 確実 | **Popol Vuh**<br>In Den Garten Pharaos | [IN DEN GARTEN PHARAOS](https://diskunion.net/used/detail/1000215429)<br>POPOL VUH (GER) / ポポル・ヴー | B | 1点 | ¥2,850より |
-| 2026-12-10 | 要確認 | **Popol Vuh**<br>In Den Garten Pharaos | [IN DEN GARTEN PHARAO](https://diskunion.net/used/detail/1002640454)<br>POPOL VUH (GER) / ポポル・ヴー | B+ | 3点 | ¥4,850より |
+| 2026-12-10 | 要確認 | **Popol Vuh**<br>In Den Garten Pharaos | [IN DEN GARTEN PHARAO](https://diskunion.net/used/detail/1002640454)<br>POPOL VUH (GER) / ポポル・ヴー | B+ | 2点 | ¥40,850より |
 | 2026-12-10 | 要確認 | **Prima Materia**<br>La Coda Della Tigre - Tail Of The Tiger | [TAIL OF THE TIGER](https://diskunion.net/used/detail/1007142037)<br>PRIMA MATERIA / プライマ・マテリア | B | 1点 | ¥5,350より |
 | 2026-12-10 | 確実 | **Revolutionary Ensemble**<br>The Psyche | [PSYCHE](https://diskunion.net/used/detail/1002698672)<br>REVOLUTIONARY ENSEMBLE / レヴォリューショナリー・アンサンブル | B | 1点 | ¥5,250より |
 | 2026-12-10 | 確実 | **Richard Abrams**<br>Levels And Degrees Of Light | [LEVELS AND DEGREES OF LIGHT](https://diskunion.net/used/detail/1006228211)<br>MUHAL RICHARD ABRAMS / ムハール・リチャード・エイブラムス | B | 2点 | ¥3,200より |

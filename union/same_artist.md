@@ -1,18 +1,21 @@
-# sheyeye × diskunion 同じアーティストの別タイトル（1,104点）
+# sheyeye × diskunion 同じアーティストの別タイトル（1,080点）
 
-2026-12-15 時点。sheyeye リストのアーティストの、リストにないタイトルで diskunion に中古在庫があるもの。初めて見つかった日の新しい順（今回の新着 30点）。
+2026-12-16 時点。sheyeye リストのアーティストの、リストにないタイトルで diskunion に中古在庫があるもの。初めて見つかった日の新しい順（今回の新着 3点）。
 
 [新着の履歴](latest.md) ・ [一致盤の一覧](matches.md) ・ [CSV](same_artist.csv)
 
-## 2026-12-15（30点）
+## 2026-12-16（3点）
+
+- **Ake Hodell** — [220 VOLT BUDDHA](https://diskunion.net/used/detail/1000368987)（AKE HODELL）LP(レコード) / ALGA MARGHEN / IMPORT / 2001 盤質B ¥4,050より 在庫1点
+- **Hans-Joachim Roedelius** — [90: LIMITED 4LP BOXSET](https://diskunion.net/used/detail/1008927888)（HANS-JOACHIM ROEDELIUS / ハンス・ヨアヒム・ローデリウス）LP(レコード) / GROENLAND / IMPORT 盤質A ¥45,850より 在庫1点
+- **Joan Bibiloni** — [PINZELLS/SAN RAPHAEL](https://diskunion.net/used/detail/1005364960)（JOAN BIBILONI/COYOTE）12"(レコード) / AFICIONADO / IMPORT / 2013 盤質B ¥3,650より 在庫1点
+
+## 2026-12-15（20点）
 
 - **Art Ensemble Of Chicago** — [ナイス･ガイ](https://diskunion.net/used/detail/1002839984)（ART ENSEMBLE OF CHICAGO / アート・アンサンブル・オブ・シカゴ）LP(レコード) / トリオ / JPN 盤質B ¥1,700より 在庫1点
 - **Barbara** — [AMOURS INCESTUEUSES](https://diskunion.net/used/detail/1006207662)（BARBARA / バルバラ）PHILIPS / IMPORT 盤質B ¥1,100より 在庫1点
-- **Barbara** — [シヤトレ'87](https://diskunion.net/used/detail/1006873201)（BARBARA / バルバラ）LP(レコード) / ROCK / JPN 盤質B ¥2,250より 在庫1点
 - **Bela Bartok** — [THE WORLD OF BARTOK](https://diskunion.net/used/detail/1009342940)（BELA BARTOK）LP(レコード) / VOX / IMPORT 盤質B ¥2,350より 在庫1点
 - **Bernie Krause** — [CITADELS OF MYSTERY](https://diskunion.net/used/detail/1006641517)（BERNIE KRAUSE / バーニー・クラウス）LP(レコード) / TAKOMA / IMPORT / 1979 盤質B ¥4,250より 在庫1点
-- **Billy Bang** — [アウトラインＮＯ.12](https://diskunion.net/used/detail/1002733458)（BILLY BANG / ビリー・バング）LP(レコード) / ソニー・ミュージック・エンターテイメント / JPN 盤質B ¥1,500より 在庫1点
-- **Carioca** — [ダスク](https://diskunion.net/used/detail/1005301203)（CARIOCA (FUSION) / カリオカ）LP(レコード) / ユニバーサルミュージック / JPN / 1983 盤質B ¥680より 在庫1点
 - **Company** — [WILLIAM B. & COMPANY](https://diskunion.net/used/detail/1009344009)（WILLIAM B. & COMPANY）LP(レコード) / JAZZ / IMPORT 盤質B ¥680より 在庫1点
 - **Don Cherry** — [ETERNAL RHYTHM](https://diskunion.net/used/detail/1002636044)（DON CHERRY / ドン・チェリー）LP(レコード) / IMPORT 盤質B ¥3,950より 在庫1点
 - **Don Cherry** — [Hear & Now(LP)](https://diskunion.net/used/detail/1008609104)（DON CHERRY / ドン・チェリー）LP(レコード) / REAL GONE MUSIC / IMPORT / 2023 盤質S ¥4,250より 在庫1点
@@ -21,27 +24,19 @@
 - **Ganelin + Tarasov** — [ANCORA DA CAPO](https://diskunion.net/used/detail/1000523377)（GANELIN TRIO / ガネリン・トリオ）LP(レコード) / LEO RECORDS / IMPORT 盤質B ¥2,850より 在庫1点
 - **George Gruntz** — [CONCERT JAZZ BAND' 83](https://diskunion.net/used/detail/1002618882)（GEORGE GRUNTZ / ジョルジュ・グルンツ）LP(レコード) / IMPORT 盤質B+ ¥1,300より 在庫2点
 - **George Gruntz** — [ジヤズイタリアンバロツク](https://diskunion.net/used/detail/1006147640)（GEORGE GRUNTZ / ジョルジュ・グルンツ）ビクター / JPN 盤質B ¥980より 在庫1点
-- **Gregorio Paniagua** — [古楽狂想 ラ･フォリア](https://diskunion.net/used/detail/1002853498)（GREGORIO PANIAGUA / グレゴリオ・パニアグワ）LP(レコード) / JPN / 1982 盤質B ¥1,500より 在庫1点
 - **Hikashu** — [白いハイウェイ](https://diskunion.net/used/detail/1006441640)（HIKASHU / ヒカシュー）12"(レコード) / EMIミュージック・ジャパン / JPN / 1980 盤質B+ ¥4,650より 在庫1点
 - **Joe Jones** — [DRUMS AROUD THE WORLD](https://diskunion.net/used/detail/1003120651)（PHILLY JOE JONES / フィリー・ジョー・ジョーンズ）LP(レコード) / IMPORT 盤質B ¥3,050より 在庫1点
-- **Joe Jones** — [ドラムスアラウンドザワ-ルド](https://diskunion.net/used/detail/1002854773)（PHILLY JOE JONES / フィリー・ジョー・ジョーンズ）LP(レコード) / JAZZ / JPN 盤質B ¥1,300より 在庫1点
 - **Karin Krog** — [I REMEMBER YOU](https://diskunion.net/used/detail/1002579934)（KARIN KROG / カーリン・クローグ）LP(レコード) / IMPORT / IMPORT 盤質B+ ¥780より 在庫1点
-- **Karin Krog** — [ハイ･フライ](https://diskunion.net/used/detail/1002810916)（KARIN KROG / カーリン・クローグ）LP(レコード) / JPN 盤質B+ ¥780より 在庫1点
-- **Lol Coxhill** — [EAR OF THE BEHOLDER](https://diskunion.net/used/detail/1003040779)（LOL COXHILL / ロル・コックスヒル）LP(レコード) / AMPEX RECORDS / IMPORT / 1971 盤質B ¥6,750より 在庫1点
-- **Marlui Miranda** — [TCHORI TCHORI (BRASINGLES VOL. 1)](https://diskunion.net/used/detail/1007669028)（MARLUI MIRANDA / マルルイ・ミランダ）12"(レコード) / SELVA DISCOS / IMPORT / 2018 盤質B ¥2,650より 在庫1点
 - **Mike Sammes Singers + The Ted Taylor Organsound** — [SMOOTH](https://diskunion.net/used/detail/1002592577)（MIKE SAMMES SINGERS）EMI / IMPORT 盤質B ¥1,500より 在庫1点
 - **Peter Gordon** — [THAT HAT / THE DAY THE DEVIL COMES TO GETCHA](https://diskunion.net/used/detail/1009344254)（PETER GORDON）12"(レコード) / IMPORT 盤質B ¥7,850より 在庫1点
-- **Philip Glass** — [PHOTOGRAPHER](https://diskunion.net/used/detail/1006069147)（PHILIP GLASS / フィリップ・グラス）LP(レコード) / CBS / IMPORT / 1983 盤質B ¥1,500より 在庫1点
-- **Slant** — [1ST ALBUM (LP)](https://diskunion.net/used/detail/1008264511)（SLANT (PUNK)）LP(レコード) / IRON LUNG / IMPORT / 2021 盤質B ¥3,650より 在庫1点
 - **Walter Marchetti** — [ANTIBARBARUS (2LP)](https://diskunion.net/used/detail/1007337003)（WALTER MARCHETTI / ワルター・マルケッティ）LP(レコード) / ALGA MARGHEN / IMPORT / 2017 盤質B ¥3,050より 在庫1点
 - **細野晴臣 + 横尾忠則** — [Hosono House](https://diskunion.net/used/detail/1002756946)（HARUOMI HOSONO / 細野晴臣）LP(レコード) / キングレコード / JPN / 1979 盤質B+ ¥12,850より 在庫1点
 - **黛敏郎** — [黛敏郎:カンタータ「只管打座」/ 「涅槃」交響曲](https://diskunion.net/used/detail/1005075535)（TOSHIRO MAYUZUMI / 黛敏郎）LP(レコード) / CLASS / JPN 盤質B ¥2,850より 在庫1点
 
-## 2026-12-14（24点）
+## 2026-12-14（23点）
 
 - **Barbara** — [I DON'T WANT TO HAVE TO WAIT](https://diskunion.net/used/detail/1005270589)（BARBARA & THE BROWNS / バーバラ&ザ・ブラウンス）7"(レコード) / CADET / IMPORT 盤質B ¥1,500より 在庫1点
 - **Barbara** — [IN MY HEART](https://diskunion.net/used/detail/1006408453)（BARBARA & THE BROWNS / バーバラ&ザ・ブラウンス）7"(レコード) / STAX / IMPORT 盤質B ¥4,050より 在庫1点
-- **Bill Frisell + Vernon Reid** — [FOUR](https://diskunion.net/used/detail/1008562985)（BILL FRISELL / ビル・フリゼール）LP(レコード) / BLUE NOTE / IMPORT / 2022 盤質B+ ¥4,850より 在庫1点
 - **Camera Obscura** — [TEENAGER (25TH ELEFANT ANNIVERSARY REISSUE) [7"/YELLOW COLOUR VINYL]](https://diskunion.net/used/detail/1007314569)（CAMERA OBSCURA / カメラ・オブスキュラ）7"(レコード) / ELEFANT / IMPORT / 2017 盤質B+ ¥1,500より 在庫1点
 - **Claudio Rocchi** — [VOLO MAGICO N.1](https://diskunion.net/used/detail/1007367426)（CLAUDIO ROCCHI / クラウディオ・ロッキ）LP(レコード) / ARISTON / IMPORT / 1971 盤質B ¥7,050より 在庫1点
 - **Don Cherry** — [SYMPHONY FOR IMPROVISERS](https://diskunion.net/used/detail/1003052197)（DON CHERRY / ドン・チェリー）LP(レコード) / BLUE NOTE / IMPORT 盤質B+ ¥7,450より 在庫1点
@@ -64,7 +59,7 @@
 - **吉原すみれ** — [パーカッション](https://diskunion.net/used/detail/1002804764)（SUMIRE YOSHIHARA / 吉原すみれ）LP(レコード) / RVC / JPN / 1978 盤質B ¥2,650より 在庫1点
 - **細野晴臣 + 横尾忠則** — [MEDICINE COMPILATION](https://diskunion.net/used/detail/1006071180)（HARUOMI HOSONO / 細野晴臣）LP(レコード) / EPIC / IMPORT 盤質B ¥22,850より 在庫1点
 
-## 2026-12-13（19点）
+## 2026-12-13（18点）
 
 - **Alwin Nikolais** — [ELECTRONIC DANCE MUSIC, 1966-1989 [2LP]](https://diskunion.net/used/detail/1009258421)（ALWIN NIKOLAIS / アーウィン・ニコラス）LP(レコード) / DEATH IS NOT THE END / IMPORT / 2026 盤質B ¥5,250より 在庫1点
 - **Annette Peacock** — [I'M THE ONE](https://diskunion.net/used/detail/1003148258)（ANNETTE PEACOCK / アネット・ピーコック）LP(レコード) / RCA / IMPORT / 1972 盤質S ¥24,850より 在庫1点
@@ -79,14 +74,13 @@
 - **Gregorio Paniagua** — [古楽変幻 レセルカーダス](https://diskunion.net/used/detail/1002853452)（GREGORIO PANIAGUA / グレゴリオ・パニアグワ）LP(レコード) / ビクターエンタテインメント / JPN 盤質B ¥1,800より 在庫1点
 - **Hans-Joachim Roedelius** — [PLAYS PIANO (LP)](https://diskunion.net/used/detail/1001429495)（HANS-JOACHIM ROEDELIUS / ハンス・ヨアヒム・ローデリウス）LP(レコード) / BUREAU B / IMPORT 盤質B+ ¥2,250より 在庫1点
 - **Henry Kawahara** — [電脳的反抗と絶頂：エッセンシャル･ヘンリー川原（2LP）](https://diskunion.net/used/detail/1008308918)（HENRY KAWAHARA / ヘンリー川原）LP(レコード) / JPN / 2021 盤質B ¥3,350より 在庫1点
-- **Libido** — [リビドー](https://diskunion.net/used/detail/1002745855)（LIBIDO）7"(レコード) / 自主制作 / JPN 盤質B ¥2,650より 在庫1点
 - **Marc Moulin + Leon Geuens** — [BALL OF EYES](https://diskunion.net/used/detail/1006249261)（PLACEBO (MARC MOULIN) / プラシーボ (マーク・ムーラン)）LP(レコード) / IMPORT / 1971 盤質B ¥268,500より 在庫1点
 - **Yuji Takahashi** — [プレイズバッハ](https://diskunion.net/used/detail/1002770183)（YUJI TAKAHASHI / 高橋悠冶）LP(レコード) / ユニバーサルミュージック / JPN 盤質B ¥580より 在庫1点
 - **武満徹** — [映画館という名の演奏会場](https://diskunion.net/used/detail/1005160754)（武満徹/林光）7"(レコード) / ビクター / JPN 盤質B ¥3,250より 在庫1点
 - **細野晴臣 + 横尾忠則** — [コチンの月](https://diskunion.net/used/detail/1002757028)（HARUOMI HOSONO / 細野晴臣）LP(レコード) / キングレコード / JPN / 1978 盤質B ¥20,850より 在庫1点
 - **細野晴臣 + 横尾忠則** — [パラダイスビュー](https://diskunion.net/used/detail/1002814462)（HARUOMI HOSONO / 細野晴臣）LP(レコード) / テイチク / JPN / 1985 盤質B ¥10,850より 在庫1点
 
-## 2026-12-10 以前から（1031点）
+## 2026-12-10 以前から（1016点）
 
 - **Adelhard Roidinger** — [ア･デイ･イン･ミュニック / A DAY IN MUNICH](https://diskunion.net/used/detail/1002789815)（YOSUKE YAMASHITA-ADELHARD ROIDINGER DUO / 山下洋輔 / アデルハルド・ロイデインガー）LP(レコード) / 日本フォノグラム / JPN / 1977 盤質B+ ¥880より 在庫5点
 - **Adelhard Roidinger** — [イナー･スペース](https://diskunion.net/used/detail/1002782976)（YOSUKE YAMASHITA-ADELHARD ROIDINGER DUO / 山下洋輔 / アデルハルド・ロイデインガー）LP(レコード) / ユニバーサルミュージック / JPN 盤質B ¥1,100より 在庫1点
@@ -114,7 +108,7 @@
 - **Annie Anxiety** — [WITH [LP]](https://diskunion.net/used/detail/1009020955)（LITTLE ANNIE (ANNIE ANXIETY)）LP(レコード) / COLD SPRING RECORDS / IMPORT / 2025 盤質S ¥4,250より 在庫1点
 - **Anode/Cathode** — [パンカナロック](https://diskunion.net/used/detail/1005447481)（ANODE/CATHODE / アノード・カソード）7"(レコード) / Pinakotheca / JPN / 1981 盤質B ¥15,000より 在庫1点
 - **Anthony Moore** — [ELECTROMIC - LIMITED VINYL](https://diskunion.net/used/detail/1009220993)（A.K.A.(ANTHONY MOORE/KEITH RODWAY/AMANDA THOMPSON)）LP(レコード) / HALF CAT MUSIC / IMPORT / 2026 盤質B ¥4,950より 在庫2点
-- **Anthony Moore** — [FLYING DOESN'T HELP](https://diskunion.net/used/detail/1002891735)（ANTHONY MOORE / アンソニー・ムーア）LP(レコード) / IMPORT / 1979 盤質B ¥1,400より 在庫9点
+- **Anthony Moore** — [FLYING DOESN'T HELP](https://diskunion.net/used/detail/1002891735)（ANTHONY MOORE / アンソニー・ムーア）LP(レコード) / IMPORT / 1979 盤質B ¥1,500より 在庫7点
 - **Anthony Moore** — [FLYING DOESN'T HELP: LIMITED VINYL](https://diskunion.net/used/detail/1008473520)（ANTHONY MOORE / アンソニー・ムーア）LP(レコード) / DRAG CITY / IMPORT / 2022 盤質B ¥2,750より 在庫1点
 - **Anthony Moore** — [HASTINGS LONDON](https://diskunion.net/used/detail/1009155399)（ANTHONY MOORE + HALF CAT）LP(レコード) / HALF CAT MUSIC / IMPORT / 2025 盤質A ¥4,050より 在庫1点
 - **Anthony Moore** — [HUMAN GEOGRAPHY US I - VII](https://diskunion.net/used/detail/1009155397)（ANTHONY MOORE & PETER BLEGVAD）LP(レコード) / HALF CAT MUSIC / IMPORT / 2025 盤質B ¥3,550より 在庫4点
@@ -221,7 +215,6 @@
 - **Camera Obscura** — [MAKING MONEY: 4AD B-SIDES & RARITIES [LP]](https://diskunion.net/used/detail/1008447149)（CAMERA OBSCURA / カメラ・オブスキュラ）LP(レコード) / 4AD / IMPORT / 2022 盤質S ¥4,850より 在庫3点
 - **Camera Obscura** — [TO CHANGE THE SHAPE OF AN ENVELOPE (LP)](https://diskunion.net/used/detail/1008970354)（CAMERA OBSCURA (PUNK) / カメラ・オブスキュラ）LP(レコード) / SOLID BRASS RECORDS / IMPORT / 2025 盤質S ¥2,450より 在庫2点
 - **Camille Sauvage** — [VIBES IN LIBERTY](https://diskunion.net/used/detail/1006664713)（CAMILLE SAUVAGE）LP(レコード) / IMPORT 盤質B ¥1,500より 在庫1点
-- **Carioca** — [LAMBADA](https://diskunion.net/used/detail/1005515255)（CARIOCA (FUSION) / カリオカ）LP(レコード) / HIP HOP / IMPORT 盤質B ¥580より 在庫1点
 - **Carioca** — [Sunrise Smilin'](https://diskunion.net/used/detail/1002782437)（CARIOCA (FUSION) / カリオカ）LP(レコード) / JPN 盤質B ¥1,700より 在庫1点
 - **Carioca** — [リトル･トレイン](https://diskunion.net/used/detail/1002771202)（CARIOCA (FUSION) / カリオカ）LP(レコード) / JPN 盤質B ¥780より 在庫2点
 - **Catalogue** — [HIGH GREY EFFECTIVE](https://diskunion.net/used/detail/1009269402)（CATALOGUE）ROCK / IMPORT 盤質B ¥1,900より 在庫1点
@@ -249,7 +242,6 @@
 - **Cluster** — [GROSSES WASSER](https://diskunion.net/used/detail/1002643618)（CLUSTER / クラスター）LP(レコード) / SKY (GER) / IMPORT / 1979 盤質B ¥10,850より 在庫2点
 - **Collage** — [COLLAGE](https://diskunion.net/used/detail/1003111948)（COLLAGE (US SOFT ROCK ON SMASH LABEL)）LP(レコード) / GEAR FAB / IMPORT / 2003 盤質B+ ¥1,100より 在庫1点
 - **Collage** — [GET IN TOUCH](https://diskunion.net/used/detail/1005190644)（COLLAGE）LP(レコード) / SOLAR / IMPORT 盤質B ¥2,250より 在庫1点
-- **Collage** — [GET IN TOUCH WITH ME](https://diskunion.net/used/detail/1000079258)（COLLAGE / コラージュ）12"(レコード) / IMPORT / IMPORT / 1999 盤質B ¥380より 在庫1点
 - **Collage** — [MIT DEN PUPPEN TANZEN](https://diskunion.net/used/detail/1009335692)（COLLAGE）12"(レコード) / OUTER EDGE / IMPORT 盤質B ¥1,900より 在庫1点
 - **Collage** — [SHINE THE LIGHT](https://diskunion.net/used/detail/1005011729)（COLLAGE / コラージュ）LP(レコード) / IMPORT / 1990 盤質B ¥2,450より 在庫1点
 - **Company** — [6](https://diskunion.net/used/detail/1002535959)（COMPANY / カンパニー）LP(レコード) / INCUS / IMPORT 盤質B ¥22,000より 在庫1点
@@ -382,7 +374,6 @@
 - **Ennio Morricone** — [IL MAESTRO E MARGHERITA (DALLA COLONNA ORIGINALE DEL FILM)](https://diskunion.net/used/detail/1008727422)（ENNIO MORRICONE）LP(レコード) / IMPORT 盤質B ¥1,600より 在庫1点
 - **Ennio Morricone** — [IL SERPENTE (LTD.ED.CLEAR PINK VINYL)](https://diskunion.net/used/detail/1008924992)（ENNIO MORRICONE / エンニオ・モリコーネ）LP(レコード) / AMS RECORD / IMPORT / 2024 盤質S ¥3,650より 在庫1点
 - **Ennio Morricone** — [LA CALIFFA](https://diskunion.net/used/detail/1002655512)（ENNIO MORRICONE / エンニオ・モリコーネ）LP(レコード) / IMPORT 盤質B ¥10,850より 在庫1点
-- **Ennio Morricone** — [LA COSA BUFFA](https://diskunion.net/used/detail/1009050118)（ENNIO MORRICONE / エンニオ・モリコーネ）CINEVOX / IMPORT 盤質B+ ¥3,500より 在庫1点
 - **Ennio Morricone** — [LA GABBIA](https://diskunion.net/used/detail/4000015422)（ENNIO MORRICONE / エンニオ・モリコーネ）LP(レコード) / GENERAL MUSIC / IMPORT / 1985 盤質B ¥1,625より 在庫2点
 - **Ennio Morricone** — [LE CLAN DES SICILIENS BOF](https://diskunion.net/used/detail/1008084072)（ENNIO MORRICONE / エンニオ・モリコーネ）LP(レコード) / DECCA / IMPORT / 2020 盤質B ¥3,650より 在庫1点
 - **Ennio Morricone** — [LE COLONNE SONORE DI](https://diskunion.net/used/detail/1006829499)（ENNIO MORRICONE / エンニオ・モリコーネ）RCA / IMPORT 盤質S ¥1,300より 在庫1点
@@ -397,7 +388,6 @@
 - **Ennio Morricone** — [MOSCA ADDIO](https://diskunion.net/used/detail/4005048296)（ENNIO MORRICONE / エンニオ・モリコーネ）LP(レコード) / CGD / IMPORT 盤質B ¥1,125より 在庫1点
 - **Ennio Morricone** — [MOSES](https://diskunion.net/used/detail/1003148666)（ENNIO MORRICONE / エンニオ・モリコーネ）LP(レコード) / IMPORT 盤質B ¥880より 在庫1点
 - **Ennio Morricone** — [MR.レディ MR.マダム2](https://diskunion.net/used/detail/4005017041)（ENNIO MORRICONE / エンニオ・モリコーネ）LP(レコード) / ポリドール / JPN 盤質B ¥490より 在庫1点
-- **Ennio Morricone** — [MUSICA SUL VELLUTO](https://diskunion.net/used/detail/1009050079)（ENNIO MORRICONE / エンニオ・モリコーネ）RCA / IMPORT 盤質B ¥3,500より 在庫1点
 - **Ennio Morricone** — [NHK ルーブル美術館](https://diskunion.net/used/detail/4005074034)（ENNIO MORRICONE / エンニオ・モリコーネ）LP(レコード) / JPN 盤質B ¥1,525より 在庫1点
 - **Ennio Morricone** — [NUDDU / A SOLO DI MARRANZANU](https://diskunion.net/used/detail/1009200166)（ENNIO MORRICONE / エンニオ・モリコーネ）7"(レコード) / IMPORT 盤質B ¥2,350より 在庫1点
 - **Ennio Morricone** — [O.S.T. METTI UNA SERA.. - 180g](https://diskunion.net/used/detail/4000247020)（ENNIO MORRICONE / エンニオ・モリコーネ）LP(レコード) / REDEMPTION / IMPORT 盤質B ¥2,250より 在庫1点
@@ -421,7 +411,6 @@
 - **Ennio Morricone** — [VERUSCHKA](https://diskunion.net/used/detail/4000014706)（ENNIO MORRICONE / エンニオ・モリコーネ）LP(レコード) / EASY TEMPO / IMPORT / 2003 盤質A ¥7,850より 在庫1点
 - **Ennio Morricone** — [アンタッチャブル](https://diskunion.net/used/detail/4005069056)（ENNIO MORRICONE / エンニオ・モリコーネ）LP(レコード) / JPN 盤質B+ ¥3,150より 在庫1点
 - **Ennio Morricone** — [エクソシスト2 リーガンのテーマ](https://diskunion.net/used/detail/1003241726)（ENNIO MORRICONE / エンニオ・モリコーネ）7"(レコード) / ワーナーミュージック / JPN 盤質B ¥680より 在庫6点
-- **Ennio Morricone** — [エスピオナージ](https://diskunion.net/used/detail/1002849868)（ENNIO MORRICONE / エンニオ・モリコーネ）LP(レコード) / ビクターエンタテインメント / JPN / 1973 盤質B+ ¥3,075より 在庫2点
 - **Ennio Morricone** — [エーゲ海に捧ぐ](https://diskunion.net/used/detail/1002712906)（ENNIO MORRICONE / エンニオ・モリコーネ）LP(レコード) / JPN / 1979 盤質B+ ¥680より 在庫5点
 - **Ennio Morricone** — [エーゲ海に捧ぐ](https://diskunion.net/used/detail/1002712525)（ENNIO MORRICONE / エンニオ・モリコーネ）7"(レコード) / MOVIE / JPN 盤質B ¥380より 在庫1点
 - **Ennio Morricone** — [オルカ](https://diskunion.net/used/detail/1005054663)（ENNIO MORRICONE / エンニオ・モリコーネ）LP(レコード) / 東宝レコード / JPN 盤質B+ ¥1,500より 在庫1点
@@ -445,7 +434,6 @@
 - **Ennio Morricone** — [華麗なる大泥棒](https://diskunion.net/used/detail/4005042287)（ENNIO MORRICONE / エンニオ・モリコーネ）7"(レコード) / MOVIE / JPN 盤質B ¥1,100より 在庫1点
 - **Ennio Morricone** — [遊星からの物体X](https://diskunion.net/used/detail/1002855579)（ENNIO MORRICONE / エンニオ・モリコーネ）LP(レコード) / ビクターエンタテインメント / JPN / 1982 盤質B+ ¥14,850より 在庫1点
 - **Ennio Morricone** — [非情の標的](https://diskunion.net/used/detail/4005007886)（ENNIO MORRICONE / エンニオ・モリコーネ）LP(レコード) / キングレコード / JPN / 1977 盤質B+ ¥1,625より 在庫1点
-- **Enny Kusrini** — [KETJEK KETJEK](https://diskunion.net/used/detail/1009300909)（ENNY KUSRINI, DJUM SUWARNI, O.K. BINTANG DJAKARTA PIM BUDIMAN）LP(レコード) / WORLD MUSIC / IMPORT 盤質B ¥2,450より 在庫1点
 - **Enrico Intra** — [JAZZ IN STUDIO](https://diskunion.net/used/detail/1001124295)（ENRICO INTRA / エンリコ・イントラ）LP(レコード) / REARWARD / IMPORT / 2008 盤質B ¥1,600より 在庫3点
 - **Ensemble 0** — [L'INCROYABLE FEMME DES NEIGES](https://diskunion.net/used/detail/1009200094)（ENSEMBLE 0 / アンサンブル 0）LP(レコード) / LAAPS / IMPORT / 2025 盤質S ¥3,650より 在庫1点
 - **Erich Ferstl** — [GUITARRESQUE](https://diskunion.net/used/detail/1008304706)（ERICH FERSTL）LP(レコード) / IMPORT 盤質B ¥1,500より 在庫1点
@@ -512,13 +500,11 @@
 - **Friedrich Gulda + Paul Fuchs + Limpe Fuchs** — [SCHUMANN: LIEDERKREIS](https://diskunion.net/used/detail/1002660119)（FRIEDRICH GULDA / フリードリヒ・グルダ）LP(レコード) / PHILIPS / IMPORT 盤質B ¥1,400より 在庫1点
 - **Friedrich Gulda + Paul Fuchs + Limpe Fuchs** — [イッツ・オール・ワン](https://diskunion.net/used/detail/1002717294)（FRIEDRICH GULDA / フリードリヒ・グルダ）LP(レコード) / 日本コロムビア / JPN 盤質B ¥680より 在庫2点
 - **Friedrich Gulda + Paul Fuchs + Limpe Fuchs** — [グルダ・ワークス / 0](https://diskunion.net/used/detail/1002794570)（FRIEDRICH GULDA / フリードリヒ・グルダ）LP(レコード) / ユニバーサルミュージック / JPN 盤質B+ ¥780より 在庫1点
-- **Friedrich Gulda + Paul Fuchs + Limpe Fuchs** — [ベートーヴェン: ピアノ協奏曲第4番](https://diskunion.net/used/detail/1008108420)（FRIEDRICH GULDA / フリードリヒ・グルダ）LP(レコード) / キングレコード / JPN / 1987 盤質B ¥2,650より 在庫1点
-- **Friedrich Gulda + Paul Fuchs + Limpe Fuchs** — [ベートーヴェン:ピアノ協奏曲第5番](https://diskunion.net/used/detail/1002751661)（FRIEDRICH GULDA / フリードリヒ・グルダ）LP(レコード) / キングレコード / JPN / 1980 盤質B+ ¥2,500より 在庫1点
 - **Friedrich Gulda + Paul Fuchs + Limpe Fuchs** — [ベートーヴェン:ピアノ協奏曲集 / 0](https://diskunion.net/used/detail/1002769963)（FRIEDRICH GULDA / フリードリヒ・グルダ）LP(レコード) / ユニバーサルミュージック / JPN 盤質B ¥1,100より 在庫1点
 - **Friedrich Gulda + Paul Fuchs + Limpe Fuchs** — [ベートーヴェン：ピアノ協奏曲第5番 「皇帝」](https://diskunion.net/used/detail/1002759624)（FRIEDRICH GULDA / フリードリヒ・グルダ）LP(レコード) / キングレコード / JPN / 1989 盤質B ¥2,850より 在庫1点
 - **Friedrich Gulda + Paul Fuchs + Limpe Fuchs** — [メッセージ・フロム・グルダ II](https://diskunion.net/used/detail/1002812973)（FRIEDRICH GULDA / フリードリヒ・グルダ）LP(レコード) / テイチク / JPN 盤質B ¥780より 在庫1点
 - **Friedrich Gulda + Paul Fuchs + Limpe Fuchs** — [世界音楽物語 / 0](https://diskunion.net/used/detail/1002781361)（FRIEDRICH GULDA / フリードリヒ・グルダ）LP(レコード) / ユニバーサルミュージック / JPN 盤質B ¥800より 在庫1点
-- **Gaetano liguori Ensemble** — [LA CANTATA ROSSA PER TALL EL ZAATAR](https://diskunion.net/used/detail/1009069717)（GAETANO LIGUORI / ゲターノ・リグオリ）LP(レコード) / BLACK SWEAT / IMPORT / 2025 盤質B ¥2,850より 在庫3点
+- **Gaetano liguori Ensemble** — [LA CANTATA ROSSA PER TALL EL ZAATAR](https://diskunion.net/used/detail/1009069717)（GAETANO LIGUORI / ゲターノ・リグオリ）LP(レコード) / BLACK SWEAT / IMPORT / 2025 盤質B+ ¥3,450より 在庫2点
 - **Ganelin + Tarasov** — [INVERSO](https://diskunion.net/used/detail/1002565911)（GANELIN/VYSHNIAUSKAS）LEO RECORDS / IMPORT 盤質B ¥3,450より 在庫1点
 - **Ganelin + Tarasov** — [JERUSALEM FEBRUARY CANTABILE](https://diskunion.net/used/detail/1000536695)（GANELIN TRIO / ガネリン・トリオ）LP(レコード) / LEO RECORDS / IMPORT / 1989 盤質B+ ¥3,650より 在庫1点
 - **Ganelin + Tarasov** — [NEW WINE](https://diskunion.net/used/detail/1008038484)（GANELIN TRIO / ガネリン・トリオ）LP(レコード) / LEO RECORDS / IMPORT / 1983 盤質B ¥3,650より 在庫1点
@@ -527,7 +513,6 @@
 - **George Gruntz** — [JAZZ SOUND-TRACK FROM MENTAL CRUELTY](https://diskunion.net/used/detail/1001477284)（GEORGE GRUNTZ / ジョルジュ・グルンツ）LP(レコード) / SONORAMA / IMPORT / 2011 盤質B ¥2,850より 在庫1点
 - **George Gruntz** — [THEATRE](https://diskunion.net/used/detail/1005129387)（GEORGE GRUNTZ CONCERTJAZZBAND）LP(レコード) / IMPORT / IMPORT / 1984 盤質B+ ¥2,250より 在庫1点
 - **Gerard Manset** — [LA MORT D'ORION](https://diskunion.net/used/detail/1002595873)（GERARD MANSET）LP(レコード) / PATHE MARCONI / IMPORT / 1978 盤質B ¥2,650より 在庫1点
-- **Giampiero Boneschi** — [MOOG MANDOLINS & MOONLIGHT](https://diskunion.net/used/detail/1009302376)（GIAMPIERO BONESCHI）LP(レコード) / DURIUM / IMPORT 盤質B ¥3,450より 在庫1点
 - **Gianni Marchetti** — [COLPO DI MANO](https://diskunion.net/used/detail/1007689147)（GIANNI MARCHETTI / ジャンニ・マルケッティ）CAM / IMPORT 盤質B ¥3,650より 在庫1点
 - **Gianni Marchetti** — [EQUINOX](https://diskunion.net/used/detail/1009000894)（GIANNI MARCHETTI / ジャンニ・マルケッティ）LP(レコード) / DIALOGO / IMPORT / 2025 盤質B+ ¥3,350より 在庫1点
 - **Gianni Marchetti** — [L'OCCHIO SELVAGGIO](https://diskunion.net/used/detail/4005024964)（GIANNI MARCHETTI / ジャンニ・マルケッティ）LP(レコード) / CAM / IMPORT 盤質B ¥8,950より 在庫1点
@@ -590,7 +575,7 @@
 - **Human Arts Ensemble** — [P'NKJ'ZZ](https://diskunion.net/used/detail/1000523660)（CHARLES BOBO SHAW / HUMAN ARTS ENSEMBLE / チャールズ・ボボ・ショウ&ヒューマン・アーツ・アンサンブル）LP(レコード) / MUSE RECORDS / IMPORT 盤質B ¥4,650より 在庫1点
 - **I Signori Della Galassia** — [MAMMA](https://diskunion.net/used/detail/1008519735)（I SIGNORI DELLA GALASSIA）7"(レコード) / DURIUM / IMPORT 盤質B ¥2,450より 在庫1点
 - **Igor Wakhevitch** — [HATHOR](https://diskunion.net/used/detail/1006694017)（IGOR WAKHEVITCH）LP(レコード) / ATLANTIC / IMPORT / 1973 盤質B+ ¥20,000より 在庫1点
-- **Imitation** — [オリジナル](https://diskunion.net/used/detail/1003231436)（IMITATION）LP(レコード) / JPN / 1980 盤質B ¥780より 在庫3点
+- **Imitation** — [オリジナル](https://diskunion.net/used/detail/1003231436)（IMITATION）LP(レコード) / JPN / 1980 盤質B ¥780より 在庫2点
 - **Imitation** — [キヤンデイイズアマン](https://diskunion.net/used/detail/1005157894)（IMITATION）7"(レコード) / ポリスター / JPN 盤質B+ ¥1,300より 在庫2点
 - **Impact** — [I'M HERE](https://diskunion.net/used/detail/1002934750)（IMPACT (80'S SOUL)）IMPORT 盤質B+ ¥680より 在庫1点
 - **Impact** — [IMPACT](https://diskunion.net/used/detail/1003045245)（IMPACT (SOUL) / インパクト）LP(レコード) / IMPORT 盤質B ¥1,500より 在庫1点
@@ -623,7 +608,6 @@
 - **Joe Jones** — [TO TADD WITH LOVE](https://diskunion.net/used/detail/1001803734)（PHILLY JOE JONES / フィリー・ジョー・ジョーンズ）LP(レコード) / UPTOWN / IMPORT 盤質B ¥2,050より 在庫1点
 - **Joe Jones** — [TOGETHER!](https://diskunion.net/used/detail/1003046429)（PHILLY JOE JONES / フィリー・ジョー・ジョーンズ）LP(レコード) / ATLANTIC / IMPORT / 1964 盤質B ¥980より 在庫2点
 - **Joe Jones** — [WHAT IT IS](https://diskunion.net/used/detail/1002964232)（IVAN BOOGALOO JOE JONES / アイヴァン・ブーガルー・ジョー・ジョーンズ）LP(レコード) / PRESTIGE / IMPORT 盤質B ¥3,050より 在庫1点
-- **Joe Jones** — [ジョー･ジョーンズ･スペシャル](https://diskunion.net/used/detail/1002755174)（JOE JONES / ジョー・ジョーンズ）LP(レコード) / キングレコード / JPN 盤質B+ ¥680より 在庫1点
 - **Joe Jones** — [トウゲザ-](https://diskunion.net/used/detail/1002862574)（PHILLY JOE JONES / フィリー・ジョー・ジョーンズ）JPN 盤質B+ ¥1,900より 在庫1点
 - **Joe Jones** — [ブル-スフオ-ドラキユラ](https://diskunion.net/used/detail/1002847486)（PHILLY JOE JONES / フィリー・ジョー・ジョーンズ）LP(レコード) / JAZZ / JPN 盤質B ¥680より 在庫1点
 - **Joe Jones** — [ブルースフオードラキユラ](https://diskunion.net/used/detail/1005404109)（PHILLY JOE JONES / フィリー・ジョー・ジョーンズ）ビクター / JPN 盤質B ¥2,750より 在庫1点
@@ -631,7 +615,7 @@
 - **Joe Jones** — [メインマン](https://diskunion.net/used/detail/1002772284)（JOE JONES / ジョー・ジョーンズ）ユニバーサルミュージック / JPN 盤質B+ ¥1,100より 在庫1点
 - **Joe McPhee and John Snyder** — [DEFIANT JAZZ: A JOE MCPHEE TASTER](https://diskunion.net/used/detail/1009131787)（JOE MCPHEE / ジョー・マクフィー）LP(レコード) / CORBETT VS DEMPSEY / IMPORT / 2026 盤質S ¥4,200より 在庫1点
 - **Joe McPhee and John Snyder** — [TRINITY](https://diskunion.net/used/detail/1008437324)（JOE MCPHEE）LP(レコード) / JAZZ / IMPORT 盤質B ¥32,500より 在庫1点
-- **John Adams** — [JOHN ADAMS: HARMONIUM](https://diskunion.net/used/detail/1002618886)（JOHN ADAMS (COMPOSER) / ジョン・アダムズ）LP(レコード) / ECM / IMPORT / 1984 盤質B ¥2,650より 在庫4点
+- **John Adams** — [JOHN ADAMS: HARMONIUM](https://diskunion.net/used/detail/1002618886)（JOHN ADAMS (COMPOSER) / ジョン・アダムズ）LP(レコード) / ECM / IMPORT / 1984 盤質B ¥2,650より 在庫3点
 - **John Adams** — [ハーモニューム](https://diskunion.net/used/detail/1002782343)（JOHN ADAMS (COMPOSER) / ジョン・アダムズ）LP(レコード) / JPN 盤質B+ ¥2,450より 在庫1点
 - **John Greaves + Peter Blegvad + Lisa Herman** — [DOWNTIME](https://diskunion.net/used/detail/1005131413)（PETER BLEGVAD / ピーター・ブレグヴァド）IMPORT 盤質B ¥1,500より 在庫2点
 - **John Greaves + Peter Blegvad + Lisa Herman** — [キュー･ローン](https://diskunion.net/used/detail/1002855901)（JOHN GREAVES / ジョン・グリーヴス）LP(レコード) / JPN / 1981 盤質B ¥1,500より 在庫2点
@@ -653,19 +637,19 @@
 - **Karin Krog** — [SONG FOR YOU](https://diskunion.net/used/detail/1002917019)（KARIN KROG / カーリン・クローグ）LP(レコード) / PHONTASTIC / IMPORT 盤質B ¥980より 在庫1点
 - **Karin Krog** — [TWO OF A KIND](https://diskunion.net/used/detail/1002916575)（KARIN KROG / カーリン・クローグ）LP(レコード) / FOUR LEAF CLOVER / IMPORT / 1982 盤質B ¥680より 在庫3点
 - **Karin Krog** — [WITH MALICE TOWARDS NONE](https://diskunion.net/used/detail/1002916162)（KARIN KROG / カーリン・クローグ）LP(レコード) / BLUEBELL / IMPORT / 1980 盤質B ¥680より 在庫1点
-- **Karin Krog** — [アイリメンバ-ユ-](https://diskunion.net/used/detail/1002872256)（KARIN KROG / カーリン・クローグ）LP(レコード) / JAZZ / JPN 盤質B+ ¥680より 在庫2点
+- **Karin Krog** — [アイリメンバ-ユ-](https://diskunion.net/used/detail/1002872256)（KARIN KROG / カーリン・クローグ）LP(レコード) / JAZZ / JPN 盤質B+ ¥680より 在庫1点
 - **Karin Krog** — [ウイズマリ-ストウワ-ドナン](https://diskunion.net/used/detail/1002872259)（KARIN KROG / カーリン・クローグ）JPN 盤質A ¥480より 在庫2点
 - **Karin Krog** — [ジヤズモ-メンツ](https://diskunion.net/used/detail/1002812815)（KARIN KROG / カーリン・クローグ）LP(レコード) / JAZZ / JPN 盤質B+ ¥1,100より 在庫1点
 - **Karin Krog** — [ジヤズモ-メンツ](https://diskunion.net/used/detail/1005345190)（KARIN KROG / カーリン・クローグ）LP(レコード) / テイチク / JPN 盤質B ¥2,450より 在庫1点
 - **Karin Krog** — [ジヨ-ジガ-シユインオウタウ](https://diskunion.net/used/detail/1003232750)（KARIN KROG / カーリン・クローグ）日本フォノグラム / JPN 盤質B ¥2,850より 在庫1点
 - **Karin Krog** — [スウィンギン･アライバル](https://diskunion.net/used/detail/1002872254)（KARIN KROG / カーリン・クローグ）LP(レコード) / JPN 盤質B ¥880より 在庫2点
 - **Karin Krog** — [ハイフライ](https://diskunion.net/used/detail/1005018590)（KARIN KROG / カーリン・クローグ）キングレコード / JPN 盤質B+ ¥580より 在庫1点
-- **Karin Krog** — [バイ･マイセルフ](https://diskunion.net/used/detail/1002790373)（KARIN KROG / カーリン・クローグ）LP(レコード) / 日本フォノグラム / JPN / 1976 盤質B+ ¥3,500より 在庫2点
+- **Karin Krog** — [バイ･マイセルフ](https://diskunion.net/used/detail/1002790373)（KARIN KROG / カーリン・クローグ）LP(レコード) / 日本フォノグラム / JPN / 1976 盤質B ¥3,850より 在庫1点
 - **Karin Krog** — [ブル-スアンドバラ-ド](https://diskunion.net/used/detail/1005079322)（KARIN KROG / カーリン・クローグ）キングレコード / JPN 盤質B+ ¥780より 在庫1点
 - **Karin Krog** — [ブル-スアンドバラツズ](https://diskunion.net/used/detail/1002812709)（KARIN KROG / カーリン・クローグ）LP(レコード) / JAZZ / JPN 盤質B ¥680より 在庫2点
 - **Karin Krog** — [ブルース･アンド･バラード](https://diskunion.net/used/detail/1002813508)（KARIN KROG / カーリン・クローグ）LP(レコード) / JPN 盤質B ¥980より 在庫3点
 - **Karin Krog** — [ブルース･アンド･バラード](https://diskunion.net/used/detail/1002812710)（KARIN KROG & DEXTER GORDON / カーリン・クローグ&デクスター・ゴードン）LP(レコード) / テイチク / JPN 盤質B ¥1,100より 在庫3点
-- **Karin Krog** — [マルメ･セッション](https://diskunion.net/used/detail/1002805298)（KARIN KROG / カーリン・クローグ）LP(レコード) / RVC / JPN 盤質B ¥680より 在庫3点
+- **Karin Krog** — [マルメ･セッション](https://diskunion.net/used/detail/1002805298)（KARIN KROG / カーリン・クローグ）LP(レコード) / RVC / JPN 盤質B ¥680より 在庫2点
 - **Karin Krog** — [マルモセツシヨン](https://diskunion.net/used/detail/1002806284)（KARIN KROG / カーリン・クローグ）LP(レコード) / JAZZ / JPN 盤質B ¥1,600より 在庫1点
 - **Keshavan Maslak** — [BIG TIME](https://diskunion.net/used/detail/1006018564)（KESHAVAN MASLAK / ケシャヴァン・マスラク）LP(レコード) / IMPORT / 1983 盤質B ¥680より 在庫2点
 - **Keshavan Maslak** — [BLASTER MASTER](https://diskunion.net/used/detail/1002681759)（KESHAVAN MASLAK / ケシャヴァン・マスラク）LP(レコード) / BLACK SAINT / IMPORT / 1984 盤質B+ ¥880より 在庫1点
@@ -705,20 +689,20 @@
 - **Lol Coxhill** — [COXHILL/MILLER/MILLER/COXHILL](https://diskunion.net/used/detail/1002543049)（LOL COXHILL/STEVE MILLER / ロル・コックスヒル&スティーヴ・ミラー）LP(レコード) / CAROLINE INTERNATIONAL / IMPORT / 1973 盤質B+ ¥6,750より 在庫2点
 - **Luciano Michelini / Bana Sissokho** — [ブラック・デカメロン](https://diskunion.net/used/detail/1007304058)（LUCIANO MICHELINI / ルチアーノ・ミケリーニ）LP(レコード) / JPN 盤質B ¥10,850より 在庫1点
 - **Luis Bacalov** — [DJANGO ORIGINAL MOTION PICTURE SOUNDTRACK](https://diskunion.net/used/detail/4005005116)（LUIS BACALOV / ルイス・バカロフ）LP(レコード) / RCA / IMPORT / 1985 盤質B ¥3,850より 在庫1点
-- **Luli e Lucina** — [LULI / ルリ](https://diskunion.net/used/detail/1008787077)（LULI / ルリ）LP(レコード) / クリンク / JPN / 2024 盤質A ¥7,250より 在庫3点
-- **Luli e Lucina** — [バレイロ / ミッサォン / BALEIRO / MISSAO](https://diskunion.net/used/detail/1008755293)（LULI / ルリ）7"(レコード) / Série Teorema / JPN / 2023 盤質B+ ¥8,850より 在庫2点
+- **Luli & Lucinha** — [LULI / ルリ](https://diskunion.net/used/detail/1008787077)（LULI / ルリ）LP(レコード) / クリンク / JPN / 2024 盤質A ¥7,250より 在庫3点
+- **Luli & Lucinha** — [バレイロ / ミッサォン / BALEIRO / MISSAO](https://diskunion.net/used/detail/1008755293)（LULI / ルリ）7"(レコード) / Série Teorema / JPN / 2023 盤質B+ ¥8,850より 在庫2点
 - **Makam** — [BLINDED BY THE EXIT LIGHT](https://diskunion.net/used/detail/1007480145)（MAKAM）12"(レコード) / AMULETT / IMPORT / 2017 盤質B ¥680より 在庫1点
 - **Makam** — [DEKMANTEL ANNIVERSARY SERIES:PART 2](https://diskunion.net/used/detail/1001628507)（V.A.(AWANTO 3/MAKAM/LONE)）12"(レコード) / DEKMANTEL / IMPORT / 2012 盤質B ¥2,250より 在庫2点
 - **Makam** — [DREAMS OF TOMORROW](https://diskunion.net/used/detail/1008315884)（MAKAM）LP(レコード) / TECHNO / IMPORT 盤質B ¥3,050より 在庫1点
 - **Marc Moulin + Leon Geuens** — [BALL OF EYES (REISSUE)](https://diskunion.net/used/detail/1001376125)（PLACEBO (MARC MOULIN) / プラシーボ (マーク・ムーラン)）LP(レコード) / IMPORT / 2011 盤質B ¥6,050より 在庫1点
 - **Marc Moulin + Leon Geuens** — [TENOR](https://diskunion.net/used/detail/1008403100)（MARC MOULIN / マーク・ムーラン）LP(レコード) / BLUE NOTE / IMPORT 盤質B ¥800より 在庫1点
 - **Marc Moulin + Leon Geuens** — [オンリー・ナインティーン(LP)](https://diskunion.net/used/detail/1008110690)（PLACEBO (MARC MOULIN) / プラシーボ (マーク・ムーラン)）LP(レコード) / P-VINE / JPN / 2020 盤質A ¥4,650より 在庫1点
-- **Marcello Giombini** — [EHI AMICO... C'E' SABATA. HAI CHIUSO!](https://diskunion.net/used/detail/1009181527)（MARCELLO GIOMBINI / マルチェロ・ジョンビーニ）LP(レコード)+CD / SAIFAM / IMPORT / 2026 盤質S ¥2,650より 在庫2点
+- **Marcello Giombini** — [EHI AMICO... C'E' SABATA. HAI CHIUSO!](https://diskunion.net/used/detail/1009181527)（MARCELLO GIOMBINI / マルチェロ・ジョンビーニ）LP(レコード)+CD / SAIFAM / IMPORT / 2026 盤質S ¥2,650より 在庫1点
 - **Marco Bosco** — [FRAGMENTOS DA CASA](https://diskunion.net/used/detail/1006709653)（MARCO BOSCO / マルコ・ボスコ）LP(レコード) / CARMO / IMPORT / 1986 盤質B ¥17,000より 在庫1点
 - **Mario Nascimbene / Francesco De Masi** — [ONE MILLION YEARS B.C.](https://diskunion.net/used/detail/4005048566)（MARIO NASCIMBENE / マリオ・ナシンベーネ）LP(レコード) / MOVIE / IMPORT 盤質B ¥1,100より 在庫1点
 - **Mario Nascimbene / Francesco De Masi** — [SOLOMON AND SHEBA](https://diskunion.net/used/detail/1008582803)（MARIO NASCIMBENE / マリオ・ナシンベーネ）LP(レコード) / MOVIE / IMPORT 盤質B ¥480より 在庫1点
 - **Martina E Rosina De Peira E Jacmelina** — [CENTRAL PARK](https://diskunion.net/used/detail/1008463341)（MARTINA）7"(レコード) / BRASS RECORDS / IMPORT 盤質B ¥580より 在庫1点
-- **Marvelous Band** — [WHERE'S THE PARTY AT?](https://diskunion.net/used/detail/1000011040)（CASH MONEY & MARVELOUS）LP(レコード) / IMPORT 盤質B ¥580より 在庫2点
+- **Marvelous Band** — [WHERE'S THE PARTY AT?](https://diskunion.net/used/detail/1000011040)（CASH MONEY & MARVELOUS）LP(レコード) / IMPORT 盤質B ¥780より 在庫1点
 - **Mary Lou Williams** — [BLACK LAND OF THE NILE + COMMISION SONG #3](https://diskunion.net/used/detail/1000423460)（MASEQUA MYERS & JAMI AYINDE + MARY LOU WILLIAMS）7"(レコード) / JAZZMAN / IMPORT / 2004 盤質B ¥2,850より 在庫1点
 - **Mauricio Kagel** — [ACUSTICA](https://diskunion.net/used/detail/1008198776)（MAURICIO KAGEL / マウリシオ・カーゲル）LP(レコード) / DEUTSCHE GRAMMOPHON / IMPORT 盤質B+ ¥26,850より 在庫1点
 - **Mauro Pagani** — [SOGNO DI UNA NOTTE D](https://diskunion.net/used/detail/1005170059)（MAURO PAGANI / マウロ・パガーニ）LPX99 / IMPORT 盤質B ¥3,650より 在庫1点
@@ -763,7 +747,7 @@
 - **Nurse With Wound** — [SIMPLE HEADPHONE MIND(VINYL)](https://diskunion.net/used/detail/1000534055)（STEREOLAB:NURSE WITH WOUND）LP(レコード) / DUOPHONIC SUPER / IMPORT / 1997 盤質B ¥15,850より 在庫1点
 - **O Yuki Conjugate** — [TENSION OF OPPOSITES VOLS 1 & 2](https://diskunion.net/used/detail/1008605162)（O YUKI CONJUGATE）LP(レコード) / WORLD OF ECHO / IMPORT / 2022 盤質B ¥2,650より 在庫1点
 - **Okay Temiz** — [DOKUZ SEKIZ / DENIZALTI RUZGARLARI](https://diskunion.net/used/detail/1007526720)（OKAY TEMIZ / オカイ・テミズ）7"(レコード) / ARSIVPLAK / IMPORT / 2018 盤質B+ ¥4,650より 在庫1点
-- **Orient Express** — [LIZ DAMON'S ORIENT EXPRESS](https://diskunion.net/used/detail/1007166844)（LIZ DAMON'S ORIENT EXPRESS / リズ・ダモンズ・オリエント・エキスプレス）LP(レコード) / WHITE WHALE / IMPORT 盤質B ¥780より 在庫5点
+- **Orient Express** — [LIZ DAMON'S ORIENT EXPRESS](https://diskunion.net/used/detail/1007166844)（LIZ DAMON'S ORIENT EXPRESS / リズ・ダモンズ・オリエント・エキスプレス）LP(レコード) / WHITE WHALE / IMPORT 盤質B ¥980より 在庫3点
 - **Orient Express** — [THE ORIENT EXPRESS (LP)](https://diskunion.net/used/detail/1008969960)（ORIENT EXPRESS）LP(レコード) / ENDLESS HAPPINESS / IMPORT / 2025 盤質B ¥1,500より 在庫1点
 - **Otomo Yoshihide & Ami Yamasaki with Uchinokura Dam Orchestra** — [ReddTemple + Otomo Yoshihide](https://diskunion.net/used/detail/1006575842)（ReddTemple + Otomo Yoshihide）12"(レコード) / ReddTemple / JPN / 2015 盤質B ¥2,250より 在庫1点
 - **Pascal Comelade** — [ARQUITECTURA PRIMERA](https://diskunion.net/used/detail/1007763772)（PASCAL COMELADE & IVETTE NADAL）7"(レコード) / DISCMEDI / IMPORT / 2018 盤質S ¥880より 在庫1点
@@ -817,14 +801,14 @@
 - **Peter Hammill & Guy Evans** — [FOOLS MATE](https://diskunion.net/used/detail/1005539157)（PETER HAMMILL / ピーター・ハミル）LP(レコード) / CHARISMA / IMPORT / 1971 盤質B ¥15,000より 在庫3点
 - **Peter Hammill & Guy Evans** — [IN A FOREIGN TOWN](https://diskunion.net/used/detail/1005264975)（PETER HAMMILL / ピーター・ハミル）LP(レコード) / IMPORT 盤質B+ ¥880より 在庫1点
 - **Peter Hammill & Guy Evans** — [IN CAMERA](https://diskunion.net/used/detail/1002533339)（PETER HAMMILL / ピーター・ハミル）LP(レコード) / CHARISMA / IMPORT 盤質B ¥3,450より 在庫1点
-- **Peter Hammill & Guy Evans** — [MARGIN](https://diskunion.net/used/detail/1002891548)（PETER HAMMILL / ピーター・ハミル）LP(レコード) / IMPORT 盤質B+ ¥1,100より 在庫3点
+- **Peter Hammill & Guy Evans** — [MARGIN](https://diskunion.net/used/detail/1002891548)（PETER HAMMILL / ピーター・ハミル）LP(レコード) / IMPORT 盤質B+ ¥1,100より 在庫2点
 - **Peter Hammill & Guy Evans** — [NADIR'S BIG CHANCE](https://diskunion.net/used/detail/1002533345)（PETER HAMMILL / ピーター・ハミル）LP(レコード) / IMPORT 盤質B ¥4,650より 在庫1点
 - **Peter Hammill & Guy Evans** — [NADIR'S BIG CHANCE](https://diskunion.net/used/detail/1002655716)（PETER HAMMILL / ピーター・ハミル）CHARISMA / IMPORT 盤質B ¥780より 在庫1点
 - **Peter Hammill & Guy Evans** — [OTHER WORLD - 180g LIMITED VINYL](https://diskunion.net/used/detail/1006004983)（PETER HAMMILL/GARY LUCAS / ピーター・ハミル&ゲイリー・ルーカス）LP(レコード) / ESOTERIC ANTENNA / IMPORT / 2014 盤質S ¥3,250より 在庫1点
 - **Peter Hammill & Guy Evans** — [OVER](https://diskunion.net/used/detail/1002533362)（PETER HAMMILL / ピーター・ハミル）LP(レコード) / IMPORT 盤質B ¥1,900より 在庫1点
 - **Peter Hammill & Guy Evans** — [ROARING FORTIES](https://diskunion.net/used/detail/1006425808)（PETER HAMMILL）LP(レコード) / PROGRE / IMPORT 盤質B+ ¥5,750より 在庫1点
 - **Peter Hammill & Guy Evans** — [SILENT CORNER AND THE EMPTY STAGE](https://diskunion.net/used/detail/1002533335)（PETER HAMMILL / ピーター・ハミル）LP(レコード) / IMPORT 盤質B+ ¥3,250より 在庫1点
-- **Peter Hammill & Guy Evans** — [SKIN](https://diskunion.net/used/detail/1002560736)（PETER HAMMILL / ピーター・ハミル）LP(レコード) / IMPORT 盤質B ¥480より 在庫3点
+- **Peter Hammill & Guy Evans** — [SKIN](https://diskunion.net/used/detail/1002560736)（PETER HAMMILL / ピーター・ハミル）LP(レコード) / IMPORT 盤質B ¥680より 在庫2点
 - **Peter Hammill & Guy Evans** — [フールズ･メイト](https://diskunion.net/used/detail/1002791575)（PETER HAMMILL / ピーター・ハミル）LP(レコード) / 日本フォノグラム / JPN / 1978 盤質B ¥1,100より 在庫2点
 - **Philip Glass** — [GLASS:SATYAGRAHA](https://diskunion.net/used/detail/1002655371)（PHILIP GLASS / フィリップ・グラス）LP(レコード) / CBS / IMPORT / 1985 盤質B ¥3,650より 在庫1点
 - **Philip Glass** — [KOYAANISQATSI](https://diskunion.net/used/detail/4005016214)（PHILIP GLASS / フィリップ・グラス）ISLAND / IMPORT 盤質B ¥2,250より 在庫1点
@@ -852,11 +836,10 @@
 - **Piero Umiliani** — [Ｉ ＰＩＡＣＥＲＩ ＰＲＯＩＢＩＴＩ](https://diskunion.net/used/detail/1000981459)（PIERO UMILIANI / ピエロ・ウミリアーニ）LP(レコード) / THINK! RECORDS / JPN / 2008 盤質A ¥6,750より 在庫1点
 - **Pierre Henry** — [APOCALYPSE DE JEAN 2](https://diskunion.net/used/detail/1002596473)（PIERRE HENRY / ピエール・アンリ）LP(レコード) / PHILIPS / IMPORT 盤質B ¥8,850より 在庫1点
 - **Pierre Henry** — [MESSE POUR LE TEMPS PRESENT](https://diskunion.net/used/detail/1000043350)（PIERRE HENRY / ピエール・アンリ）LP(レコード) / IMPORT / 1997 盤質B ¥2,650より 在庫2点
-- **Pierre Henry** — [UN MONDE LACERE (LP)](https://diskunion.net/used/detail/1008201500)（PIERRE HENRY / ピエール・アンリ）LP(レコード) / TRANSVERSALES DISQUES / IMPORT / 2021 盤質B ¥1,950より 在庫1点
 - **Popol Vuh** — [AFFENSTUNDE](https://diskunion.net/used/detail/1006667013)（POPOL VUH (GER) / ポポル・ヴー）LP(レコード) / LIBERTY / IMPORT / 1970 盤質B ¥46,850より 在庫1点
 - **Popol Vuh** — [BRUDER DES SCHATTENS - SOHNE DES LICHTS](https://diskunion.net/used/detail/1005462019)（POPOL VUH (GER) / ポポル・ヴー）LP(レコード) / BRAIN / IMPORT / 1978 盤質B+ ¥15,850より 在庫1点
 - **Popol Vuh** — [DAS HOHELIED SALOMOS](https://diskunion.net/used/detail/1005261835)（POPOL VUH (GER) / ポポル・ヴー）LP(レコード) / UNITED ARTISTS / IMPORT / 1975 盤質B+ ¥36,850より 在庫1点
-- **Popol Vuh** — [EINSJAGER & SIEBENJAGER](https://diskunion.net/used/detail/1002892020)（POPOL VUH (GER) / ポポル・ヴー）LP(レコード) / KOSMISCHE MUSIK / IMPORT / 1975 盤質B+ ¥4,250より 在庫2点
+- **Popol Vuh** — [EINSJAGER & SIEBENJAGER](https://diskunion.net/used/detail/1002892020)（POPOL VUH (GER) / ポポル・ヴー）LP(レコード) / KOSMISCHE MUSIK / IMPORT / 1975 盤質B+ ¥26,000より 在庫1点
 - **Popol Vuh** — [EINSJAGER & SIEBENJAGER: LIMITED VINYL](https://diskunion.net/used/detail/1009235635)（POPOL VUH (GER) / ポポル・ヴー）LP(レコード) / ESOTERIC RECORDINGS / IMPORT / 2026 盤質S ¥4,550より 在庫1点
 - **Popol Vuh** — [HOSIANNA MANTRA](https://diskunion.net/used/detail/1002640465)（POPOL VUH (GER) / ポポル・ヴー）LP(レコード) / PILZ / IMPORT / 1972 盤質B+ ¥13,850より 在庫1点
 - **Popol Vuh** — [POPOL VUH](https://diskunion.net/used/detail/1002894476)（POPOL VUH (NOR) / ポポル・ヴー）LP(レコード) / IMPORT 盤質B+ ¥24,850より 在庫2点
@@ -880,14 +863,13 @@
 - **Robbie Basho** — [CONTEMPORARY GUITAR](https://diskunion.net/used/detail/1006642083)（ROBBIE BASHO / ロビー・バショウ）LP(レコード) / IMPORT 盤質B ¥4,850より 在庫1点
 - **Roberto Cacciapaglia** — [GENERAZIONI DEL CIELO](https://diskunion.net/used/detail/1002682948)（ROBERTO CACCIAPAGLIA / ロベルト・カッチャパーリア）LP(レコード) / FONIT CETRA / IMPORT / 1986 盤質B+ ¥4,250より 在庫1点
 - **Roberto De Simone + Nuova Compagnia Di Canto Popolare** — [IO NARCISO IO](https://diskunion.net/used/detail/1002684085)（ROBERTO DE SIMONE）LP(レコード) / IMPORT 盤質B ¥3,250より 在庫1点
-- **Ron Geesin** — [MUSIC FROM THE BODY](https://diskunion.net/used/detail/1002561909)（RON GEESIN/ROGER WATERS / ロン・ギーシン&ロジャー・ウォータース）LP(レコード) / HARVEST / IMPORT / 1970 盤質B ¥2,650より 在庫3点
+- **Ron Geesin** — [MUSIC FROM THE BODY](https://diskunion.net/used/detail/1002561909)（RON GEESIN/ROGER WATERS / ロン・ギーシン&ロジャー・ウォータース）LP(レコード) / HARVEST / IMPORT / 1970 盤質B ¥2,650より 在庫2点
 - **Ron Geesin** — [MUSIC FROM THE BODY](https://diskunion.net/used/detail/1006966350)（RON GEESIN/ROGER WATERS / ロン・ギーシン&ロジャー・ウォータース）LP(レコード) / EMI / IMPORT / 1987 盤質B+ ¥1,900より 在庫1点
 - **Rudiger Carl** — [VERY CENTRE OF MIDDLE EUROPE](https://diskunion.net/used/detail/1009318721)（IRENE SCHWEIZER,RUDIGER CARL）LP(レコード) / IMPORT 盤質B ¥5,050より 在庫1点
 - **Ruins** — [0'33"](https://diskunion.net/used/detail/1000515771)（RUINS / ルインズ）7"(レコード) / JPN / 1993 盤質B+ ¥2,650より 在庫3点
 - **Ruins** — [RUINS III](https://diskunion.net/used/detail/1002839446)（RUINS / ルインズ）LP(レコード) / トランソニック・レコーズ / JPN / 1988 盤質B ¥3,850より 在庫2点
 - **Ruth Anderson / Annea Lockwood** — [TETE-A-TETE](https://diskunion.net/used/detail/1008657665)（RUTH ANDERSON & ANNEA LOCKWOOD）LP(レコード) / ERGOT RECORDS / IMPORT / 2023 盤質B ¥3,850より 在庫2点
 - **Sakis Papadimitriou** — [PIANO PLAYS](https://diskunion.net/used/detail/1002565907)（SAKIS PAPADIMITRIOU）LP(レコード) / LEO RECORDS / IMPORT / 1983 盤質B ¥2,850より 在庫1点
-- **Savant** — [ARTIFICIAL DANCE (LP)](https://diskunion.net/used/detail/1006798373)（SAVANT）LP(レコード) / RVNG INTL. / IMPORT / 2015 盤質B ¥4,650より 在庫1点
 - **Sebastiao Tapajos + Pedro Dos Santos** — [セイナルダイチ](https://diskunion.net/used/detail/1006014035)（SEBASTIAO TAPAJOS / セバスチャン・タパジョス）テイチク / JPN 盤質B ¥2,450より 在庫1点
 - **Sebastiao Tapajos + Pedro Dos Santos** — [ブラジリアン･ギターの詩情](https://diskunion.net/used/detail/1002806688)（SEBASTIAO TAPAJOS / セバスチャン・タパジョス）LP(レコード) / RVC / JPN / 1980 盤質B ¥2,350より 在庫2点
 - **Sebastiao Tapajos + Pedro Dos Santos** — [ブラジルノシジヨウ](https://diskunion.net/used/detail/1002846627)（SEBASTIAO TAPAJOS / セバスチャン・タパジョス）ビクター / JPN 盤質B ¥3,650より 在庫1点
@@ -904,9 +886,9 @@
 - **Smiley** — [NICE UP THE DANCE](https://diskunion.net/used/detail/1003255253)（MICHIGAN & SMILEY / ミシガン・アンド・スマイリー）7"(レコード) / STUDIO ONE / IMPORT 盤質B ¥1,700より 在庫1点
 - **Smiley** — [WHAT A TING / MURDER AT STRANGE MANOR](https://diskunion.net/used/detail/1008048834)（MICHIGAN & SMILEY / RAY JACILDO）7"(レコード) / WORLD MUSIC / IMPORT 盤質B ¥1,200より 在庫1点
 - **Soft Verdict** — [VERGESSEN](https://diskunion.net/used/detail/1002655996)（SOFT VERDICT / ソフト・ヴァーディクト）LP(レコード) / CREPUSCULE / IMPORT 盤質B ¥1,550より 在庫3点
-- **Soft Verdict** — [ストラッグル･フォー･プレジャー](https://diskunion.net/used/detail/1006111107)（SOFT VERDICT / ソフト・ヴァーディクト）LP(レコード) / 新星堂 / JPN / 1985 盤質B ¥1,500より 在庫3点
+- **Soft Verdict** — [ストラッグル･フォー･プレジャー](https://diskunion.net/used/detail/1006111107)（SOFT VERDICT / ソフト・ヴァーディクト）LP(レコード) / 新星堂 / JPN / 1985 盤質B ¥2,150より 在庫2点
 - **Sonny Sharrock** — [MONKEY-POCKIE-BOO](https://diskunion.net/used/detail/1002537678)（SONNY SHARROCK / ソニー・シャーロック）AFFINITY / IMPORT 盤質B ¥1,900より 在庫1点
-- **SOS** — [DIAMONDS IN A RAW](https://diskunion.net/used/detail/1005126282)（S.O.S. BAND / S.O.S. バンド）LP(レコード) / IMPORT 盤質B+ ¥880より 在庫2点
+- **SOS** — [DIAMONDS IN A RAW](https://diskunion.net/used/detail/1005126282)（S.O.S. BAND / S.O.S. バンド）LP(レコード) / IMPORT 盤質B+ ¥880より 在庫1点
 - **SOS** — [I'M STILL MISSING YOUR LOVE](https://diskunion.net/used/detail/1005243456)（S.O.S. BAND / S.O.S. バンド）12"(レコード) / TABU RECORDS / IMPORT / 1989 盤質B ¥380より 在庫1点
 - **SOS** — [JUST BE GOOD TO ME](https://diskunion.net/used/detail/1007372752)（S.O.S. BAND / S.O.S. バンド）7"(レコード) / TABU RECORDS / IMPORT 盤質B ¥680より 在庫2点
 - **SOS** — [JUST THE WAY YOU LIK](https://diskunion.net/used/detail/1002925935)（SOS BAND）IMPORT 盤質B+ ¥880より 在庫1点
@@ -929,7 +911,7 @@
 - **Steve Lacy** — [HIGH, LOW AND OLDER](https://diskunion.net/used/detail/1000536635)（STEVE LACY / スティーヴ・レイシー）LP(レコード) / CLAXON / IMPORT / 1979 盤質B ¥3,250より 在庫1点
 - **Steve Lacy** — [LIVE AT YOSHI'S 1994](https://diskunion.net/used/detail/1009201961)（MAL WALDRON & STEVE LACY / マル・ウォルドロン＆スティーヴ・レイシー）LP(レコード) / ELEMENTAL MUSIC / IMPORT / 2026 盤質S ¥3,980より 在庫3点
 - **Steve Lacy** — [LUMPS](https://diskunion.net/used/detail/1005102590)（STEVE LACY / スティーヴ・レイシー）LP(レコード) / JAZZ / IMPORT 盤質B ¥12,850より 在庫1点
-- **Steve Lacy** — [OH YEAH? (LP) (OPAQUE GRAY VINYL)](https://diskunion.net/used/detail/1009256585)（STEVE LACY (THE INTERNET)）LP(レコード) / L-M RECORDS/RCA RECORDS / IMPORT / 2026 盤質B ¥6,250より 在庫1点
+- **Steve Lacy** — [OH YEAH? (LP) (OPAQUE GRAY VINYL)](https://diskunion.net/used/detail/1009256585)（STEVE LACY (THE INTERNET)）LP(レコード) / L-M RECORDS/RCA RECORDS / IMPORT / 2026 盤質B ¥6,250より 在庫2点
 - **Steve Lacy** — [ONE FELL SWOOP](https://diskunion.net/used/detail/1002917157)（STEVE LACY / スティーヴ・レイシー）LP(レコード) / SILKHEART / IMPORT / 1987 盤質B ¥5,100より 在庫1点
 - **Steve Lacy** — [POINTS](https://diskunion.net/used/detail/1002600254)（STEVE LACY / スティーヴ・レイシー）LE CHANT DU MONDE / IMPORT 盤質B ¥6,750より 在庫1点
 - **Steve Lacy** — [REFLECTIONS](https://diskunion.net/used/detail/1008852422)（STEVE LACY / スティーヴ・レイシー）LP(レコード) / SOWING RECORDS / IMPORT / 2024 盤質S ¥2,650より 在庫1点
@@ -964,7 +946,7 @@
 - **Tamia** — [FALLING FOR YOU](https://diskunion.net/used/detail/1003144855)（TAMIA）LP(レコード) / HIP HOP / IMPORT 盤質B ¥3,350より 在庫1点
 - **Tamia** — [SENZA TEMPO](https://diskunion.net/used/detail/1002949685)（TAMIA (TAMIA VALMONT)）LP(レコード) / T RECORDS (FRA) / IMPORT / 1981 盤質B+ ¥4,050より 在庫1点
 - **Tamia** — [SO INTO YOU](https://diskunion.net/used/detail/1000130877)（TAMIA）12"(レコード) / QWEST RECORDS / IMPORT / 1998 盤質B ¥3,650より 在庫2点
-- **The Black Sheep** — [B-BOYS THEME](https://diskunion.net/used/detail/1000453502)（BLACK SHEEP / ブラック・シープ）12"(レコード) / IMPORT / 2007 盤質B ¥1,400より 在庫3点
+- **The Black Sheep** — [B-BOYS THEME](https://diskunion.net/used/detail/1000453502)（BLACK SHEEP / ブラック・シープ）12"(レコード) / IMPORT / 2007 盤質B ¥1,400より 在庫4点
 - **The Black Sheep** — [SURE SHOT REDEMPTION 2LP / SURE SHOT REDEMPTION アナログ2LP](https://diskunion.net/used/detail/1000183892)（DRES THE BLACK SHEEP）LP(レコード) / IMPORT / 1999 盤質B ¥1,300より 在庫1点
 - **The Black Sheep** — [WOLF IN SHEEPS CLOTH (LP)](https://diskunion.net/used/detail/1000063311)（BLACK SHEEP / ブラック・シープ）LP(レコード) / MERCURY / IMPORT / 1998 盤質B ¥4,050より 在庫1点
 - **The Dave + Phil Duo** — [ANNUVER FING COMING - 50 YEARS OF ROCKNEY (LP)](https://diskunion.net/used/detail/1009221243)（CHAS & DAVE / チャス&デイヴ）LP(レコード) / DEMON RECORDS / IMPORT / 2026 盤質S ¥4,050より 在庫1点
@@ -1038,21 +1020,21 @@
 - **吉原すみれ** — [打楽器の世界 VOL.1](https://diskunion.net/used/detail/1002720165)（YOSHIHARA SUMIRE / 吉原すみれ）LP(レコード) / カメラータ・トウキョウ / JPN 盤質B+ ¥1,500より 在庫2点
 - **吉原すみれ** — [打楽器の世界2](https://diskunion.net/used/detail/1002720174)（SUMIRE YOSHIHARA / 吉原すみれ）LP(レコード) / JPN 盤質B+ ¥1,500より 在庫1点
 - **吉原すみれ** — [打楽器の世界VOL.3](https://diskunion.net/used/detail/1002720180)（SUMIRE YOSHIHARA / 吉原すみれ）LP(レコード) / カメラータ・トウキョウ / JPN / 1981 盤質B ¥1,500より 在庫4点
-- **新津章夫** — [HOAX FOR ELECTRIC GUITAR（LP）](https://diskunion.net/used/detail/1009079121)（AKIO NIITSU / 新津章夫）LP(レコード) / ブリッジ / JPN / 2025 盤質B+ ¥2,650より 在庫3点
+- **新津章夫** — [HOAX FOR ELECTRIC GUITAR（LP）](https://diskunion.net/used/detail/1009079121)（AKIO NIITSU / 新津章夫）LP(レコード) / ブリッジ / JPN / 2025 盤質A ¥3,350より 在庫2点
 - **森下登喜彦** — [18才未満のバラード](https://diskunion.net/used/detail/1006666296)（森下登喜彦）LP(レコード) / ユニバーサルミュージック / JPN 盤質B ¥24,850より 在庫1点
 - **森下登喜彦** — [トッカータ](https://diskunion.net/used/detail/1008417501)（森下登喜彦）自主制作盤(インディーズ) / JPN 盤質B ¥8,950より 在庫2点
 - **武満徹** — [シルクロード](https://diskunion.net/used/detail/1002846017)（TORU TAKEMITU / 武満徹）LP(レコード) / JPN / 1982 盤質B+ ¥2,050より 在庫2点
 - **武満徹** — [天平の甍](https://diskunion.net/used/detail/1002847023)（TORU TAKEMITU / 武満徹）LP(レコード) / ビクターエンタテインメント / JPN / 1980 盤質B ¥2,650より 在庫1点
 - **武満徹** — [愛の亡霊の音楽](https://diskunion.net/used/detail/1002806187)（TORU TAKEMITU / 武満徹）LP(レコード) / RVC / JPN / 1978 盤質B ¥2,350より 在庫1点
 - **武満徹** — [東京戦争戦後秘話](https://diskunion.net/used/detail/1005031731)（TORU TAKEMITU / 武満徹）7"(レコード) / JPOPS / JPN / 1970 盤質B ¥13,850より 在庫1点
-- **武満徹** — [武満徹:弦楽のためのレクイエム](https://diskunion.net/used/detail/1002843351)（TORU TAKEMITU / 武満徹）LP(レコード) / ビクター / JPN 盤質B ¥480より 在庫3点
+- **武満徹** — [武満徹:弦楽のためのレクイエム](https://diskunion.net/used/detail/1002843351)（TORU TAKEMITU / 武満徹）LP(レコード) / ビクター / JPN 盤質B+ ¥880より 在庫2点
 - **武満徹** — [武満徹の音楽](https://diskunion.net/used/detail/1002857137)（TORU TAKEMITU / 武満徹）LP(レコード) / JPN 盤質B ¥1,000より 在庫1点
 - **武満徹** — [燃える秋](https://diskunion.net/used/detail/1005461299)（TORU TAKEMITU / 武満徹）7"(レコード) / 東宝 / JPN 盤質B ¥1,500より 在庫1点
 - **細野晴臣 + 横尾忠則** — [BEST SELECTIONS](https://diskunion.net/used/detail/1002860043)（HARUOMI HOSONO / 細野晴臣）LP(レコード) / 日本クラウン / JPN / 1982 盤質B ¥5,750より 在庫1点
 - **細野晴臣 + 横尾忠則** — [COINCIDENTAL MUSIC / コインシデンタル･ミュージック](https://diskunion.net/used/detail/1002814458)（HARUOMI HOSONO / 細野晴臣）LP(レコード) / テイチク / JPN / 1985 盤質B ¥6,050より 在庫5点
 - **細野晴臣 + 横尾忠則** — [DECLINE OF O.T.T](https://diskunion.net/used/detail/1005000133)（F.O.E.(HARUOMI HOSONO) / F.O.E.（細野晴臣））12"(レコード) / テイチク / JPN / 1986 盤質B+ ¥3,250より 在庫5点
 - **細野晴臣 + 横尾忠則** — [HARRY HOSONO & TIN PAN ALLEY IN CHINA TOWN（LP）](https://diskunion.net/used/detail/1009236232)（HARUOMI HOSONO / 細野晴臣）LP(レコード) / KAKUBARHYTHM / medium / JPN / 2026 盤質B ¥4,250より 在庫1点
-- **細野晴臣 + 横尾忠則** — [HOCHONO HOUSE（LP）](https://diskunion.net/used/detail/1007796382)（HARUOMI HOSONO / 細野晴臣）LP(レコード) / JPN / 2019 盤質B ¥4,050より 在庫6点
+- **細野晴臣 + 横尾忠則** — [HOCHONO HOUSE（LP）](https://diskunion.net/used/detail/1007796382)（HARUOMI HOSONO / 細野晴臣）LP(レコード) / JPN / 2019 盤質B ¥4,050より 在庫5点
 - **細野晴臣 + 横尾忠則** — [HOCHONO HOUSE（重量盤LP）](https://diskunion.net/used/detail/1009103682)（HARUOMI HOSONO / 細野晴臣）LP(レコード) / JPN / 2025 盤質B+ ¥3,050より 在庫2点
 - **細野晴臣 + 横尾忠則** — [HOSONO HOUSE](https://diskunion.net/used/detail/1006369882)（HARUOMI HOSONO / 細野晴臣）LP(レコード) / キングレコード / JPN / 2014 盤質B ¥10,150より 在庫1点
 - **細野晴臣 + 横尾忠則** — [HOSONO HOUSE](https://diskunion.net/used/detail/1007681126)（HARUOMI HOSONO / 細野晴臣）LP(レコード) / LIGHT IN THE ATTIC / IMPORT / 2018 盤質B ¥8,850より 在庫1点
@@ -1078,7 +1060,6 @@
 - **細野晴臣 + 横尾忠則** — [Tropical Dandy（LP）](https://diskunion.net/used/detail/1009041652)（HARUOMI HOSONO / 細野晴臣）LP(レコード) / KAKUBARHYTHM / medium / JPN / 2025 盤質B+ ¥4,650より 在庫2点
 - **細野晴臣 + 横尾忠則** — [Vu Ja De](https://diskunion.net/used/detail/1008184071)（HARUOMI HOSONO / 細野晴臣）10"(レコード) / ビクターエンタテインメント / JPN / 2020 盤質B ¥3,750より 在庫7点
 - **細野晴臣 + 横尾忠則** — [Yours Sincerely（完全生産限定盤 LP+付属品）](https://diskunion.net/used/detail/1009242707)（HARUOMI HOSONO / 細野晴臣）LP(レコード) / ソニー・ミュージック・エンターテイメント / JPN / 2026 盤質S ¥9,800より 在庫11点
-- **細野晴臣 + 横尾忠則** — [Yours Sincerely（完全生産限定盤 LP）](https://diskunion.net/used/detail/1009242705)（HARUOMI HOSONO / 細野晴臣）LP(レコード) / ソニー・ミュージック・エンターテイメント / JPN / 2026 盤質A ¥3,850より 在庫1点
 - **細野晴臣 + 横尾忠則** — [あめりか / Hosono Haruomi Live in US 2019](https://diskunion.net/used/detail/1009103687)（HARUOMI HOSONO / 細野晴臣）LP(レコード) / JPN / 2025 盤質A ¥4,400より 在庫2点
 - **細野晴臣 + 横尾忠則** — [あめりか / Hosono Haruomi Live in US 2019](https://diskunion.net/used/detail/1008297414)（HARUOMI HOSONO / 細野晴臣）LP(レコード) / SPEEDSTAR / JPN / 2021 盤質B+ ¥5,000より 在庫15点
 - **細野晴臣 + 横尾忠則** — [あめりか / Hosono Haruomi Live in US 2019（重量盤LP）](https://diskunion.net/used/detail/1009103685)（HARUOMI HOSONO / 細野晴臣）LP(レコード) / JPN / 2025 盤質B+ ¥5,000より 在庫2点
@@ -1102,12 +1083,10 @@
 - **細野晴臣 + 横尾忠則** — [泰安洋行](https://diskunion.net/used/detail/1000523960)（HARUOMI HOSONO / 細野晴臣）LP(レコード) / ヴィヴィド・サウンド / JPN / 1995 盤質B ¥12,850より 在庫1点
 - **細野晴臣 + 横尾忠則** — [泰安洋行](https://diskunion.net/used/detail/1002860082)（HARUOMI HOSONO / 細野晴臣）LP(レコード) / 日本クラウン / JPN / 1976 盤質B ¥10,850より 在庫2点
 - **細野晴臣 + 横尾忠則** — [泰安洋行 (赤/白帯 2300円定価)](https://diskunion.net/used/detail/1002860083)（HARUOMI HOSONO / 細野晴臣）LP(レコード) / 日本クラウン / JPN / 1976 盤質B ¥14,850より 在庫4点
-- **細野晴臣 + 横尾忠則** — [紫式部 源氏物語](https://diskunion.net/used/detail/1005140299)（HARUOMI HOSONO / 細野晴臣）LP(レコード) / ソニー・ミュージック・エンターテイメント / JPN / 1987 盤質B+ ¥23,500より 在庫1点
 - **細野晴臣 + 横尾忠則** — [絹街道](https://diskunion.net/used/detail/1002808065)（HARUOMI HOSONO / 細野晴臣）7"(レコード) / ウルトラヴァイブ / JPN / 1975 盤質B ¥2,250より 在庫2点
 - **細野晴臣 + 横尾忠則** — [絹街道](https://diskunion.net/used/detail/1009171294)（HARUOMI HOSONO / 細野晴臣）7"(レコード) / JPOPS / JPN 盤質B ¥3,150より 在庫2点
 - **細野晴臣 + 横尾忠則** — [絹街道 / ハニー･ムーン（7インチ）](https://diskunion.net/used/detail/1009236234)（HARUOMI HOSONO / 細野晴臣）7"(レコード) / KAKUBARHYTHM / medium / JPN / 2026 盤質A ¥1,100より 在庫15点
 - **細野晴臣 + 横尾忠則** — [銀河鉄道の夜](https://diskunion.net/used/detail/1002814414)（HARUOMI HOSONO / 細野晴臣）LP(レコード) / テイチク / JPN / 1985 盤質B+ ¥10,850より 在庫1点
-- **近藤等則 + Paul Lovens + Paul Lytton** — [Blow The Earth（India）](https://diskunion.net/used/detail/1008274453)（TOSHINORI KONDO / 近藤等則）LP(レコード) / JET SET / JPN / 2021 盤質B+ ¥6,750より 在庫1点
 - **近藤等則 + Paul Lovens + Paul Lytton** — [MOOSE AND SALMON](https://diskunion.net/used/detail/1000523305)（TOSHINORI KONDO / 近藤等則）LP(レコード) / MUSIC GALLERY EDITIONS / IMPORT 盤質B+ ¥4,650より 在庫1点
 - **近藤等則 + Paul Lovens + Paul Lytton** — [コントン](https://diskunion.net/used/detail/1006108373)（TOSHINORI KONDO / 近藤等則）LP(レコード) / JPN 盤質B ¥1,600より 在庫1点
 - **近藤等則 + Paul Lovens + Paul Lytton** — [ヒューマン･マーケット](https://diskunion.net/used/detail/1005343198)（TOSHINORI KONDO / 近藤等則）LP(レコード) / JPN 盤質B ¥1,500より 在庫1点

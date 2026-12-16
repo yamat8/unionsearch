@@ -1,16 +1,12 @@
 name: sheyeye-union-search
 
-# sheyeye のリストを毎日 diskunion の「レコード・中古在庫あり」で検索し、
+# sheyeye のリストを diskunion の「レコード・中古在庫あり」で検索し、
 # 新しく出た盤・在庫が増えた盤を ntfy に通知する。月に一度 sheyeye の新入荷をリストに足す。
+#
+# 毎日 13時・16時・21時ごろ (JST) に、Claude の予定実行が union/run_request.txt を
+# 書き換えて push し、それで起動する。GitHub の定時実行 (schedule) は十数時間遅れて
+# 早朝に動いていたのでやめた。手動でも Actions の Run workflow から実行できる。
 on:
-  schedule:
-    # 13:00 JST を目安に起動。GitHub の定時実行は遅れたり飛んだりするので何度か起動をかけ、
-    # その日すでに実行済みならすぐ終える。
-    - cron: "3 4 * * *"    # JST 13:03
-    - cron: "33 4 * * *"   # JST 13:33
-    - cron: "17 5 * * *"   # JST 14:17
-    - cron: "47 6 * * *"   # JST 15:47
-    - cron: "17 9 * * *"   # JST 18:17
   # union/run_request.txt を書き換えて main に push すると、その場で強制実行する
   # (Claude から検索を起動するための入口。中身は記録用で、何が書いてあってもよい)
   push:

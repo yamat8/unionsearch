@@ -680,7 +680,7 @@ def write_markdown(d, rows, state, info, today, added, n_same_new=None):
 
     hist = state.get("history", [])
     lines = ["# sheyeye × diskunion 新着の履歴", "",
-             f"最終実行: {today}（毎日13時・16時・21時ごろ）。いま販売中 {len(rows)}点 → [一覧](matches.md)", ""]
+             f"最終実行: {today}（毎日13時・21時ごろ）。いま販売中 {len(rows)}点 → [一覧](matches.md)", ""]
     if n_same_new is not None:
         lines += [f"同じアーティストの別タイトル: 今回の新着 {n_same_new}点 → [新着順の一覧](same_artist.md)", ""]
     if added:

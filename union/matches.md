@@ -1,12 +1,13 @@
 # sheyeye × diskunion いま販売中の中古盤（99点）
 
-2026-12-16 時点。sheyeye リスト 3,675点（V.A.を除く 3,151タイトル）のうち 92タイトルが diskunion で中古販売中です。確実 85点・要確認 14点。新しく見つかった順。
+2026-12-16 時点。sheyeye リスト 3,675点（V.A.を除く 3,151タイトル）のうち 92タイトルが diskunion で中古販売中です。確実 84点・要確認 15点。新しく見つかった順。
 
 [新着の履歴](latest.md) ・ [CSV](matches.csv) ・ [同じアーティストの別タイトル（新着順）](same_artist.md)
 
 | 初出 | 確度 | リストの名前 | diskunionの表記 | 盤質 | 在庫 | 中古価格 |
 |---|---|---|---|---|---|---|
-| 2026-12-15 | 確実 | **Okay Temiz**<br>Drummer Of Two Worlds | [DRUMMER OF TWO WORLDS](https://diskunion.net/used/detail/1008792937)<br>OKAY TEMIZ / オカイ・テミズ | S | 1点 | ¥3,650より |
+| 2026-12-16 | 確実 | **Altaba / Cervera / Perucho / Nico / Sole**<br>Tropopausa | [TROPOPAUSA](https://diskunion.net/used/detail/1009335631)<br>ALTABA/CERVERA/PERUCHO/NICO/SOLÉ | B | 1点 | ¥10,850より |
+| 2026-12-16 | 要確認 | **Marco Bosco**<br>Metal Madeira | [METALMADEIRA](https://diskunion.net/used/detail/1008005664)<br>MARCO BOSCO / マルコ・ボスコ | B+ | 1点 | ¥3,250より |
 | 2026-12-14 | 確実 | **El Babaku**<br>Live At The Jazz Galerie | [LIVE AT THE JAZZ GALERIE](https://diskunion.net/used/detail/1005231372)<br>EL BABAKU | B | 1点 | ¥11,000より |
 | 2026-12-14 | 確実 | **Francis Bebey**<br>Ballades Africaines | [BALLADES AFRICAINES](https://diskunion.net/used/detail/1006803007)<br>FRANCIS BEBEY | B+ | 1点 | ¥19,850より |
 | 2026-12-14 | 確実 | **Interior**<br>Interior | [INTERIOR](https://diskunion.net/used/detail/1006847814)<br>INTERIOR | B+ | 1点 | ¥5,450より |
@@ -26,7 +27,6 @@
 | 2026-12-10 | 確実 | **Andrew Cyrille & Maono**<br>Celebration | [CELEBRATION](https://diskunion.net/used/detail/1002693939)<br>ANDREW CYRILLE / アンドリュー・シリル | B | 2点 | ¥8,850より |
 | 2026-12-10 | 確実 | **Anima**<br>Anima | [ANIMA](https://diskunion.net/used/detail/1005243168)<br>ANIMA / アニマ | B+ | 1点 | ¥32,850より |
 | 2026-12-10 | 確実 | **Anode/Cathode**<br>Punkanachrock | [Punkanachrock (7"*2) / Punkanachrock (7"×2)](https://diskunion.net/used/detail/1008815318)<br>ANODE/CATHODE / アノード・カソード | B | 1点 | ¥3,250より |
-| 2026-12-10 | 確実 | **Barre Phillips**<br>Basse Barre | [BASSE BARRE](https://diskunion.net/used/detail/1002589883)<br>BARRE PHILLIPS / バール・フィリップス | B | 1点 | ¥4,650より |
 | 2026-12-10 | 要確認 | **Bent Lorentzen**<br>Water - Electronic Music For Children | [ELECTRONIC MUSIC](https://diskunion.net/used/detail/1008066798)<br>BENT LORENTZEN | B+ | 1点 | ¥2,850より |
 | 2026-12-10 | 確実 | **Bernt Rosengren**<br>Notes From Underground | [NOTES FROM UNDERGROUND](https://diskunion.net/used/detail/1007734866)<br>BERNT ROSENGREN / ベルント・ローゼングレン | B | 1点 | ¥26,000より |
 | 2026-12-10 | 確実 | **Bernt Rosengren Big Band**<br>First Moves | [FIRST MOVES](https://diskunion.net/used/detail/1002916459)<br>BERNT ROSENGREN / ベルント・ローゼングレン | B | 1点 | ¥3,850より |

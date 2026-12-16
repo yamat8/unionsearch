@@ -2,8 +2,13 @@
 
 最終実行: 2026-12-16（毎日13時ごろ）。いま販売中 99点 → [一覧](matches.md)
 
-同じアーティストの別タイトル: 今回の新着 3点 → [新着順の一覧](same_artist.md)
+同じアーティストの別タイトル: 今回の新着 29点 → [新着順の一覧](same_artist.md)
 
+
+## 2026-12-16
+
+- **Marco Bosco** / Metal Madeira — [METALMADEIRA](https://diskunion.net/used/detail/1008005664) 盤質B+ ¥3,250より 在庫1点（新規・要確認）
+- **Altaba / Cervera / Perucho / Nico / Sole** / Tropopausa — [TROPOPAUSA](https://diskunion.net/used/detail/1009335631) 盤質B ¥10,850より 在庫1点（新規）
 
 ## 2026-12-15
 

@@ -335,9 +335,12 @@ class DU_Search:
             self.keys.add(key)
         path = os.path.join(self.cache_dir, key + ".json")
         if os.path.exists(path):
-            with open(path, encoding="utf-8") as f:
-                d = json.load(f)
-            return d["count"], d["items"]
+            try:
+                with open(path, encoding="utf-8") as f:
+                    d = json.load(f)
+                return d["count"], d["items"]
+            except (OSError, ValueError, KeyError):
+                pass  # 壊れたキャッシュは使わずに取り直す
         params = {"base_search[keyword_search]": kw,
                   "base_search[formats][GeneralFormats][]": "2",   # レコード
                   "base_search[stock_condition][]": "9",           # 中古在庫あり
@@ -353,8 +356,12 @@ class DU_Search:
             return 0, []
         with _lock:
             self.n_net += 1
-        with open(path, "w", encoding="utf-8") as f:
+        # 同じ検索語を別スレッドが同時に引くことがあるので、書きかけのファイルを
+        # 読まれないよう一時ファイルに書いてから置き換える
+        tmp = f"{path}.{threading.get_ident()}.tmp"
+        with open(tmp, "w", encoding="utf-8") as f:
             json.dump({"kw": kw, "page": pageno, "count": count, "items": items}, f, ensure_ascii=False)
+        os.replace(tmp, path)
         return count, items
 
     def all(self, kw, max_pages):

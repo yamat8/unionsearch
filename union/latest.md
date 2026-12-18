@@ -1,9 +1,22 @@
 # sheyeye × diskunion 新着の履歴
 
-最終実行: 2026-12-16（毎日13時ごろ）。いま販売中 99点 → [一覧](matches.md)
+最終実行: 2026-12-18（毎日13時・21時ごろ）。いま販売中 106点 → [一覧](matches.md)
 
-同じアーティストの別タイトル: 今回の新着 29点 → [新着順の一覧](same_artist.md)
+同じアーティストの別タイトル: 今回の新着 61点 → [新着順の一覧](same_artist.md)
 
+
+## 2026-12-18
+
+- **Jean Derome** / Confitures De Gagaku — [CONFITURES DE GAGAKU](https://diskunion.net/used/detail/1000523221) 盤質B ¥1,700より 在庫2点（在庫+1）
+- **Steve Fisk** / 448 Deathless Days — [448 DEATHLESS DAYS](https://diskunion.net/used/detail/1007735617) 盤質B+ ¥3,650より 在庫1点（新規）
+- **Raimon** / T'Adones Amic...? — [T'ADONES AMIC](https://diskunion.net/used/detail/1009340620) 盤質B ¥880より 在庫1点（新規）
+- **Peter Hall** / Manifestations — [MANIFESTATIONS](https://diskunion.net/used/detail/1008685399) 盤質B ¥2,650より 在庫1点（新規）
+- **The San Lucas Band** / Music Of Guatemala — [MUSIC OF GUATEMALA](https://diskunion.net/used/detail/1008776568) 盤質S ¥3,050より 在庫1点（新規）
+- **V.A.** / ビルマの竪琴 — [ビルマの竪琴](https://diskunion.net/used/detail/1002749450) 盤質B ¥780より 在庫1点（新規）
+- **Wha-ha-ha** / 死ぬ時は別 — [死ぬ時は別](https://diskunion.net/used/detail/1002716550) 盤質B ¥780より 在庫4点（在庫+2）
+- **Henry Kaiser + Charles K. Noyes + Sang-Won Park** / Invite The Spirit — [INVITE THE SPIRIT](https://diskunion.net/used/detail/1005151117) 盤質B ¥2,650より 在庫1点（新規）
+- **Nebu** / Nebu — [NEBU](https://diskunion.net/used/detail/1009340377) 盤質B ¥2,650より 在庫1点（新規）
+- **Arbete & Fritid** / Hall Andan — [HALL ANDAN](https://diskunion.net/used/detail/1005487429) 盤質B ¥4,650より 在庫1点（新規）
 
 ## 2026-12-16
 

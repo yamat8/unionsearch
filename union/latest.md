@@ -1,12 +1,18 @@
 # sheyeye × diskunion 新着の履歴
 
-最終実行: 2026-12-19（毎日13時・21時ごろ）。いま販売中 99点 → [一覧](matches.md)
+最終実行: 2026-12-19（毎日13時・21時ごろ）。いま販売中 103点 → [一覧](matches.md)
 
-同じアーティストの別タイトル: 今回の新着 10点 → [新着順の一覧](same_artist.md)
+同じアーティストの別タイトル: 今回の新着 13点 → [新着順の一覧](same_artist.md)
 
 
 ## 2026-12-19
 
+- **Richard Abrams** / Levels And Degrees Of Light — [LEVELS AND DEGREES OF LIGHT](https://diskunion.net/used/detail/1006228211) 盤質B ¥3,200より 在庫3点（在庫+1）
+- **Julverne** / Coulonneux — [COULONNEUX](https://diskunion.net/used/detail/1002894547) 盤質B+ ¥12,850より 在庫1点（新規）
+- **Steve Beresford** / Bath of Surprise — [BATH OF SURPRISE](https://diskunion.net/used/detail/1002572814) 盤質B+ ¥15,850より 在庫1点（新規）
+- **Jacques Thollot** / Resurgence — [RESURGENCE](https://diskunion.net/used/detail/1006286911) 盤質B ¥15,850より 在庫1点（新規）
+- **Daphne Oram** / Electronic Sound Patterns — [ELECTRONIC SOUND PATTERNS](https://diskunion.net/used/detail/1009350190) 盤質B ¥9,850より 在庫1点（新規）
+- **Hermine** / Lonely at the top — [LONELY AT THE TOP](https://diskunion.net/used/detail/1005285280) 盤質B+ ¥4,650より 在庫1点（新規）
 - **Popol Vuh** / In Den Garten Pharaos — [IN DEN GARTEN PHARAO](https://diskunion.net/used/detail/1002640454) 盤質B+ ¥4,850より 在庫3点（在庫+1・要確認）
 
 ## 2026-12-18

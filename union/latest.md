@@ -1,9 +1,13 @@
 # sheyeye × diskunion 新着の履歴
 
-最終実行: 2026-12-18（毎日13時・21時ごろ）。いま販売中 106点 → [一覧](matches.md)
+最終実行: 2026-12-19（毎日13時・21時ごろ）。いま販売中 99点 → [一覧](matches.md)
 
-同じアーティストの別タイトル: 今回の新着 61点 → [新着順の一覧](same_artist.md)
+同じアーティストの別タイトル: 今回の新着 10点 → [新着順の一覧](same_artist.md)
 
+
+## 2026-12-19
+
+- **Popol Vuh** / In Den Garten Pharaos — [IN DEN GARTEN PHARAO](https://diskunion.net/used/detail/1002640454) 盤質B+ ¥4,850より 在庫3点（在庫+1・要確認）
 
 ## 2026-12-18
 

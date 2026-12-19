@@ -1,19 +1,12 @@
-# sheyeye × diskunion いま販売中の中古盤（106点）
+# sheyeye × diskunion いま販売中の中古盤（99点）
 
-2026-12-18 時点。sheyeye リスト 3,675点（V.A.を除く 3,151タイトル）のうち 98タイトルが diskunion で中古販売中です。確実 91点・要確認 15点。新しく見つかった順。
+2026-12-19 時点。sheyeye リスト 3,675点（V.A.を除く 3,151タイトル）のうち 92タイトルが diskunion で中古販売中です。確実 84点・要確認 15点。新しく見つかった順。
 
 [新着の履歴](latest.md) ・ [CSV](matches.csv) ・ [同じアーティストの別タイトル（新着順）](same_artist.md)
 
 | 初出 | 確度 | リストの名前 | diskunionの表記 | 盤質 | 在庫 | 中古価格 |
 |---|---|---|---|---|---|---|
 | 2026-12-18 | 確実 | **Arbete & Fritid**<br>Hall Andan | [HALL ANDAN](https://diskunion.net/used/detail/1005487429)<br>ARBETE OCH FRITID | B | 1点 | ¥4,650より |
-| 2026-12-18 | 確実 | **Henry Kaiser + Charles K. Noyes + Sang-Won Park**<br>Invite The Spirit | [INVITE THE SPIRIT](https://diskunion.net/used/detail/1005151117)<br>HENRY KAISER / ヘンリー・カイザー | B | 1点 | ¥2,650より |
-| 2026-12-18 | 確実 | **Nebu**<br>Nebu | [NEBU](https://diskunion.net/used/detail/1009340377)<br>NEBU | B | 1点 | ¥2,650より |
-| 2026-12-18 | 確実 | **Peter Hall**<br>Manifestations | [MANIFESTATIONS](https://diskunion.net/used/detail/1008685399)<br>PETER HALL | B | 1点 | ¥2,650より |
-| 2026-12-18 | 確実 | **Raimon**<br>T'Adones Amic...? | [T'ADONES AMIC](https://diskunion.net/used/detail/1009340620)<br>RAIMON | B | 1点 | ¥880より |
-| 2026-12-18 | 確実 | **Steve Fisk**<br>448 Deathless Days | [448 DEATHLESS DAYS](https://diskunion.net/used/detail/1007735617)<br>STEVE FISK | B+ | 1点 | ¥3,650より |
-| 2026-12-18 | 確実 | **The San Lucas Band**<br>Music Of Guatemala | [MUSIC OF GUATEMALA](https://diskunion.net/used/detail/1008776568)<br>SAN LUCAS BAND / サン・ルカス・バンド | S | 1点 | ¥3,050より |
-| 2026-12-18 | 確実 | **V.A.**<br>ビルマの竪琴 | [ビルマの竪琴](https://diskunion.net/used/detail/1002749450)<br>V.A. (世界の民族音楽シリーズ) | B | 1点 | ¥780より |
 | 2026-12-16 | 確実 | **Altaba / Cervera / Perucho / Nico / Sole**<br>Tropopausa | [TROPOPAUSA](https://diskunion.net/used/detail/1009335631)<br>ALTABA/CERVERA/PERUCHO/NICO/SOLÉ | B | 1点 | ¥10,850より |
 | 2026-12-16 | 要確認 | **Marco Bosco**<br>Metal Madeira | [METALMADEIRA](https://diskunion.net/used/detail/1008005664)<br>MARCO BOSCO / マルコ・ボスコ | B+ | 1点 | ¥3,250より |
 | 2026-12-14 | 確実 | **El Babaku**<br>Live At The Jazz Galerie | [LIVE AT THE JAZZ GALERIE](https://diskunion.net/used/detail/1005231372)<br>EL BABAKU | B | 1点 | ¥11,000より |
@@ -79,7 +72,7 @@
 | 2026-12-10 | 確実 | **Phantom Band**<br>Freedom Of Speech | [FREEDOM OF SPEECH](https://diskunion.net/used/detail/1002643644)<br>PHANTOM BAND (DEU) / ファントム・バンド | B | 1点 | ¥6,850より |
 | 2026-12-10 | 確実 | **Pierre Favre Quartett**<br>Pierre Favre Quartett | [PIERRE FAVRE QUARTETT](https://diskunion.net/used/detail/1000536527)<br>PIERRE FAVRE / ピエール・ファヴレ | B | 1点 | ¥5,950より |
 | 2026-12-10 | 要確認 | **Pierre Henry + Pierre Schaeffer + Philippe Arthuys**<br>Panorama De Musique Concrete | [PANORAMA OF MUSIQUE CONCRETE NO. 2 (WORKS BY HENRY, SCHAEFFER AND PHILIPPOT)](https://diskunion.net/used/detail/1009297106)<br>PIERRE HENRY / PIERRE SCHAEFFER / MICHEL PHILIPPOT | B | 1点 | ¥16,850より |
-| 2026-12-10 | 要確認 | **Popol Vuh**<br>In Den Garten Pharaos | [IN DEN GARTEN PHARAO](https://diskunion.net/used/detail/1002640454)<br>POPOL VUH (GER) / ポポル・ヴー | B+ | 2点 | ¥40,850より |
+| 2026-12-10 | 要確認 | **Popol Vuh**<br>In Den Garten Pharaos | [IN DEN GARTEN PHARAO](https://diskunion.net/used/detail/1002640454)<br>POPOL VUH (GER) / ポポル・ヴー | B+ | 3点 | ¥4,850より |
 | 2026-12-10 | 要確認 | **Prima Materia**<br>La Coda Della Tigre - Tail Of The Tiger | [TAIL OF THE TIGER](https://diskunion.net/used/detail/1007142037)<br>PRIMA MATERIA / プライマ・マテリア | B | 1点 | ¥5,350より |
 | 2026-12-10 | 確実 | **Revolutionary Ensemble**<br>The Psyche | [PSYCHE](https://diskunion.net/used/detail/1002698672)<br>REVOLUTIONARY ENSEMBLE / レヴォリューショナリー・アンサンブル | B | 1点 | ¥5,250より |
 | 2026-12-10 | 確実 | **Richard Abrams**<br>Levels And Degrees Of Light | [LEVELS AND DEGREES OF LIGHT](https://diskunion.net/used/detail/1006228211)<br>MUHAL RICHARD ABRAMS / ムハール・リチャード・エイブラムス | B | 2点 | ¥3,200より |

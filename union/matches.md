@@ -1,17 +1,16 @@
-# sheyeye × diskunion いま販売中の中古盤（109点）
+# sheyeye × diskunion いま販売中の中古盤（107点）
 
-2026-12-20 時点。sheyeye リスト 3,675点（V.A.を除く 3,151タイトル）のうち 102タイトルが diskunion で中古販売中です。確実 94点・要確認 15点。新しく見つかった順。
+2026-12-20 時点。sheyeye リスト 3,675点（V.A.を除く 3,151タイトル）のうち 100タイトルが diskunion で中古販売中です。確実 93点・要確認 14点。新しく見つかった順。
 
 [新着の履歴](latest.md) ・ [CSV](matches.csv) ・ [同じアーティストの別タイトル（新着順）](same_artist.md)
 
 | 初出 | 確度 | リストの名前 | diskunionの表記 | 盤質 | 在庫 | 中古価格 |
 |---|---|---|---|---|---|---|
 | 2026-12-20 | 確実 | **Deux Filles**<br>Silence & Wisdom | [SILENCE & WISDOM](https://diskunion.net/used/detail/1002948986)<br>DEUX FILLES / ドゥ・フィーユ | B | 1点 | ¥19,850より |
-| 2026-12-20 | 確実 | **Die Form**<br>Die Puppe | [DIE PUPPE](https://diskunion.net/used/detail/1007086159)<br>DIE FORM | B | 1点 | ¥8,850より |
 | 2026-12-20 | 確実 | **Hans-Joachim Roedelius**<br>Durch Die Wuste | [DURCH DIE WUSTE](https://diskunion.net/used/detail/1002643612)<br>HANS-JOACHIM ROEDELIUS / ハンス・ヨアヒム・ローデリウス | B+ | 1点 | ¥10,850より |
 | 2026-12-20 | 確実 | **Julverne**<br>Emballade... | [EMBALLADE...](https://diskunion.net/used/detail/1002891695)<br>JULVERNE / ジュールヴェルヌ | B+ | 1点 | ¥4,250より |
+| 2026-12-20 | 確実 | **Pungo**<br>1980-1981 | [1980-1981](https://diskunion.net/used/detail/1006633241)<br>PUNGO | B | 1点 | ¥17,850より |
 | 2026-12-20 | 確実 | **Ralph Lundsten**<br>Discophrenia | [DISCOPHRENIA](https://diskunion.net/used/detail/1002916463)<br>RALPH LUNDSTEN / ラルフ・ランゼン | B+ | 1点 | ¥15,900より |
-| 2026-12-20 | 確実 | **Virgule IV**<br>Des Accords D'Accord | [DES ACCORDS D'ACCORD](https://diskunion.net/used/detail/1002594323)<br>VIRGULE 4 | B+ | 1点 | ¥4,250より |
 | 2026-12-19 | 確実 | **Daphne Oram**<br>Electronic Sound Patterns | [ELECTRONIC SOUND PATTERNS](https://diskunion.net/used/detail/1009350190)<br>DAPHNE ORAM | B | 1点 | ¥9,850より |
 | 2026-12-19 | 確実 | **Hermine**<br>Lonely at the top | [LONELY AT THE TOP](https://diskunion.net/used/detail/1005285280)<br>HERMINE / エルミーヌ | B+ | 1点 | ¥4,650より |
 | 2026-12-19 | 確実 | **Jacques Thollot**<br>Resurgence | [RESURGENCE](https://diskunion.net/used/detail/1006286911)<br>JACQUES THOLLOT / ジャック・トロ | B+ | 2点 | ¥14,850より |
@@ -38,9 +37,8 @@
 | 2026-12-10 | 確実 | **Andrew Cyrille & Maono**<br>Celebration | [CELEBRATION](https://diskunion.net/used/detail/1002693939)<br>ANDREW CYRILLE / アンドリュー・シリル | B | 2点 | ¥8,850より |
 | 2026-12-10 | 確実 | **Anima**<br>Anima | [ANIMA](https://diskunion.net/used/detail/1005243168)<br>ANIMA / アニマ | B+ | 1点 | ¥32,850より |
 | 2026-12-10 | 確実 | **Anode/Cathode**<br>Punkanachrock | [Punkanachrock (7"*2) / Punkanachrock (7"×2)](https://diskunion.net/used/detail/1008815318)<br>ANODE/CATHODE / アノード・カソード | B | 1点 | ¥3,250より |
-| 2026-12-10 | 要確認 | **Bent Lorentzen**<br>Water - Electronic Music For Children | [ELECTRONIC MUSIC](https://diskunion.net/used/detail/1008066798)<br>BENT LORENTZEN | B+ | 1点 | ¥2,850より |
 | 2026-12-10 | 確実 | **Bernt Rosengren**<br>Notes From Underground | [NOTES FROM UNDERGROUND](https://diskunion.net/used/detail/1007734866)<br>BERNT ROSENGREN / ベルント・ローゼングレン | B | 1点 | ¥26,000より |
-| 2026-12-10 | 確実 | **Bernt Rosengren Big Band**<br>First Moves | [FIRST MOVES](https://diskunion.net/used/detail/1002916459)<br>BERNT ROSENGREN / ベルント・ローゼングレン | B | 1点 | ¥3,850より |
+| 2026-12-10 | 確実 | **Bernt Rosengren Big Band**<br>First Moves | [FIRST MOVES](https://diskunion.net/used/detail/1002916459)<br>BERNT ROSENGREN / ベルント・ローゼングレン | B | 2点 | ¥3,850より |
 | 2026-12-10 | 確実 | **Between**<br>Contemplation | [CONTEMPLATION](https://diskunion.net/used/detail/1005335586)<br>BETWEEN / ビトウィーン | B+ | 1点 | ¥4,650より |
 | 2026-12-10 | 要確認 | **Byard Lancaster + Keno Speller**<br>Exactement Volume 1 | [EXACTEMENT (2LP)](https://diskunion.net/used/detail/1009247184)<br>BYARD LANCASTER / バイアード・ランカスター | S | 1点 | ¥6,850より |
 | 2026-12-10 | 確実 | **Christopher Hobbs / John Adams / Gavin Bryars**<br>Ensemble Pieces | [ENSEMBLE PIECES](https://diskunion.net/used/detail/1002573115)<br>CHRISTOPHER HOBBS / クリストファー・ホブス | B+ | 1点 | ¥4,650より |
@@ -59,7 +57,7 @@
 | 2026-12-10 | 確実 | **Hajime Mizoguchi**<br>Halfinch Dessert | [Halfinch Dessert / ハーフインチ･デザート](https://diskunion.net/used/detail/1007733750)<br>HAJIME MIZOGUCHI / 溝口肇 | B | 1点 | ¥4,850より |
 | 2026-12-10 | 確実 | **Hans Otte**<br>Das Buch Der Klange / The Book Of Sounds | [DAS BUCH DER KLANGE / THE BOOK OF SOUNDS](https://diskunion.net/used/detail/1008106201)<br>HANS OTTE / ハンス・オッテ | B | 1点 | ¥3,650より |
 | 2026-12-10 | 確実 | **Heiner Goebbels + Alfred Harth**<br>Der Durchdrungene Mensch / Indianer Fur Morgen | [DER DURCHDRUNGENE MENSCH / INDIANER FUR MORGEN](https://diskunion.net/used/detail/1009295946)<br>HEINER GOEBBELS / ハイナー・ゲッベルス | B | 1点 | ¥3,450より |
-| 2026-12-10 | 確実 | **Izumi Kobayashi**<br>iK.i | [iK.i](https://diskunion.net/used/detail/1008895229)<br>IZUMI "Mimi" KOBAYASHI / 小林泉美 | B+ | 5点 | ¥2,350より |
+| 2026-12-10 | 確実 | **Izumi Kobayashi**<br>iK.i | [iK.i](https://diskunion.net/used/detail/1008895229)<br>IZUMI "Mimi" KOBAYASHI / 小林泉美 | B+ | 4点 | ¥2,350より |
 | 2026-12-10 | 要確認 | **Jan Steele / John Cage**<br>Voices And Instruments | [VOICES AND INSTRUMEN](https://diskunion.net/used/detail/1002554169)<br>JAN STEELE/JOHN CAGE | B | 1点 | ¥5,450より |
 | 2026-12-10 | 確実 | **Jean Derome**<br>Confitures De Gagaku | [CONFITURES DE GAGAKU](https://diskunion.net/used/detail/1000523221)<br>JEAN DEROME / ジャン・デローム | B | 2点 | ¥1,700より |
 | 2026-12-10 | 確実 | **John Lurie**<br>Down By Law | [DOWN BY LAW](https://diskunion.net/used/detail/1001091431)<br>JOHN LURIE / ジョン・ルーリー | B | 1点 | ¥8,450より |

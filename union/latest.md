@@ -1,12 +1,14 @@
 # sheyeye × diskunion 新着の履歴
 
-最終実行: 2026-12-20（毎日13時・21時ごろ）。いま販売中 109点 → [一覧](matches.md)
+最終実行: 2026-12-20（毎日13時・21時ごろ）。いま販売中 107点 → [一覧](matches.md)
 
-同じアーティストの別タイトル: 今回の新着 20点 → [新着順の一覧](same_artist.md)
+同じアーティストの別タイトル: 今回の新着 30点 → [新着順の一覧](same_artist.md)
 
 
 ## 2026-12-20
 
+- **Pungo** / 1980-1981 — [1980-1981](https://diskunion.net/used/detail/1006633241) 盤質B ¥17,850より 在庫1点（新規）
+- **Bernt Rosengren Big Band** / First Moves — [FIRST MOVES](https://diskunion.net/used/detail/1002916459) 盤質B ¥3,850より 在庫2点（在庫+1）
 - **Popol Vuh** / In Den Garten Pharaos — [IN DEN GARTEN PHARAO](https://diskunion.net/used/detail/1002640454) 盤質B+ ¥4,850より 在庫6点（在庫+3・要確認）
 - **Julverne** / Coulonneux — [COULONNEUX](https://diskunion.net/used/detail/1002894547) 盤質B ¥7,850より 在庫2点（在庫+1）
 - **Die Form** / Die Puppe — [DIE PUPPE](https://diskunion.net/used/detail/1007086159) 盤質B ¥8,850より 在庫1点（新規）

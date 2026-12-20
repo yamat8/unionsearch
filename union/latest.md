@@ -1,9 +1,23 @@
 # sheyeye × diskunion 新着の履歴
 
-最終実行: 2026-12-19（毎日13時・21時ごろ）。いま販売中 103点 → [一覧](matches.md)
+最終実行: 2026-12-20（毎日13時・21時ごろ）。いま販売中 109点 → [一覧](matches.md)
 
-同じアーティストの別タイトル: 今回の新着 18点 → [新着順の一覧](same_artist.md)
+同じアーティストの別タイトル: 今回の新着 20点 → [新着順の一覧](same_artist.md)
 
+
+## 2026-12-20
+
+- **Popol Vuh** / In Den Garten Pharaos — [IN DEN GARTEN PHARAO](https://diskunion.net/used/detail/1002640454) 盤質B+ ¥4,850より 在庫6点（在庫+3・要確認）
+- **Julverne** / Coulonneux — [COULONNEUX](https://diskunion.net/used/detail/1002894547) 盤質B ¥7,850より 在庫2点（在庫+1）
+- **Die Form** / Die Puppe — [DIE PUPPE](https://diskunion.net/used/detail/1007086159) 盤質B ¥8,850より 在庫1点（新規）
+- **Alia Musica** / Alia Musica — [ALIA MUSICA](https://diskunion.net/used/detail/1005103346) 盤質B+ ¥28,850より 在庫2点（在庫+1）
+- **Deux Filles** / Silence & Wisdom — [SILENCE & WISDOM](https://diskunion.net/used/detail/1002948986) 盤質B ¥19,850より 在庫1点（新規）
+- **Hans-Joachim Roedelius** / Durch Die Wuste — [DURCH DIE WUSTE](https://diskunion.net/used/detail/1002643612) 盤質B+ ¥10,850より 在庫1点（新規）
+- **Aksak Maboul** / Un peu de l'ame des bandits — [UN PEU DE L'AME DES BANDITS](https://diskunion.net/used/detail/1002655942) 盤質B ¥9,850より 在庫5点（在庫+1）
+- **Julverne** / Emballade... — [EMBALLADE...](https://diskunion.net/used/detail/1002891695) 盤質B+ ¥4,250より 在庫1点（新規）
+- **Ralph Lundsten** / Discophrenia — [DISCOPHRENIA](https://diskunion.net/used/detail/1002916463) 盤質B+ ¥15,900より 在庫1点（新規）
+- **Jacques Thollot** / Resurgence — [RESURGENCE](https://diskunion.net/used/detail/1006286911) 盤質B+ ¥14,850より 在庫2点（在庫+1）
+- **Virgule IV** / Des Accords D'Accord — [DES ACCORDS D'ACCORD](https://diskunion.net/used/detail/1002594323) 盤質B+ ¥4,250より 在庫1点（新規）
 
 ## 2026-12-19
 

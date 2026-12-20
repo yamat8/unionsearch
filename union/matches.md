@@ -1,15 +1,21 @@
-# sheyeye × diskunion いま販売中の中古盤（103点）
+# sheyeye × diskunion いま販売中の中古盤（109点）
 
-2026-12-19 時点。sheyeye リスト 3,675点（V.A.を除く 3,151タイトル）のうち 96タイトルが diskunion で中古販売中です。確実 88点・要確認 15点。新しく見つかった順。
+2026-12-20 時点。sheyeye リスト 3,675点（V.A.を除く 3,151タイトル）のうち 102タイトルが diskunion で中古販売中です。確実 94点・要確認 15点。新しく見つかった順。
 
 [新着の履歴](latest.md) ・ [CSV](matches.csv) ・ [同じアーティストの別タイトル（新着順）](same_artist.md)
 
 | 初出 | 確度 | リストの名前 | diskunionの表記 | 盤質 | 在庫 | 中古価格 |
 |---|---|---|---|---|---|---|
+| 2026-12-20 | 確実 | **Deux Filles**<br>Silence & Wisdom | [SILENCE & WISDOM](https://diskunion.net/used/detail/1002948986)<br>DEUX FILLES / ドゥ・フィーユ | B | 1点 | ¥19,850より |
+| 2026-12-20 | 確実 | **Die Form**<br>Die Puppe | [DIE PUPPE](https://diskunion.net/used/detail/1007086159)<br>DIE FORM | B | 1点 | ¥8,850より |
+| 2026-12-20 | 確実 | **Hans-Joachim Roedelius**<br>Durch Die Wuste | [DURCH DIE WUSTE](https://diskunion.net/used/detail/1002643612)<br>HANS-JOACHIM ROEDELIUS / ハンス・ヨアヒム・ローデリウス | B+ | 1点 | ¥10,850より |
+| 2026-12-20 | 確実 | **Julverne**<br>Emballade... | [EMBALLADE...](https://diskunion.net/used/detail/1002891695)<br>JULVERNE / ジュールヴェルヌ | B+ | 1点 | ¥4,250より |
+| 2026-12-20 | 確実 | **Ralph Lundsten**<br>Discophrenia | [DISCOPHRENIA](https://diskunion.net/used/detail/1002916463)<br>RALPH LUNDSTEN / ラルフ・ランゼン | B+ | 1点 | ¥15,900より |
+| 2026-12-20 | 確実 | **Virgule IV**<br>Des Accords D'Accord | [DES ACCORDS D'ACCORD](https://diskunion.net/used/detail/1002594323)<br>VIRGULE 4 | B+ | 1点 | ¥4,250より |
 | 2026-12-19 | 確実 | **Daphne Oram**<br>Electronic Sound Patterns | [ELECTRONIC SOUND PATTERNS](https://diskunion.net/used/detail/1009350190)<br>DAPHNE ORAM | B | 1点 | ¥9,850より |
 | 2026-12-19 | 確実 | **Hermine**<br>Lonely at the top | [LONELY AT THE TOP](https://diskunion.net/used/detail/1005285280)<br>HERMINE / エルミーヌ | B+ | 1点 | ¥4,650より |
-| 2026-12-19 | 確実 | **Jacques Thollot**<br>Resurgence | [RESURGENCE](https://diskunion.net/used/detail/1006286911)<br>JACQUES THOLLOT / ジャック・トロ | B | 1点 | ¥15,850より |
-| 2026-12-19 | 確実 | **Julverne**<br>Coulonneux | [COULONNEUX](https://diskunion.net/used/detail/1002894547)<br>JULVERNE / ジュールヴェルヌ | B+ | 1点 | ¥12,850より |
+| 2026-12-19 | 確実 | **Jacques Thollot**<br>Resurgence | [RESURGENCE](https://diskunion.net/used/detail/1006286911)<br>JACQUES THOLLOT / ジャック・トロ | B+ | 2点 | ¥14,850より |
+| 2026-12-19 | 確実 | **Julverne**<br>Coulonneux | [COULONNEUX](https://diskunion.net/used/detail/1002894547)<br>JULVERNE / ジュールヴェルヌ | B | 2点 | ¥7,850より |
 | 2026-12-19 | 確実 | **Steve Beresford**<br>Bath of Surprise | [BATH OF SURPRISE](https://diskunion.net/used/detail/1002572814)<br>STEVE BERESFORD / スティーヴ・ベレスフォード | B+ | 1点 | ¥15,850より |
 | 2026-12-18 | 確実 | **Arbete & Fritid**<br>Hall Andan | [HALL ANDAN](https://diskunion.net/used/detail/1005487429)<br>ARBETE OCH FRITID | B | 1点 | ¥4,650より |
 | 2026-12-16 | 確実 | **Altaba / Cervera / Perucho / Nico / Sole**<br>Tropopausa | [TROPOPAUSA](https://diskunion.net/used/detail/1009335631)<br>ALTABA/CERVERA/PERUCHO/NICO/SOLÉ | B | 1点 | ¥10,850より |
@@ -24,9 +30,9 @@
 | 2026-12-13 | 確実 | **Thick Pigeon**<br>Too Crazy Cowboys | [TOO CRAZY COWBOYS](https://diskunion.net/used/detail/1002559625)<br>THICK PIGEON | B | 1点 | ¥6,750より |
 | 2026-12-13 | 要確認 | **Wolfgang Dauner Group**<br>This Is Wolfgang Dauner | [WOLFGANG DAUNER / EBERHARD WEBER / JURGEN KARG / FRED BRACEFUL](https://diskunion.net/used/detail/1002606576)<br>WOLFGANG DAUNER / ウォルフガング・ダウナー | B | 1点 | ¥12,850より |
 | 2026-12-10 | 確実 | **0.720 Aleacion**<br>0.720 Aleacion | [0.720 ALEACION](https://diskunion.net/used/detail/1003245032)<br>0.720 ALEACION | B | 1点 | ¥3,650より |
-| 2026-12-10 | 確実 | **Aksak Maboul**<br>Un peu de l'ame des bandits | [UN PEU DE L'AME DES BANDITS](https://diskunion.net/used/detail/1002655942)<br>AQSAK MABOUL | B | 4点 | ¥9,850より |
+| 2026-12-10 | 確実 | **Aksak Maboul**<br>Un peu de l'ame des bandits | [UN PEU DE L'AME DES BANDITS](https://diskunion.net/used/detail/1002655942)<br>AQSAK MABOUL | B | 5点 | ¥9,850より |
 | 2026-12-10 | 確実 | **Alan Silva**<br>Inner Song | [INNER SONG](https://diskunion.net/used/detail/1005112335)<br>ALAN SILVA / アラン・シルヴァ | B | 1点 | ¥5,050より |
-| 2026-12-10 | 確実 | **Alia Musica**<br>Alia Musica | [ALIA MUSICA](https://diskunion.net/used/detail/1005103346)<br>ALIA MUSICA | B+ | 1点 | ¥28,850より |
+| 2026-12-10 | 確実 | **Alia Musica**<br>Alia Musica | [ALIA MUSICA](https://diskunion.net/used/detail/1005103346)<br>ALIA MUSICA | B+ | 2点 | ¥28,850より |
 | 2026-12-10 | 要確認 | **Alvin Lucier**<br>Music For Solo Performer | [Appearance/Music for Solo Performer: Compositions by Toshi Ichiyanagi and Alvin Lucier, featuring John Cage and David Tudor / Appearance / Music for Solo Performer: Compositions by Toshi Ichiyanagi and Alvin Lucier, featuring John Cage and David Tudor](https://diskunion.net/used/detail/1009143033)<br>John Cage, Lowell Cross, Toshi Ichiyanagi, Alvin Lucier and David Tudor | S | 2点 | ¥3,080より |
 | 2026-12-10 | 確実 | **Andre Jaume Quartet + Groupe Tavagna**<br>:Incontru | [:INCONTRU](https://diskunion.net/used/detail/1008279786)<br>ANDRÉ JAUME QUARTET/GROUPE TAVAGNA | B | 1点 | ¥4,150より |
 | 2026-12-10 | 確実 | **Andrew Cyrille & Maono**<br>Celebration | [CELEBRATION](https://diskunion.net/used/detail/1002693939)<br>ANDREW CYRILLE / アンドリュー・シリル | B | 2点 | ¥8,850より |
@@ -76,7 +82,7 @@
 | 2026-12-10 | 確実 | **Phantom Band**<br>Freedom Of Speech | [FREEDOM OF SPEECH](https://diskunion.net/used/detail/1002643644)<br>PHANTOM BAND (DEU) / ファントム・バンド | B | 1点 | ¥6,850より |
 | 2026-12-10 | 確実 | **Pierre Favre Quartett**<br>Pierre Favre Quartett | [PIERRE FAVRE QUARTETT](https://diskunion.net/used/detail/1000536527)<br>PIERRE FAVRE / ピエール・ファヴレ | B | 1点 | ¥5,950より |
 | 2026-12-10 | 要確認 | **Pierre Henry + Pierre Schaeffer + Philippe Arthuys**<br>Panorama De Musique Concrete | [PANORAMA OF MUSIQUE CONCRETE NO. 2 (WORKS BY HENRY, SCHAEFFER AND PHILIPPOT)](https://diskunion.net/used/detail/1009297106)<br>PIERRE HENRY / PIERRE SCHAEFFER / MICHEL PHILIPPOT | B | 1点 | ¥16,850より |
-| 2026-12-10 | 要確認 | **Popol Vuh**<br>In Den Garten Pharaos | [IN DEN GARTEN PHARAO](https://diskunion.net/used/detail/1002640454)<br>POPOL VUH (GER) / ポポル・ヴー | B+ | 3点 | ¥4,850より |
+| 2026-12-10 | 要確認 | **Popol Vuh**<br>In Den Garten Pharaos | [IN DEN GARTEN PHARAO](https://diskunion.net/used/detail/1002640454)<br>POPOL VUH (GER) / ポポル・ヴー | B+ | 6点 | ¥4,850より |
 | 2026-12-10 | 要確認 | **Prima Materia**<br>La Coda Della Tigre - Tail Of The Tiger | [TAIL OF THE TIGER](https://diskunion.net/used/detail/1007142037)<br>PRIMA MATERIA / プライマ・マテリア | B | 1点 | ¥5,350より |
 | 2026-12-10 | 確実 | **Revolutionary Ensemble**<br>The Psyche | [PSYCHE](https://diskunion.net/used/detail/1002698672)<br>REVOLUTIONARY ENSEMBLE / レヴォリューショナリー・アンサンブル | B | 1点 | ¥5,250より |
 | 2026-12-10 | 確実 | **Richard Abrams**<br>Levels And Degrees Of Light | [LEVELS AND DEGREES OF LIGHT](https://diskunion.net/used/detail/1006228211)<br>MUHAL RICHARD ABRAMS / ムハール・リチャード・エイブラムス | B | 3点 | ¥3,200より |

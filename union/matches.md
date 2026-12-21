@@ -1,18 +1,15 @@
-# sheyeye × diskunion いま販売中の中古盤（111点）
+# sheyeye × diskunion いま販売中の中古盤（107点）
 
-2026-12-21 時点。sheyeye リスト 3,675点（V.A.を除く 3,151タイトル）のうち 103タイトルが diskunion で中古販売中です。確実 98点・要確認 13点。新しく見つかった順。
+2026-12-21 時点。sheyeye リスト 3,675点（V.A.を除く 3,151タイトル）のうち 99タイトルが diskunion で中古販売中です。確実 94点・要確認 13点。新しく見つかった順。
 
 [新着の履歴](latest.md) ・ [CSV](matches.csv) ・ [同じアーティストの別タイトル（新着順）](same_artist.md)
 
 | 初出 | 確度 | リストの名前 | diskunionの表記 | 盤質 | 在庫 | 中古価格 |
 |---|---|---|---|---|---|---|
 | 2026-12-21 | 確実 | **Beverly Glenn-Copeland**<br>Beverly Glenn-Copeland | [BEVERLY GLENN-COPELAND](https://diskunion.net/used/detail/1009067857)<br>BEVERLY GLENN-COPELAND / ビバリー・グレン・コープランド | A | 1点 | ¥4,850より |
-| 2026-12-21 | 確実 | **Pierre Jean Croset**<br>Harmoniques Du Temps | [HARMONIQUES DU TEMPS](https://diskunion.net/used/detail/1005015090)<br>PIERRE-JEAN CROSET | B | 1点 | ¥1,800より |
-| 2026-12-21 | 確実 | **Rakotozafy**<br>Valiha Malaza / Famous Valiha | [VALIHA MALAZA / FAMOUS VALIHA](https://diskunion.net/used/detail/1006133068)<br>RAKOTOZAFY | B | 1点 | ¥1,300より |
 | 2026-12-21 | 確実 | **Un Drame Musical Instantane**<br>A Travail Egal Salaire Egal | [A TRAVAIL EGAL SALAIRE EGAL](https://diskunion.net/used/detail/1007366486)<br>UN DRAME MUSICAL INSTANTANE | B | 1点 | ¥3,650より |
 | 2026-12-21 | 確実 | **V.A.**<br>東アフリカの音楽 | [東アフリカの音楽](https://diskunion.net/used/detail/1002749446)<br>V.A. (世界の民族音楽シリーズ) | B+ | 1点 | ¥1,300より |
 | 2026-12-20 | 確実 | **Deux Filles**<br>Silence & Wisdom | [SILENCE & WISDOM](https://diskunion.net/used/detail/1002948986)<br>DEUX FILLES / ドゥ・フィーユ | B | 1点 | ¥19,850より |
-| 2026-12-20 | 確実 | **Hans-Joachim Roedelius**<br>Durch Die Wuste | [DURCH DIE WUSTE](https://diskunion.net/used/detail/1002643612)<br>HANS-JOACHIM ROEDELIUS / ハンス・ヨアヒム・ローデリウス | B+ | 1点 | ¥10,850より |
 | 2026-12-20 | 確実 | **Julverne**<br>Emballade... | [EMBALLADE...](https://diskunion.net/used/detail/1002891695)<br>JULVERNE / ジュールヴェルヌ | B+ | 1点 | ¥4,250より |
 | 2026-12-20 | 確実 | **Pungo**<br>1980-1981 | [1980-1981](https://diskunion.net/used/detail/1006633241)<br>PUNGO | B | 1点 | ¥17,850より |
 | 2026-12-20 | 確実 | **Ralph Lundsten**<br>Discophrenia | [DISCOPHRENIA](https://diskunion.net/used/detail/1002916463)<br>RALPH LUNDSTEN / ラルフ・ランゼン | B+ | 1点 | ¥15,900より |
@@ -91,7 +88,6 @@
 | 2026-12-10 | 確実 | **Richard Landry**<br>4 Cuts Placed In "A First Quarter" | [4 CUTS PLACED IN "A FIRST QUARTER" (LP - BLACK)](https://diskunion.net/used/detail/1008566021)<br>DICKIE LANDRY (RICHARD LANDRY) | B | 1点 | ¥3,250より |
 | 2026-12-10 | 確実 | **Robert Ashley**<br>Automatic Writing | [AUTOMATIC WRITING (LP)](https://diskunion.net/used/detail/1007995584)<br>ROBERT ASHLEY / ロバート・アシュリー | B | 1点 | ¥4,050より |
 | 2026-12-10 | 確実 | **Roberto Laneri**<br>Anadyomene | [ANADYOMENE](https://diskunion.net/used/detail/1002891896)<br>ROBERTO LANERI / ロベルト・ラネリ | S | 1点 | ¥8,000より |
-| 2026-12-10 | 確実 | **Robin Taylor**<br>Essay | [ESSAY](https://diskunion.net/used/detail/1007988764)<br>ROBIN TAYLOR / ロビン・テイラー | B | 1点 | ¥3,850より |
 | 2026-12-10 | 確実 | **Roland Becker**<br>Fallaen | [FALLAEN](https://diskunion.net/used/detail/1006114777)<br>ROLAND BECKER | B | 1点 | ¥1,500より |
 | 2026-12-10 | 確実 | **Sonny Sharrock**<br>Black Woman | [BLACK WOMAN](https://diskunion.net/used/detail/1003170063)<br>SONNY SHARROCK / ソニー・シャーロック | B | 2点 | ¥22,850より |
 | 2026-12-10 | 確実 | **Steve Lacy Seven**<br>Prospectus | [PROSPECTUS](https://diskunion.net/used/detail/1002629016)<br>STEVE LACY / スティーヴ・レイシー | B | 1点 | ¥4,350より |

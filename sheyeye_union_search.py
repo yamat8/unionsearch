@@ -14,6 +14,7 @@
     union/summary.json       件数など
 
     新しく見つかった盤や在庫が増えた盤があれば ntfy (環境変数 NTFY_TOPIC) に通知する。
+    なければ「検索完了（新着なし）」を通知するので、毎回かならず1通は届く。
     その日すでに実行済みなら何もしない (--force で再実行)。
 
 手動で一度だけ検索する:
@@ -722,7 +723,18 @@ def repo_url(path):
     return f"{server}/{repo}/blob/{ref}/{path}" if server and repo else None
 
 
-def notify(events, added, d):
+def notify(events, added, d, info=None):
+    # 毎回かならず1通は届くようにする: 新着があればその通知が完了の合図、なければ「完了」を送る
+    if not events and not added:
+        info = info or {}
+        lines = [f"新着なし。いま販売中 {info.get('rows', '?')}点"
+                 f"（確実{info.get('sure', '?')}・要確認{info.get('check', '?')}）"]
+        if info.get("same_artist_new"):
+            lines.append(f"同じアーティストの別タイトル 新着 {info['same_artist_new']}点")
+        if info.get("partial"):
+            lines.append(f"※ diskunion への問い合わせが一部失敗（{info.get('du_failed', '?')}件）")
+        ntfy("sheyeye×union 検索完了", "\n".join(lines), repo_url(f"{d}/latest.md"), ["white_check_mark"])
+        return
     if events:
         body, more = [], 0
         for e in events:
@@ -828,7 +840,7 @@ def cmd_daily(args):
     with open(os.path.join(d, "summary.json"), "w", encoding="utf-8") as f:
         json.dump(info, f, ensure_ascii=False, indent=1)
     if not args.no_notify:
-        notify(events, added, d)
+        notify(events, added, d, info)
     with open(state_path, "w", encoding="utf-8") as f:
         json.dump(state, f, ensure_ascii=False, indent=1)
     print(json.dumps({k: v for k, v in info.items() if k != "broad_artists"}, ensure_ascii=False))

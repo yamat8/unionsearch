@@ -2,6 +2,7 @@ name: sheyeye-union-search
 
 # sheyeye のリストを diskunion の「レコード・中古在庫あり」で検索し、
 # 新しく出た盤・在庫が増えた盤を ntfy に通知する。月に一度 sheyeye の新入荷をリストに足す。
+# 新着がない回も「検索完了」を、失敗・中断した回は「検索失敗」を ntfy に送る。
 #
 # 毎日 13時・21時ごろ (JST) に、Claude の予定実行が union/run_request.txt を
 # 書き換えて push し、それで起動する。GitHub の定時実行 (schedule) は十数時間遅れて
@@ -81,3 +82,19 @@ jobs:
             git pull --rebase -X theirs origin "${GITHUB_REF_NAME}"
           done
           git push
+      - name: Notify failure
+        if: failure() || cancelled()
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          [ -n "$NTFY_TOPIC" ] || exit 0
+          python3 - <<'EOF'
+          import json, os, urllib.request
+          payload = {"topic": os.environ["NTFY_TOPIC"], "title": "sheyeye×union 検索失敗",
+                     "message": "検索が途中で失敗・中断しました。ログを確認してください。",
+                     "click": os.environ["RUN_URL"], "tags": ["warning"]}
+          req = urllib.request.Request("https://ntfy.sh/", data=json.dumps(payload, ensure_ascii=False).encode("utf-8"),
+                                       headers={"Content-Type": "application/json"})
+          urllib.request.urlopen(req, timeout=30)
+          EOF

@@ -1,9 +1,19 @@
 # sheyeye × diskunion 新着の履歴
 
-最終実行: 2026-12-20（毎日13時・21時ごろ）。いま販売中 107点 → [一覧](matches.md)
+最終実行: 2026-12-21（毎日13時・21時ごろ）。いま販売中 111点 → [一覧](matches.md)
 
-同じアーティストの別タイトル: 今回の新着 30点 → [新着順の一覧](same_artist.md)
+同じアーティストの別タイトル: 今回の新着 32点 → [新着順の一覧](same_artist.md)
 
+
+## 2026-12-21
+
+- **Gontiti** / 脇役であるとも知らずに — [脇役であるとも知らずに](https://diskunion.net/used/detail/1002735171) 盤質B+ ¥4,250より 在庫3点（在庫+1）
+- **D-Day** / Grape Iris — [GRAPE IRIS](https://diskunion.net/used/detail/1002706819) 盤質B ¥4,050より 在庫4点（在庫+1）
+- **V.A.** / 東アフリカの音楽 — [東アフリカの音楽](https://diskunion.net/used/detail/1002749446) 盤質B+ ¥1,300より 在庫1点（新規）
+- **Beverly Glenn-Copeland** / Beverly Glenn-Copeland — [BEVERLY GLENN-COPELAND](https://diskunion.net/used/detail/1009067857) 盤質A ¥4,850より 在庫1点（新規）
+- **Rakotozafy** / Valiha Malaza / Famous Valiha — [VALIHA MALAZA / FAMOUS VALIHA](https://diskunion.net/used/detail/1006133068) 盤質B ¥1,300より 在庫1点（新規）
+- **Pierre Jean Croset** / Harmoniques Du Temps — [HARMONIQUES DU TEMPS](https://diskunion.net/used/detail/1005015090) 盤質B ¥1,800より 在庫1点（新規）
+- **Un Drame Musical Instantane** / A Travail Egal Salaire Egal — [A TRAVAIL EGAL SALAIRE EGAL](https://diskunion.net/used/detail/1007366486) 盤質B ¥3,650より 在庫1点（新規）
 
 ## 2026-12-20
 

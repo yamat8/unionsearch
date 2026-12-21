@@ -1,11 +1,16 @@
-# sheyeye × diskunion いま販売中の中古盤（107点）
+# sheyeye × diskunion いま販売中の中古盤（111点）
 
-2026-12-20 時点。sheyeye リスト 3,675点（V.A.を除く 3,151タイトル）のうち 100タイトルが diskunion で中古販売中です。確実 93点・要確認 14点。新しく見つかった順。
+2026-12-21 時点。sheyeye リスト 3,675点（V.A.を除く 3,151タイトル）のうち 103タイトルが diskunion で中古販売中です。確実 98点・要確認 13点。新しく見つかった順。
 
 [新着の履歴](latest.md) ・ [CSV](matches.csv) ・ [同じアーティストの別タイトル（新着順）](same_artist.md)
 
 | 初出 | 確度 | リストの名前 | diskunionの表記 | 盤質 | 在庫 | 中古価格 |
 |---|---|---|---|---|---|---|
+| 2026-12-21 | 確実 | **Beverly Glenn-Copeland**<br>Beverly Glenn-Copeland | [BEVERLY GLENN-COPELAND](https://diskunion.net/used/detail/1009067857)<br>BEVERLY GLENN-COPELAND / ビバリー・グレン・コープランド | A | 1点 | ¥4,850より |
+| 2026-12-21 | 確実 | **Pierre Jean Croset**<br>Harmoniques Du Temps | [HARMONIQUES DU TEMPS](https://diskunion.net/used/detail/1005015090)<br>PIERRE-JEAN CROSET | B | 1点 | ¥1,800より |
+| 2026-12-21 | 確実 | **Rakotozafy**<br>Valiha Malaza / Famous Valiha | [VALIHA MALAZA / FAMOUS VALIHA](https://diskunion.net/used/detail/1006133068)<br>RAKOTOZAFY | B | 1点 | ¥1,300より |
+| 2026-12-21 | 確実 | **Un Drame Musical Instantane**<br>A Travail Egal Salaire Egal | [A TRAVAIL EGAL SALAIRE EGAL](https://diskunion.net/used/detail/1007366486)<br>UN DRAME MUSICAL INSTANTANE | B | 1点 | ¥3,650より |
+| 2026-12-21 | 確実 | **V.A.**<br>東アフリカの音楽 | [東アフリカの音楽](https://diskunion.net/used/detail/1002749446)<br>V.A. (世界の民族音楽シリーズ) | B+ | 1点 | ¥1,300より |
 | 2026-12-20 | 確実 | **Deux Filles**<br>Silence & Wisdom | [SILENCE & WISDOM](https://diskunion.net/used/detail/1002948986)<br>DEUX FILLES / ドゥ・フィーユ | B | 1点 | ¥19,850より |
 | 2026-12-20 | 確実 | **Hans-Joachim Roedelius**<br>Durch Die Wuste | [DURCH DIE WUSTE](https://diskunion.net/used/detail/1002643612)<br>HANS-JOACHIM ROEDELIUS / ハンス・ヨアヒム・ローデリウス | B+ | 1点 | ¥10,850より |
 | 2026-12-20 | 確実 | **Julverne**<br>Emballade... | [EMBALLADE...](https://diskunion.net/used/detail/1002891695)<br>JULVERNE / ジュールヴェルヌ | B+ | 1点 | ¥4,250より |
@@ -18,7 +23,6 @@
 | 2026-12-19 | 確実 | **Steve Beresford**<br>Bath of Surprise | [BATH OF SURPRISE](https://diskunion.net/used/detail/1002572814)<br>STEVE BERESFORD / スティーヴ・ベレスフォード | B+ | 1点 | ¥15,850より |
 | 2026-12-18 | 確実 | **Arbete & Fritid**<br>Hall Andan | [HALL ANDAN](https://diskunion.net/used/detail/1005487429)<br>ARBETE OCH FRITID | B | 1点 | ¥4,650より |
 | 2026-12-16 | 確実 | **Altaba / Cervera / Perucho / Nico / Sole**<br>Tropopausa | [TROPOPAUSA](https://diskunion.net/used/detail/1009335631)<br>ALTABA/CERVERA/PERUCHO/NICO/SOLÉ | B | 1点 | ¥10,850より |
-| 2026-12-16 | 要確認 | **Marco Bosco**<br>Metal Madeira | [METALMADEIRA](https://diskunion.net/used/detail/1008005664)<br>MARCO BOSCO / マルコ・ボスコ | B+ | 1点 | ¥3,250より |
 | 2026-12-14 | 確実 | **El Babaku**<br>Live At The Jazz Galerie | [LIVE AT THE JAZZ GALERIE](https://diskunion.net/used/detail/1005231372)<br>EL BABAKU | B | 1点 | ¥11,000より |
 | 2026-12-14 | 確実 | **Francis Bebey**<br>Ballades Africaines | [BALLADES AFRICAINES](https://diskunion.net/used/detail/1006803007)<br>FRANCIS BEBEY | B+ | 1点 | ¥19,850より |
 | 2026-12-14 | 確実 | **Interior**<br>Interior | [INTERIOR](https://diskunion.net/used/detail/1006847814)<br>INTERIOR | B+ | 1点 | ¥5,450より |
@@ -45,13 +49,13 @@
 | 2026-12-10 | 確実 | **Claudio Rocchi**<br>La Norma Del Cielo (Volo Magico N. 2) | [LA NORMA DEL CIELO](https://diskunion.net/used/detail/1006381953)<br>CLAUDIO ROCCHI / クラウディオ・ロッキ | B+ | 1点 | ¥13,850より |
 | 2026-12-10 | 確実 | **Conrad Schnitzler**<br>Con | [CON](https://diskunion.net/used/detail/1006614042)<br>CONRAD SCHNITZLER / コンラッド・シュニッツラー | B+ | 1点 | ¥32,850より |
 | 2026-12-10 | 確実 | **Conrad Schnitzler**<br>Con 3 | [CON 3](https://diskunion.net/used/detail/1002643641)<br>CONRAD SCHNITZLER / コンラッド・シュニッツラー | B+ | 1点 | ¥12,850より |
-| 2026-12-10 | 確実 | **D-Day**<br>Grape Iris | [GRAPE IRIS](https://diskunion.net/used/detail/1002706819)<br>D-DAY / ディーデイ | B | 3点 | ¥5,750より |
+| 2026-12-10 | 確実 | **D-Day**<br>Grape Iris | [GRAPE IRIS](https://diskunion.net/used/detail/1002706819)<br>D-DAY / ディーデイ | B | 4点 | ¥4,050より |
 | 2026-12-10 | 確実 | **David Behrman**<br>On The Other Ocean | [ON THE OTHER OCEAN](https://diskunion.net/used/detail/1003123711)<br>DAVID BEHRMAN / デヴィッド・バーマン | S | 1点 | ¥30,850より |
 | 2026-12-10 | 確実 | **David Toop / Max Eastley**<br>New And Rediscovered Musical Instruments | [NEW AND REDISCOVERED MUSICAL INSTRUMENTS](https://diskunion.net/used/detail/1002564506)<br>MAX EASTLEY / DAVID TOOP | B | 1点 | ¥7,850より |
 | 2026-12-10 | 要確認 | **Don Cherry**<br>Organic Music Society | [ORGANIC MUSIC](https://diskunion.net/used/detail/1002916216)<br>DON CHERRY / ドン・チェリー | B | 1点 | ¥49,850より |
 | 2026-12-10 | 確実 | **Dorothy Carter**<br>Troubadour | [TROUBADOUR (LP)](https://diskunion.net/used/detail/1008874731)<br>DOROTHY CARTER / ドロシー・カーター | B | 1点 | ¥4,050より |
 | 2026-12-10 | 確実 | **Egberto Gismonti**<br>Agua & Vinho | [AGUA & VINHO](https://diskunion.net/used/detail/1002502445)<br>EGBERTO GISMONTI / エグベルト・ジスモンチ | B | 1点 | ¥9,850より |
-| 2026-12-10 | 確実 | **Gontiti**<br>脇役であるとも知らずに | [脇役であるとも知らずに](https://diskunion.net/used/detail/1002735171)<br>GONTITI / ゴンチチ | B+ | 2点 | ¥4,250より |
+| 2026-12-10 | 確実 | **Gontiti**<br>脇役であるとも知らずに | [脇役であるとも知らずに](https://diskunion.net/used/detail/1002735171)<br>GONTITI / ゴンチチ | B+ | 3点 | ¥4,250より |
 | 2026-12-10 | 確実 | **Grattons-Labeur**<br>Le Bal Des Sorciers | [LE BAL DES SORCIERS](https://diskunion.net/used/detail/1006931581)<br>GRATTONS LABEUR | B | 1点 | ¥12,350より |
 | 2026-12-10 | 確実 | **Gregorio Paniagua**<br>La Folia De La Spagna | [LA FOLIA DE LA SPAGNA](https://diskunion.net/used/detail/1006594500)<br>GREGORIO PANIAGUA / グレゴリオ・パニアグワ | B | 5点 | ¥5,250より |
 | 2026-12-10 | 確実 | **Hajime Mizoguchi**<br>Halfinch Dessert | [Halfinch Dessert / ハーフインチ･デザート](https://diskunion.net/used/detail/1007733750)<br>HAJIME MIZOGUCHI / 溝口肇 | B | 1点 | ¥4,850より |

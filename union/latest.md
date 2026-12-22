@@ -1,9 +1,15 @@
 # sheyeye × diskunion 新着の履歴
 
-最終実行: 2026-12-21（毎日13時・21時ごろ）。いま販売中 107点 → [一覧](matches.md)
+最終実行: 2026-12-22（毎日13時・21時ごろ）。いま販売中 109点 → [一覧](matches.md)
 
-同じアーティストの別タイトル: 今回の新着 34点 → [新着順の一覧](same_artist.md)
+同じアーティストの別タイトル: 今回の新着 11点 → [新着順の一覧](same_artist.md)
 
+
+## 2026-12-22
+
+- **Soft Verdict** / For Amusement Only — [FOR AMUSEMENT ONLY](https://diskunion.net/used/detail/1007052461) 盤質B ¥7,850より 在庫1点（新規）
+- **Alvin Lucier** / Music For Solo Performer — [Appearance/Music for Solo Performer: Compositions by Toshi Ichiyanagi and Alvin Lucier, featuring John Cage and David Tudor / Appearance / Music for Solo Performer: Compositions by Toshi Ichiyanagi and Alvin Lucier, featuring John Cage and David Tudor](https://diskunion.net/used/detail/1009143033) 盤質S ¥2,850より 在庫3点（在庫+1・要確認）
+- **Egberto Gismonti** / Cidade Coracao — [CIDADE CORACAO](https://diskunion.net/used/detail/1002501925) 盤質B ¥5,850より 在庫1点（新規）
 
 ## 2026-12-21
 

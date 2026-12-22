@@ -1,6 +1,6 @@
-# sheyeye × diskunion いま販売中の中古盤（109点）
+# sheyeye × diskunion いま販売中の中古盤（108点）
 
-2026-12-22 時点。sheyeye リスト 3,675点（V.A.を除く 3,151タイトル）のうち 101タイトルが diskunion で中古販売中です。確実 96点・要確認 13点。新しく見つかった順。
+2026-12-22 時点。sheyeye リスト 3,675点（V.A.を除く 3,151タイトル）のうち 100タイトルが diskunion で中古販売中です。確実 95点・要確認 13点。新しく見つかった順。
 
 [新着の履歴](latest.md) ・ [CSV](matches.csv) ・ [同じアーティストの別タイトル（新着順）](same_artist.md)
 
@@ -9,7 +9,6 @@
 | 2026-12-22 | 確実 | **Egberto Gismonti**<br>Cidade Coracao | [CIDADE CORACAO](https://diskunion.net/used/detail/1002501925)<br>EGBERTO GISMONTI / エグベルト・ジスモンチ | B | 1点 | ¥5,850より |
 | 2026-12-22 | 確実 | **Soft Verdict**<br>For Amusement Only | [FOR AMUSEMENT ONLY](https://diskunion.net/used/detail/1007052461)<br>SOFT VERDICT / ソフト・ヴァーディクト | B | 1点 | ¥7,850より |
 | 2026-12-21 | 確実 | **Beverly Glenn-Copeland**<br>Beverly Glenn-Copeland | [BEVERLY GLENN-COPELAND](https://diskunion.net/used/detail/1009067857)<br>BEVERLY GLENN-COPELAND / ビバリー・グレン・コープランド | A | 1点 | ¥4,850より |
-| 2026-12-21 | 確実 | **Un Drame Musical Instantane**<br>A Travail Egal Salaire Egal | [A TRAVAIL EGAL SALAIRE EGAL](https://diskunion.net/used/detail/1007366486)<br>UN DRAME MUSICAL INSTANTANE | B | 1点 | ¥3,650より |
 | 2026-12-21 | 確実 | **V.A.**<br>東アフリカの音楽 | [東アフリカの音楽](https://diskunion.net/used/detail/1002749446)<br>V.A. (世界の民族音楽シリーズ) | B+ | 1点 | ¥1,300より |
 | 2026-12-20 | 確実 | **Deux Filles**<br>Silence & Wisdom | [SILENCE & WISDOM](https://diskunion.net/used/detail/1002948986)<br>DEUX FILLES / ドゥ・フィーユ | B | 1点 | ¥19,850より |
 | 2026-12-20 | 確実 | **Julverne**<br>Emballade... | [EMBALLADE...](https://diskunion.net/used/detail/1002891695)<br>JULVERNE / ジュールヴェルヌ | B+ | 1点 | ¥4,250より |
@@ -70,7 +69,7 @@
 | 2026-12-10 | 確実 | **L'atelier Populaire De Chanson**<br>Grain De Pave | [GRAIN DE PAVE](https://diskunion.net/used/detail/1009258277)<br>L' ATELIER POPULAIRE DE CHANSON | B | 1点 | ¥15,850より |
 | 2026-12-10 | 確実 | **La Lionetta**<br>Danze E Ballate Dell'Area Celtica Italiana | [DANZE E BALLATE DELL'AREA CELTICA ITALIANA](https://diskunion.net/used/detail/1002893327)<br>LA LIONETTA | B | 1点 | ¥1,500より |
 | 2026-12-10 | 確実 | **Los Deu Larvath**<br>Istoria Au Corn Deu Temps | [ISTORIA AU CORN DEU TEMPS](https://diskunion.net/used/detail/1005546271)<br>LOS DEU LARVATH | B+ | 1点 | ¥8,850より |
-| 2026-12-10 | 確実 | **Mara + Nana Vasconcelos**<br>Ntsano | [NTSANO](https://diskunion.net/used/detail/1009165400)<br>NANA VASCONCELOS & MARA / ナナ・ヴァスコンセロス & マラ | S | 5点 | ¥3,950より |
+| 2026-12-10 | 確実 | **Mara + Nana Vasconcelos**<br>Ntsano | [NTSANO](https://diskunion.net/used/detail/1009165400)<br>NANA VASCONCELOS & MARA / ナナ・ヴァスコンセロス & マラ | S | 3点 | ¥3,950より |
 | 2026-12-10 | 確実 | **Mark Glynne & Bart Zwier**<br>Home Comfort | [HOME COMFORT](https://diskunion.net/used/detail/1006072049)<br>MARK GLYNNE/BART ZWI | B | 1点 | ¥10,850より |
 | 2026-12-10 | 確実 | **Mauricio Kagel**<br>Exotica | [EXOTICA (LP) / KAGEL:EXOTICA (LP)](https://diskunion.net/used/detail/1009266282)<br>MAURICIO KAGEL / マウリシオ・カーゲル | B+ | 1点 | ¥5,650より |
 | 2026-12-10 | 確実 | **Mauro Pagani**<br>Mauro Pagani | [MAURO PAGANI](https://diskunion.net/used/detail/1009253116)<br>MAURO PAGANI / マウロ・パガーニ | B | 1点 | ¥1,700より |

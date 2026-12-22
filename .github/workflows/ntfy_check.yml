@@ -48,3 +48,23 @@ jobs:
                     + ("" if ok else f" | msg={(m.get('message') or '')[:80]!r}"))
           print(f"cached messages: {n}, not from this repo: {foreign}")
           EOF
+      - name: Third-party content on the landing page
+        run: |
+          python3 - <<'EOF'
+          import re, urllib.parse, urllib.request
+          url = ("https://diskunion.net/used/reggae/new_release?base_search%5Borderby%5D=3&base_search%5Bdisp_number%5D=60"
+                 "&base_search%5Bformats%5D%5BGeneralFormats%5D%5B%5D=2&base_search%5Bformats%5D%5BGeneralFormats%5D%5B%5D=5"
+                 "&base_search%5Bstock_condition%5D%5B%5D=9&base_search%5Badditional_keyword%5D=original")
+          ua = "Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Mobile Safari/537.36"
+          with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": ua}), timeout=30) as r:
+              print("final url:", r.geturl(), "| status:", r.status)
+              html = r.read().decode("utf-8", "replace")
+          hosts = {}
+          for tag, src in re.findall(r"<(script|iframe)[^>]*\ssrc=[\"']([^\"']+)", html, re.I):
+              h = urllib.parse.urlsplit(urllib.parse.urljoin(url, src)).netloc
+              hosts.setdefault(h, set()).add(tag.lower())
+          for h, tags in sorted(hosts.items()):
+              print(f"  {h}: {','.join(sorted(tags))}")
+          for kw in ("Notification.requestPermission", "serviceWorker.register", "window.open(", "alert("):
+              print(f"  inline '{kw}': {html.count(kw)}")
+          EOF

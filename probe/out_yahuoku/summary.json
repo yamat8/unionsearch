@@ -1,0 +1,82 @@
+[
+ {
+  "keyword": "Meredith Monk",
+  "status": 200,
+  "final_url": "https://auctions.yahoo.co.jp/search/search/Meredith%20Monk/0",
+  "length": 255904,
+  "file": "probe/out_yahuoku/01.html",
+  "headers": {
+   "Content-Type": "text/html; charset=utf-8",
+   "Cache-Control": "private, no-cache, no-store, max-age=0, must-revalidate"
+  },
+  "title": "【2026年最新】Yahoo!オークション - Meredith Monk(すべて)の中古品・新品・未使用品一覧",
+  "challenge": false,
+  "n_item_links": 0,
+  "has_next_data": true,
+  "count_text": []
+ },
+ {
+  "keyword": "メレディス・モンク",
+  "status": 200,
+  "final_url": "https://auctions.yahoo.co.jp/search/search/%E3%83%A1%E3%83%AC%E3%83%87%E3%82%A3%E3%82%B9%E3%83%BB%E3%83%A2%E3%83%B3%E3%82%AF/0",
+  "length": 228458,
+  "file": "probe/out_yahuoku/02.html",
+  "headers": {
+   "Content-Type": "text/html; charset=utf-8",
+   "Cache-Control": "private, no-cache, no-store, max-age=0, must-revalidate"
+  },
+  "title": "【2026年最新】Yahoo!オークション - メレディス・モンク(すべて)の中古品・新品・未使用品一覧",
+  "challenge": false,
+  "n_item_links": 0,
+  "has_next_data": true,
+  "count_text": []
+ },
+ {
+  "keyword": "Egberto Gismonti",
+  "status": 200,
+  "final_url": "https://auctions.yahoo.co.jp/search/search/Egberto%20Gismonti/0",
+  "length": 392156,
+  "file": "probe/out_yahuoku/03.html",
+  "headers": {
+   "Content-Type": "text/html; charset=utf-8",
+   "Cache-Control": "private, no-cache, no-store, max-age=0, must-revalidate"
+  },
+  "title": "【2026年最新】Yahoo!オークション - Egberto Gismonti(すべて)の中古品・新品・未使用品一覧",
+  "challenge": false,
+  "n_item_links": 0,
+  "has_next_data": true,
+  "count_text": []
+ },
+ {
+  "keyword": "Conrad Schnitzler",
+  "status": 200,
+  "final_url": "https://auctions.yahoo.co.jp/search/search/Conrad%20Schnitzler/0",
+  "length": 304569,
+  "file": "probe/out_yahuoku/04.html",
+  "headers": {
+   "Content-Type": "text/html; charset=utf-8",
+   "Cache-Control": "private, no-cache, no-store, max-age=0, must-revalidate"
+  },
+  "title": "【2026年最新】Yahoo!オークション - Conrad Schnitzler(すべて)の中古品・新品・未使用品一覧",
+  "challenge": false,
+  "n_item_links": 0,
+  "has_next_data": true,
+  "count_text": []
+ },
+ {
+  "keyword": "宮下伸",
+  "status": 200,
+  "final_url": "https://auctions.yahoo.co.jp/search/search/%E5%AE%AE%E4%B8%8B%E4%BC%B8/0",
+  "length": 355221,
+  "file": "probe/out_yahuoku/05.html",
+  "headers": {
+   "Content-Type": "text/html; charset=utf-8",
+   "Cache-Control": "private, no-cache, no-store, max-age=0, must-revalidate"
+  },
+  "title": "【2026年最新】Yahoo!オークション - 宮下伸(すべて)の中古品・新品・未使用品一覧",
+  "challenge": false,
+  "n_item_links": 0,
+  "has_next_data": true,
+  "count_text": []
+ }
+]

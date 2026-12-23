@@ -1,0 +1,77 @@
+name: sheyeye-yahuoku-search
+
+# sheyeye のリスト (union/sheyeye_list.json、diskunion 検索と共用) をヤフオクの「レコード」カテゴリで
+# 検索し、新しく見つかった出品を ntfy に「sheyeye×ヤフオク」として通知する。結果は union_yahuoku/ に書く。
+# ヤフオクへの負荷を抑えるため、1回に200組ずつ、5秒間隔で検索し、6日ほどでリストを一周する。
+#
+# diskunion 検索と同じく、Claude の予定実行が毎日 13時・21時ごろに union/run_request.txt を
+# 書き換えて push すると、それで一緒に起動する。このスクリプトかこのファイルを変えて push したときも走る。
+# 手動でも Actions の Run workflow から実行できる。
+on:
+  push:
+    branches: [main]
+    paths:
+      - "union/run_request.txt"
+      - "sheyeye_yahuoku_search.py"
+      - ".github/workflows/union_yahuoku.yml"
+  workflow_dispatch:
+    inputs:
+      batch:
+        description: "1回に検索するアーティスト数"
+        default: "200"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: union-yahuoku
+  cancel-in-progress: false
+
+jobs:
+  search:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - run: git pull --ff-only origin "${GITHUB_REF_NAME}" || true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests beautifulsoup4
+      - name: Search
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: >-
+          python sheyeye_yahuoku_search.py daily --dir union_yahuoku --list union/sheyeye_list.json
+          --batch "${{ inputs.batch || '200' }}" --interval 5
+      - name: Commit results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add union_yahuoku
+          git diff --staged --quiet && echo "no change" && exit 0
+          git commit -m "update yahuoku search"
+          for i in 1 2 3; do
+            git push && exit 0
+            echo "push rejected, syncing..."
+            git pull --rebase origin "${GITHUB_REF_NAME}"
+          done
+          git push
+      - name: Notify failure
+        if: failure() || cancelled()
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          [ -n "$NTFY_TOPIC" ] || exit 0
+          python3 - <<'EOF'
+          import json, os, urllib.request
+          payload = {"topic": os.environ["NTFY_TOPIC"], "title": "sheyeye×ヤフオク 検索失敗",
+                     "message": "ヤフオクの検索が途中で失敗・中断しました。ログを確認してください。",
+                     "click": os.environ["RUN_URL"], "tags": ["hammer", "warning"]}
+          req = urllib.request.Request("https://ntfy.sh/", data=json.dumps(payload, ensure_ascii=False).encode("utf-8"),
+                                       headers={"Content-Type": "application/json"})
+          urllib.request.urlopen(req, timeout=30)
+          EOF

@@ -1,12 +1,17 @@
 # sheyeye × diskunion 新着の履歴
 
-最終実行: 2026-12-23（毎日13時・21時ごろ）。いま販売中 110点 → [一覧](matches.md)
+最終実行: 2026-12-23（毎日13時・21時ごろ）。いま販売中 114点 → [一覧](matches.md)
 
-同じアーティストの別タイトル: 今回の新着 9点 → [新着順の一覧](same_artist.md)
+同じアーティストの別タイトル: 今回の新着 12点 → [新着順の一覧](same_artist.md)
 
 
 ## 2026-12-23
 
+- **Cheikh Tidiane Fall + Malachi Favors + Sunny Murray** / African Magic — [AFRICAN MAGIC](https://diskunion.net/used/detail/1002692791) 盤質B ¥18,850より 在庫1点（新規）
+- **Egberto Gismonti** / Cidade Coracao — [CIDADE CORACAO](https://diskunion.net/used/detail/1002501925) 盤質B ¥5,850より 在庫2点（在庫+1）
+- **Joe McPhee and John Snyder** / Pieces Of Light — [PIECES OF LIGHT](https://diskunion.net/used/detail/1008437325) 盤質B+ ¥24,850より 在庫1点（新規）
+- **David Cunningham** / Grey Scale — [GREY SCALE (LP)](https://diskunion.net/used/detail/1008620630) 盤質B ¥3,250より 在庫1点（新規）
+- **Baroque Jazz Trio** / Baroque Jazz Trio — [BAROQUE JAZZ TRIO](https://diskunion.net/used/detail/1007924716) 盤質B+ ¥3,650より 在庫1点（新規）
 - **Giedrius Kuprevicius** / Erotidijos — [EROTIDIJOS](https://diskunion.net/used/detail/1008362368) 盤質S ¥2,650より 在庫1点（新規）
 - **Egberto Gismonti** / Egberto Gismonti — [EGBERTO GISMONTI](https://diskunion.net/used/detail/1002502499) 盤質B ¥18,850より 在庫1点（新規）
 - **Mara + Nana Vasconcelos** / Ntsano — [NTSANO](https://diskunion.net/used/detail/1009165400) 盤質S ¥3,850より 在庫5点（在庫+2）

@@ -1,14 +1,18 @@
-# sheyeye × diskunion いま販売中の中古盤（110点）
+# sheyeye × diskunion いま販売中の中古盤（114点）
 
-2026-12-23 時点。sheyeye リスト 3,675点（V.A.を除く 3,151タイトル）のうち 102タイトルが diskunion で中古販売中です。確実 97点・要確認 13点。新しく見つかった順。
+2026-12-23 時点。sheyeye リスト 3,675点（V.A.を除く 3,151タイトル）のうち 106タイトルが diskunion で中古販売中です。確実 101点・要確認 13点。新しく見つかった順。
 
 [新着の履歴](latest.md) ・ [CSV](matches.csv) ・ [同じアーティストの別タイトル（新着順）](same_artist.md)
 
 | 初出 | 確度 | リストの名前 | diskunionの表記 | 盤質 | 在庫 | 中古価格 |
 |---|---|---|---|---|---|---|
+| 2026-12-23 | 確実 | **Baroque Jazz Trio**<br>Baroque Jazz Trio | [BAROQUE JAZZ TRIO](https://diskunion.net/used/detail/1007924716)<br>BAROQUE JAZZ TRIO / バロック・ジャズ・トリオ | B+ | 1点 | ¥3,650より |
+| 2026-12-23 | 確実 | **Cheikh Tidiane Fall + Malachi Favors + Sunny Murray**<br>African Magic | [AFRICAN MAGIC](https://diskunion.net/used/detail/1002692791)<br>CHEIK TIDIANE FALL | B | 1点 | ¥18,850より |
+| 2026-12-23 | 確実 | **David Cunningham**<br>Grey Scale | [GREY SCALE (LP)](https://diskunion.net/used/detail/1008620630)<br>DAVID CUNNINGHAM / デヴィッド・カニンガム | B | 1点 | ¥3,250より |
 | 2026-12-23 | 確実 | **Egberto Gismonti**<br>Egberto Gismonti | [EGBERTO GISMONTI](https://diskunion.net/used/detail/1002502499)<br>EGBERTO GISMONTI / エグベルト・ジスモンチ | B | 1点 | ¥18,850より |
 | 2026-12-23 | 確実 | **Giedrius Kuprevicius**<br>Erotidijos | [EROTIDIJOS](https://diskunion.net/used/detail/1008362368)<br>GIEDRIUS KUPREVICIUS | S | 1点 | ¥2,650より |
-| 2026-12-22 | 確実 | **Egberto Gismonti**<br>Cidade Coracao | [CIDADE CORACAO](https://diskunion.net/used/detail/1002501925)<br>EGBERTO GISMONTI / エグベルト・ジスモンチ | B | 1点 | ¥5,850より |
+| 2026-12-23 | 確実 | **Joe McPhee and John Snyder**<br>Pieces Of Light | [PIECES OF LIGHT](https://diskunion.net/used/detail/1008437325)<br>JOE MCPHEE / ジョー・マクフィー | B+ | 1点 | ¥24,850より |
+| 2026-12-22 | 確実 | **Egberto Gismonti**<br>Cidade Coracao | [CIDADE CORACAO](https://diskunion.net/used/detail/1002501925)<br>EGBERTO GISMONTI / エグベルト・ジスモンチ | B | 2点 | ¥5,850より |
 | 2026-12-22 | 確実 | **Soft Verdict**<br>For Amusement Only | [FOR AMUSEMENT ONLY](https://diskunion.net/used/detail/1007052461)<br>SOFT VERDICT / ソフト・ヴァーディクト | B | 1点 | ¥7,850より |
 | 2026-12-21 | 確実 | **Beverly Glenn-Copeland**<br>Beverly Glenn-Copeland | [BEVERLY GLENN-COPELAND](https://diskunion.net/used/detail/1009067857)<br>BEVERLY GLENN-COPELAND / ビバリー・グレン・コープランド | A | 1点 | ¥4,850より |
 | 2026-12-21 | 確実 | **V.A.**<br>東アフリカの音楽 | [東アフリカの音楽](https://diskunion.net/used/detail/1002749446)<br>V.A. (世界の民族音楽シリーズ) | B+ | 1点 | ¥1,300より |
@@ -49,7 +53,7 @@
 | 2026-12-10 | 確実 | **Claudio Rocchi**<br>La Norma Del Cielo (Volo Magico N. 2) | [LA NORMA DEL CIELO](https://diskunion.net/used/detail/1006381953)<br>CLAUDIO ROCCHI / クラウディオ・ロッキ | B+ | 1点 | ¥13,850より |
 | 2026-12-10 | 確実 | **Conrad Schnitzler**<br>Con | [CON](https://diskunion.net/used/detail/1006614042)<br>CONRAD SCHNITZLER / コンラッド・シュニッツラー | B+ | 1点 | ¥32,850より |
 | 2026-12-10 | 確実 | **Conrad Schnitzler**<br>Con 3 | [CON 3](https://diskunion.net/used/detail/1002643641)<br>CONRAD SCHNITZLER / コンラッド・シュニッツラー | B+ | 1点 | ¥12,850より |
-| 2026-12-10 | 確実 | **D-Day**<br>Grape Iris | [GRAPE IRIS](https://diskunion.net/used/detail/1002706819)<br>D-DAY / ディーデイ | B | 4点 | ¥4,050より |
+| 2026-12-10 | 確実 | **D-Day**<br>Grape Iris | [GRAPE IRIS](https://diskunion.net/used/detail/1002706819)<br>D-DAY / ディーデイ | B | 3点 | ¥5,750より |
 | 2026-12-10 | 確実 | **David Behrman**<br>On The Other Ocean | [ON THE OTHER OCEAN](https://diskunion.net/used/detail/1003123711)<br>DAVID BEHRMAN / デヴィッド・バーマン | S | 1点 | ¥30,850より |
 | 2026-12-10 | 確実 | **David Toop / Max Eastley**<br>New And Rediscovered Musical Instruments | [NEW AND REDISCOVERED MUSICAL INSTRUMENTS](https://diskunion.net/used/detail/1002564506)<br>MAX EASTLEY / DAVID TOOP | B | 1点 | ¥7,850より |
 | 2026-12-10 | 要確認 | **Don Cherry**<br>Organic Music Society | [ORGANIC MUSIC](https://diskunion.net/used/detail/1002916216)<br>DON CHERRY / ドン・チェリー | B | 1点 | ¥49,850より |

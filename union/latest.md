@@ -1,9 +1,15 @@
 # sheyeye × diskunion 新着の履歴
 
-最終実行: 2026-12-22（毎日13時・21時ごろ）。いま販売中 108点 → [一覧](matches.md)
+最終実行: 2026-12-23（毎日13時・21時ごろ）。いま販売中 110点 → [一覧](matches.md)
 
-同じアーティストの別タイトル: 今回の新着 14点 → [新着順の一覧](same_artist.md)
+同じアーティストの別タイトル: 今回の新着 9点 → [新着順の一覧](same_artist.md)
 
+
+## 2026-12-23
+
+- **Giedrius Kuprevicius** / Erotidijos — [EROTIDIJOS](https://diskunion.net/used/detail/1008362368) 盤質S ¥2,650より 在庫1点（新規）
+- **Egberto Gismonti** / Egberto Gismonti — [EGBERTO GISMONTI](https://diskunion.net/used/detail/1002502499) 盤質B ¥18,850より 在庫1点（新規）
+- **Mara + Nana Vasconcelos** / Ntsano — [NTSANO](https://diskunion.net/used/detail/1009165400) 盤質S ¥3,850より 在庫5点（在庫+2）
 
 ## 2026-12-22
 

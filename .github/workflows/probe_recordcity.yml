@@ -1,0 +1,32 @@
+name: probe-recordcity
+
+# recordcity.jp を GitHub Actions から読めるか確かめる使い捨ての確認。
+# probe/recordcity ブランチにだけ置く。結果は probe/out/ にこのブランチへコミットする。
+on:
+  push:
+    branches: [probe/recordcity]
+    paths: ["probe/recordcity_probe.py", ".github/workflows/probe_recordcity.yml"]
+
+permissions:
+  contents: write
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests beautifulsoup4
+      - run: python probe/recordcity_probe.py
+      - name: Commit results
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add probe/out
+          git diff --staged --quiet && exit 0
+          git commit -m "probe results"
+          git push

@@ -1,0 +1,253 @@
+[
+ {
+  "name": "robots",
+  "url": "https://www.recordcity.jp/robots.txt",
+  "params": null,
+  "status": 202,
+  "final_url": "https://www.recordcity.jp/robots.txt",
+  "length": 0,
+  "encoding": "UTF-8",
+  "apparent": "utf-8",
+  "headers": {
+   "Server": "CloudFront",
+   "Cache-Control": "no-store, max-age=0",
+   "Content-Type": "text/html; charset=UTF-8",
+   "X-Cache": "Error from cloudfront",
+   "Via": "1.1 1c00a2c7e46d88f2cdcabc5a035f7b16.cloudfront.net (CloudFront)"
+  },
+  "cookies": [],
+  "file": "probe/out/01_robots.html",
+  "title": null,
+  "forms": [],
+  "challenge": false,
+  "n_item_links": 0
+ },
+ {
+  "name": "home",
+  "url": "https://www.recordcity.jp/",
+  "params": null,
+  "status": 202,
+  "final_url": "https://www.recordcity.jp/",
+  "length": 0,
+  "encoding": "UTF-8",
+  "apparent": "utf-8",
+  "headers": {
+   "Server": "CloudFront",
+   "Cache-Control": "no-store, max-age=0",
+   "Content-Type": "text/html; charset=UTF-8",
+   "X-Cache": "Error from cloudfront",
+   "Via": "1.1 1c00a2c7e46d88f2cdcabc5a035f7b16.cloudfront.net (CloudFront)"
+  },
+  "cookies": [],
+  "file": "probe/out/02_home.html",
+  "title": null,
+  "forms": [],
+  "challenge": false,
+  "n_item_links": 0
+ },
+ {
+  "name": "cat_used_lp_rock_recent",
+  "url": "https://www.recordcity.jp/ja/catalog",
+  "params": {
+   "condition": "used",
+   "narrow_down_2": "4",
+   "narrow_down_3": "19",
+   "recent": "1"
+  },
+  "status": 202,
+  "final_url": "https://www.recordcity.jp/ja/catalog?condition=used&narrow_down_2=4&narrow_down_3=19&recent=1",
+  "length": 0,
+  "encoding": "UTF-8",
+  "apparent": "utf-8",
+  "headers": {
+   "Server": "CloudFront",
+   "Cache-Control": "no-store, max-age=0",
+   "Content-Type": "text/html; charset=UTF-8",
+   "X-Cache": "Error from cloudfront",
+   "Via": "1.1 1c00a2c7e46d88f2cdcabc5a035f7b16.cloudfront.net (CloudFront)"
+  },
+  "cookies": [],
+  "file": "probe/out/03_cat_used_lp_rock_recent.html",
+  "title": null,
+  "forms": [],
+  "challenge": false,
+  "n_item_links": 0
+ },
+ {
+  "name": "artist_kana",
+  "url": "https://www.recordcity.jp/ja/catalog",
+  "params": {
+   "artist": "スリーピー・ジョン・エスティス"
+  },
+  "status": 202,
+  "final_url": "https://www.recordcity.jp/ja/catalog?artist=%E3%82%B9%E3%83%AA%E3%83%BC%E3%83%94%E3%83%BC%E3%83%BB%E3%82%B8%E3%83%A7%E3%83%B3%E3%83%BB%E3%82%A8%E3%82%B9%E3%83%86%E3%82%A3%E3%82%B9",
+  "length": 0,
+  "encoding": "UTF-8",
+  "apparent": "utf-8",
+  "headers": {
+   "Server": "CloudFront",
+   "Cache-Control": "no-store, max-age=0",
+   "Content-Type": "text/html; charset=UTF-8",
+   "X-Cache": "Error from cloudfront",
+   "Via": "1.1 1c00a2c7e46d88f2cdcabc5a035f7b16.cloudfront.net (CloudFront)"
+  },
+  "cookies": [],
+  "file": "probe/out/04_artist_kana.html",
+  "title": null,
+  "forms": [],
+  "challenge": false,
+  "n_item_links": 0
+ },
+ {
+  "name": "artist_en",
+  "url": "https://www.recordcity.jp/ja/catalog",
+  "params": {
+   "artist": "Sleepy John Estes"
+  },
+  "status": 202,
+  "final_url": "https://www.recordcity.jp/ja/catalog?artist=Sleepy+John+Estes",
+  "length": 0,
+  "encoding": "UTF-8",
+  "apparent": "utf-8",
+  "headers": {
+   "Server": "CloudFront",
+   "Cache-Control": "no-store, max-age=0",
+   "Content-Type": "text/html; charset=UTF-8",
+   "X-Cache": "Error from cloudfront",
+   "Via": "1.1 1c00a2c7e46d88f2cdcabc5a035f7b16.cloudfront.net (CloudFront)"
+  },
+  "cookies": [],
+  "file": "probe/out/05_artist_en.html",
+  "title": null,
+  "forms": [],
+  "challenge": false,
+  "n_item_links": 0
+ },
+ {
+  "name": "artist_en_coltrane",
+  "url": "https://www.recordcity.jp/ja/catalog",
+  "params": {
+   "artist": "John Coltrane",
+   "condition": "used"
+  },
+  "status": 202,
+  "final_url": "https://www.recordcity.jp/ja/catalog?artist=John+Coltrane&condition=used",
+  "length": 0,
+  "encoding": "UTF-8",
+  "apparent": "utf-8",
+  "headers": {
+   "Server": "CloudFront",
+   "Cache-Control": "no-store, max-age=0",
+   "Content-Type": "text/html; charset=UTF-8",
+   "X-Cache": "Error from cloudfront",
+   "Via": "1.1 1c00a2c7e46d88f2cdcabc5a035f7b16.cloudfront.net (CloudFront)"
+  },
+  "cookies": [],
+  "file": "probe/out/06_artist_en_coltrane.html",
+  "title": null,
+  "forms": [],
+  "challenge": false,
+  "n_item_links": 0
+ },
+ {
+  "name": "artist_kana_coltrane",
+  "url": "https://www.recordcity.jp/ja/catalog",
+  "params": {
+   "artist": "ジョン・コルトレーン",
+   "condition": "used"
+  },
+  "status": 202,
+  "final_url": "https://www.recordcity.jp/ja/catalog?artist=%E3%82%B8%E3%83%A7%E3%83%B3%E3%83%BB%E3%82%B3%E3%83%AB%E3%83%88%E3%83%AC%E3%83%BC%E3%83%B3&condition=used",
+  "length": 0,
+  "encoding": "UTF-8",
+  "apparent": "utf-8",
+  "headers": {
+   "Server": "CloudFront",
+   "Cache-Control": "no-store, max-age=0",
+   "Content-Type": "text/html; charset=UTF-8",
+   "X-Cache": "Error from cloudfront",
+   "Via": "1.1 1c00a2c7e46d88f2cdcabc5a035f7b16.cloudfront.net (CloudFront)"
+  },
+  "cookies": [],
+  "file": "probe/out/07_artist_kana_coltrane.html",
+  "title": null,
+  "forms": [],
+  "challenge": false,
+  "n_item_links": 0
+ },
+ {
+  "name": "guess_keyword",
+  "url": "https://www.recordcity.jp/ja/catalog",
+  "params": {
+   "keyword": "Coltrane"
+  },
+  "status": 202,
+  "final_url": "https://www.recordcity.jp/ja/catalog?keyword=Coltrane",
+  "length": 0,
+  "encoding": "UTF-8",
+  "apparent": "utf-8",
+  "headers": {
+   "Server": "CloudFront",
+   "Cache-Control": "no-store, max-age=0",
+   "Content-Type": "text/html; charset=UTF-8",
+   "X-Cache": "Error from cloudfront",
+   "Via": "1.1 1c00a2c7e46d88f2cdcabc5a035f7b16.cloudfront.net (CloudFront)"
+  },
+  "cookies": [],
+  "file": "probe/out/08_guess_keyword.html",
+  "title": null,
+  "forms": [],
+  "challenge": false,
+  "n_item_links": 0
+ },
+ {
+  "name": "guess_q",
+  "url": "https://www.recordcity.jp/ja/catalog",
+  "params": {
+   "q": "Coltrane"
+  },
+  "status": 202,
+  "final_url": "https://www.recordcity.jp/ja/catalog?q=Coltrane",
+  "length": 0,
+  "encoding": "UTF-8",
+  "apparent": "utf-8",
+  "headers": {
+   "Server": "CloudFront",
+   "Cache-Control": "no-store, max-age=0",
+   "Content-Type": "text/html; charset=UTF-8",
+   "X-Cache": "Error from cloudfront",
+   "Via": "1.1 1c00a2c7e46d88f2cdcabc5a035f7b16.cloudfront.net (CloudFront)"
+  },
+  "cookies": [],
+  "file": "probe/out/09_guess_q.html",
+  "title": null,
+  "forms": [],
+  "challenge": false,
+  "n_item_links": 0
+ },
+ {
+  "name": "guess_word",
+  "url": "https://www.recordcity.jp/ja/catalog",
+  "params": {
+   "word": "Coltrane"
+  },
+  "status": 202,
+  "final_url": "https://www.recordcity.jp/ja/catalog?word=Coltrane",
+  "length": 0,
+  "encoding": "UTF-8",
+  "apparent": "utf-8",
+  "headers": {
+   "Server": "CloudFront",
+   "Cache-Control": "no-store, max-age=0",
+   "Content-Type": "text/html; charset=UTF-8",
+   "X-Cache": "Error from cloudfront",
+   "Via": "1.1 1c00a2c7e46d88f2cdcabc5a035f7b16.cloudfront.net (CloudFront)"
+  },
+  "cookies": [],
+  "file": "probe/out/10_guess_word.html",
+  "title": null,
+  "forms": [],
+  "challenge": false,
+  "n_item_links": 0
+ }
+]

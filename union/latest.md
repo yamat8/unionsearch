@@ -1,12 +1,16 @@
 # sheyeye × diskunion 新着の履歴
 
-最終実行: 2026-12-24（毎日13時・21時ごろ）。いま販売中 114点 → [一覧](matches.md)
+最終実行: 2026-12-24（毎日13時・21時ごろ）。いま販売中 115点 → [一覧](matches.md)
 
-同じアーティストの別タイトル: 今回の新着 8点 → [新着順の一覧](same_artist.md)
+同じアーティストの別タイトル: 今回の新着 18点 → [新着順の一覧](same_artist.md)
 
 
 ## 2026-12-24
 
+- **Olivier Rogg** / Variations Sur GE/CH — [VARIATIONS SUR GE/CH](https://diskunion.net/used/detail/1008152865) 盤質B ¥30,850より 在庫1点（新規）
+- **Robin Taylor** / Essay — [ESSAY](https://diskunion.net/used/detail/1007988764) 盤質B ¥3,850より 在庫1点（新規）
+- **V.A.** / Sunda: Musique Et Chants Traditionnels — [SUNDA MUSIQUE ET CHANTS TRADITIONNELS](https://diskunion.net/used/detail/1005178056) 盤質B ¥2,850より 在庫1点（新規）
+- **J.Jasmine** / My New Music — [MY NEW MUSIC](https://diskunion.net/used/detail/1007191538) 盤質B+ ¥28,850より 在庫1点（新規）
 - **Steve Beresford + Anne Marie Beretta** / Dancing The Line — [DANCING THE LINE](https://diskunion.net/used/detail/1008874098) 盤質B ¥3,650より 在庫1点（新規）
 
 ## 2026-12-23

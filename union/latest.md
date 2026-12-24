@@ -1,9 +1,13 @@
 # sheyeye × diskunion 新着の履歴
 
-最終実行: 2026-12-23（毎日13時・21時ごろ）。いま販売中 114点 → [一覧](matches.md)
+最終実行: 2026-12-24（毎日13時・21時ごろ）。いま販売中 114点 → [一覧](matches.md)
 
-同じアーティストの別タイトル: 今回の新着 12点 → [新着順の一覧](same_artist.md)
+同じアーティストの別タイトル: 今回の新着 8点 → [新着順の一覧](same_artist.md)
 
+
+## 2026-12-24
+
+- **Steve Beresford + Anne Marie Beretta** / Dancing The Line — [DANCING THE LINE](https://diskunion.net/used/detail/1008874098) 盤質B ¥3,650より 在庫1点（新規）
 
 ## 2026-12-23
 

@@ -1,14 +1,14 @@
 # sheyeye × diskunion いま販売中の中古盤（114点）
 
-2026-12-23 時点。sheyeye リスト 3,675点（V.A.を除く 3,151タイトル）のうち 106タイトルが diskunion で中古販売中です。確実 101点・要確認 13点。新しく見つかった順。
+2026-12-24 時点。sheyeye リスト 3,675点（V.A.を除く 3,151タイトル）のうち 106タイトルが diskunion で中古販売中です。確実 101点・要確認 13点。新しく見つかった順。
 
 [新着の履歴](latest.md) ・ [CSV](matches.csv) ・ [同じアーティストの別タイトル（新着順）](same_artist.md)
 
 | 初出 | 確度 | リストの名前 | diskunionの表記 | 盤質 | 在庫 | 中古価格 |
 |---|---|---|---|---|---|---|
+| 2026-12-24 | 確実 | **Steve Beresford + Anne Marie Beretta**<br>Dancing The Line | [DANCING THE LINE](https://diskunion.net/used/detail/1008874098)<br>STEVE BERESFORD / スティーヴ・ベレスフォード | B | 1点 | ¥3,650より |
 | 2026-12-23 | 確実 | **Baroque Jazz Trio**<br>Baroque Jazz Trio | [BAROQUE JAZZ TRIO](https://diskunion.net/used/detail/1007924716)<br>BAROQUE JAZZ TRIO / バロック・ジャズ・トリオ | B+ | 1点 | ¥3,650より |
 | 2026-12-23 | 確実 | **Cheikh Tidiane Fall + Malachi Favors + Sunny Murray**<br>African Magic | [AFRICAN MAGIC](https://diskunion.net/used/detail/1002692791)<br>CHEIK TIDIANE FALL | B | 1点 | ¥18,850より |
-| 2026-12-23 | 確実 | **David Cunningham**<br>Grey Scale | [GREY SCALE (LP)](https://diskunion.net/used/detail/1008620630)<br>DAVID CUNNINGHAM / デヴィッド・カニンガム | B | 1点 | ¥3,250より |
 | 2026-12-23 | 確実 | **Egberto Gismonti**<br>Egberto Gismonti | [EGBERTO GISMONTI](https://diskunion.net/used/detail/1002502499)<br>EGBERTO GISMONTI / エグベルト・ジスモンチ | B | 1点 | ¥18,850より |
 | 2026-12-23 | 確実 | **Giedrius Kuprevicius**<br>Erotidijos | [EROTIDIJOS](https://diskunion.net/used/detail/1008362368)<br>GIEDRIUS KUPREVICIUS | S | 1点 | ¥2,650より |
 | 2026-12-23 | 確実 | **Joe McPhee and John Snyder**<br>Pieces Of Light | [PIECES OF LIGHT](https://diskunion.net/used/detail/1008437325)<br>JOE MCPHEE / ジョー・マクフィー | B+ | 1点 | ¥24,850より |

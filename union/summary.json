@@ -8,9 +8,9 @@
  "rows": 114,
  "sure": 101,
  "check": 13,
- "same_artist_rows": 1050,
- "du_requests": 7329,
- "du_queries": 7270,
+ "same_artist_rows": 1057,
+ "du_requests": 7333,
+ "du_queries": 7271,
  "du_failed": 0,
  "broad_artists": [
   "'Are'are",
@@ -32,9 +32,9 @@
   "Wha-ha-ha",
   "□9"
  ],
- "date": "2026-12-23",
- "events": 5,
+ "date": "2026-12-24",
+ "events": 1,
  "list_added": 0,
  "partial": false,
- "same_artist_new": 12
+ "same_artist_new": 8
 }

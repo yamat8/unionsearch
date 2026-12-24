@@ -1,12 +1,91 @@
 # sheyeye × ヤフオク 新着の履歴
 
-2026-12-24 時点。ヤフオクの「レコード」カテゴリで、sheyeye リストのアーティスト名を少しずつ検索しています（1回 200組、毎日13時・21時ごろ。リストの 2,412組のうち 165組を確認済み）。価格・入札数はそのアーティストを最後に確認したときのものです。
+2026-12-24 時点。ヤフオクの「レコード」カテゴリで、sheyeye リストのアーティスト名を少しずつ検索しています（1回 200組、毎日13時・21時ごろ。リストの 2,412組のうち 331組を確認済み）。価格・入札数はそのアーティストを最後に確認したときのものです。
 
-いま出品中の一致 33点 → [一覧](matches.md) ・ 同じアーティストの別タイトル 214点（今日の新着 214点）→ [新着順の一覧](same_artist.md)
+いま出品中の一致 111点 → [一覧](matches.md) ・ 同じアーティストの別タイトル 463点（今日の新着 463点）→ [新着順の一覧](same_artist.md)
 
 
 ## 2026-12-24
 
+- **Gunter Schickert** / Uberfallig — [LP Gunter Schickert Uberfallig BB096 Bureau B 未開封](https://auctions.yahoo.co.jp/jp/auction/b1256233367) ¥5,646（定額） 終了12/28 15:05 ストア
+- **Muun Music Universe** / Muun Music Universe Vol. I - The Peace Church Concerts — [３枚で送料無料【Creative Music Communication】Karl Berger, Dave Holland, etc/Muun Music Universe- Peace Church Concerts (2LP)promo](https://auctions.yahoo.co.jp/jp/auction/r1237690025) ¥3,998（入札0） 終了12/28 22:49 個人（要確認）
+- **Bena Luluwa** / Sanza And Guitar - Music Of The Bena Luluwa Of Angola And Zaire — [LP Bena Luluwa Sanza And Guitar Music Of The Bena Luluwa Of Angola And Zaire African Folk field](https://auctions.yahoo.co.jp/jp/auction/j1174108812) ¥12,500（入札0） 終了12/27 22:34 個人
+- **Dan** / The Music Of The Dan — [■即決 アフリカ Dan / The Music Of The Dan BM30L2301 br11548 独オリジナル フィールド・レコーディング](https://auctions.yahoo.co.jp/jp/auction/c1122963552) ¥5,800（定額） 終了12/24 22:57 個人
+- **Reinhard Reitzenstein + Gayle Young** / According — [MEGA RARE カナダ盤 Reinhard Reitzenstein / Gayle Young - According CANADA 1980 JWD Music WRC1-1265 24pブックレット付 実験現代音楽](https://auctions.yahoo.co.jp/jp/auction/d1251312855) ¥12,800（入札0） 即決¥14,800 終了12/24 22:21 個人
+- **Philippe Besombes** / Libra — [送料無料 Libra Philippe Besombes 送料込み モンドミュージック](https://auctions.yahoo.co.jp/jp/auction/t1256878784) ¥3,000（入札0） 終了12/26 21:33 個人
+- **Alan Silva** / Inner Song — [Alan Silva Solo Inner Song - Pieces For Bass And VoiceCenter Of The World/CW005/1974年France盤](https://auctions.yahoo.co.jp/jp/auction/u1246091023) ¥6,500（定額） 終了12/27 23:14 個人
+- **Alan Silva** / Inner Song — [Alan Silva Solo / Inner Song - Pieces For Bass And Voice (Center Of The World)](https://auctions.yahoo.co.jp/jp/auction/d1191605163) ¥7,800（定額） 終了12/27 21:24 個人
+- **Lol Coxhill** / Instant Replay — [LOL COXHILL/INSTANT REPLAY●2LP](https://auctions.yahoo.co.jp/jp/auction/1251876911) ¥7,500（定額） 終了12/26 23:32 個人
+- **Lol Coxhill** / Fleas In Custard — [[ LP / レコード ] Lol Coxhill - Fleas In Custard ( Free Jazz ) Caroline Records - C 1515 フリー ジャズ](https://auctions.yahoo.co.jp/jp/auction/r1254099990) ¥7,800（入札0） 終了12/24 23:03 個人
+- **Lol Coxhill** / Digswell Duets — [LOL COXHILL/DIGSWELL DUETS●LP](https://auctions.yahoo.co.jp/jp/auction/k1224140894) ¥6,900（定額） 終了12/25 23:31 個人
+- **Lol Coxhill** / Fleas In Custard — [LOL COXHILL/FLEAS IN CUSTARD●LP](https://auctions.yahoo.co.jp/jp/auction/p1224150841) ¥7,800（定額） 終了12/25 23:31 個人
+- **Jerome Cooper + Kalaparusha + Frank Lowe** / Positions 3 6 9 — [Jerome Cooper/Kalaparusha/Frank Lowe-Positions 3 6 9Kharma/PK3/4/1978年US盤2LP](https://auctions.yahoo.co.jp/jp/auction/w1244290008) ¥9,250（定額） 終了12/27 23:31 個人
+- **Jerome Cooper + Kalaparusha + Frank Lowe** / Positions 3 6 9 — [LP SHE Ye,Yeレコメン作品 JEROME COOPER + KALAPARUSHA + FRANK LOWE/POSITIONS 3 6 9[USオリジナル:'78年PRESS:FEEE JAZZ~ABSTRACT傑作]](https://auctions.yahoo.co.jp/jp/auction/k1137550004) ¥10,000（定額） 終了12/28 07:11 個人
+- **Steve Lacy Seven** / Prospectus — [マスタープレス盤！スティーヴ・レイシー『PROSPECTUS』(STEVE LACY,白ラ見本盤)](https://auctions.yahoo.co.jp/jp/auction/p1193766857) ¥3,000（入札0） 終了12/25 21:54 個人
+- **Tracks** / Tracks Tracks Tracks — [STREET TRACKS 25【V.A.】3枚組 / US盤](https://auctions.yahoo.co.jp/jp/auction/w1216415245) ¥3,000（入札1） 終了12/24 21:45 個人（要確認）
+- **Tracks** / Tracks Tracks Tracks — [21127233;【BOOT/Green Vinyl】Motorhead / Rare Tracks](https://auctions.yahoo.co.jp/jp/auction/h1257283451) ¥550（入札1） 終了12/26 22:24 ストア（要確認）
+- **Tracks** / Tracks Tracks Tracks — [UK盤【JACKIE WILSON 15 CLASSIC TRACKS】LP 50’s〜60’s R&B SOUL●REET PETITE HIGHER & HIGHER●DJネタ MODS JIVE NORTHERN ロカビリー](https://auctions.yahoo.co.jp/jp/auction/j1254246566) ¥1,380（定額） 終了12/27 23:51 個人（要確認）
+- **Tracks** / Tracks Tracks Tracks — [ドイツ盤 D.DIGGLER SILVERFINGER FORCE TRACKS FT5 1x12](https://auctions.yahoo.co.jp/jp/auction/l1253890074) ¥280（入札0） 即決¥550 終了12/24 22:20 ストア（要確認）
+- **Tracks** / Tracks Tracks Tracks — [Steely Dan - Four Tracks From Steely Dan (12 INCH , EP )](https://auctions.yahoo.co.jp/jp/auction/v1253096035) ¥4,800（入札0） 終了12/24 22:19 個人（要確認）
+- **Tracks** / Tracks Tracks Tracks — [LP/BOB DYLAN/BLOOD ON THE TRACKS/SOPO-20/レコード/record](https://auctions.yahoo.co.jp/jp/auction/1257220074) ¥3,080（入札0） 即決¥8,080 終了12/25 21:12 ストア（要確認）
+- **Tracks** / Tracks Tracks Tracks — [UK盤 DEPECHE MODE LOVE IN ITSELF 2 AND LIVE TRACKS MUTE L12BONG4 1x12](https://auctions.yahoo.co.jp/jp/auction/p1256824441) ¥550（入札0） 終了12/26 22:24 ストア（要確認）
+- **Tracks** / Tracks Tracks Tracks — [国内盤 Oscar Peterson Tracks mps uls1580 1LP](https://auctions.yahoo.co.jp/jp/auction/u1253846775) ¥280（入札0） 即決¥550 終了12/24 22:42 ストア（要確認）
+- **Tracks** / Tracks Tracks Tracks — [【送料無料】The Prunes - Tracks From The Darkside USオリジナル盤 Mini Album 1995年 New Breed Underground Hip Hop Instrumental 希少](https://auctions.yahoo.co.jp/jp/auction/w1255573621) ¥4,490（入札0） 終了12/24 21:55 個人（要確認）
+- **Tracks** / Tracks Tracks Tracks — [Dave Edmunds デイヴ・エドモンズ ／ Tracks On Wax 4 アメリカ盤](https://auctions.yahoo.co.jp/jp/auction/d1206687753) ¥1,600（入札0） 終了12/25 21:33 個人（要確認）
+- **Tracks** / Tracks Tracks Tracks — [LP/BOB DYLAN/BLOOD ON THE TRACKS/SOPO-20/レコード/record](https://auctions.yahoo.co.jp/jp/auction/k1252407763) ¥1,881（入札0） 即決¥5,980 終了12/25 21:42 ストア（要確認）
+- **Tracks** / Tracks Tracks Tracks — [ドイツ盤 YOKO MONO HIGHER THAN PHUNK FORCE TRACKS FT33 1x12](https://auctions.yahoo.co.jp/jp/auction/d1253611401) ¥548（入札0） 即決¥550 終了12/24 22:19 ストア（要確認）
+- **Tracks** / Tracks Tracks Tracks — [TINA BROOKS /BACK TO THE TRACKS /BRP8033 /国内盤 /URT](https://auctions.yahoo.co.jp/jp/auction/t1256368420) ¥6,598（入札0） 即決¥6,600 終了12/25 21:09 ストア（要確認）
+- **Tracks** / Tracks Tracks Tracks — [US盤 DJ POPE TRACKS FROM THE VATICAN II CAJUAL CAJ232 1x12](https://auctions.yahoo.co.jp/jp/auction/q1251349881) ¥179（入札0） 終了12/26 22:49 ストア（要確認）
+- **Tracks** / Tracks Tracks Tracks — [LP/The Miles Davis Quintet/Jazz Tracks (The Original Soundtrack Recording From ”Frantic”)/JCL 1268/レコード/record](https://auctions.yahoo.co.jp/jp/auction/g1256776059) ¥500（入札0） 終了12/24 21:00 ストア（要確認）
+- **Tracks** / Tracks Tracks Tracks — [Green Velvet Portamento Tracks 1995 US Original Chicago](https://auctions.yahoo.co.jp/jp/auction/o1256469267) ¥3,000（入札0） 終了12/26 18:29 個人（要確認）
+- **Tracks** / Tracks Tracks Tracks — [HOT TRACKS )) 1枚 12” LORRAINE McKANE // YOU MAKE ME FEEL BRAND NEW](https://auctions.yahoo.co.jp/jp/auction/d1241810576) ¥4,000（入札0） 終了12/25 20:30 個人（要確認）
+- **Tracks** / Tracks Tracks Tracks — [HOT TRACKS Series 9 Issue 9 12インチレコード オムニバス盤 LP レ18](https://auctions.yahoo.co.jp/jp/auction/q1255134840) ¥4,286（入札0） 終了12/24 20:54 個人（要確認）
+- **Tracks** / Tracks Tracks Tracks — [(TANA)何点でも同送料/LP/レコード/ペラジャケ 赤盤/アニマルズ No.2 OR-7149 THE ANIMALS Animal Tracks](https://auctions.yahoo.co.jp/jp/auction/e1250832367) ¥1,650（入札0） 終了12/24 23:21 ストア（要確認）
+- **Tracks** / Tracks Tracks Tracks — [LPレコード｜THE SHEFFIELD TRACK RECORD｜ROCK INSTUMENTAL TRACKS FOR AUDIO COMPONENT TESTING AND EVALUATION｜LAB 20【M005】](https://auctions.yahoo.co.jp/jp/auction/t1257047858) ¥1,100（入札0） 即決¥1,716 終了12/26 21:02 ストア（要確認）
+- **Tracks** / Tracks Tracks Tracks — [LP/B. B. King/Across the Tracks/CHD 230-A/レコード/record](https://auctions.yahoo.co.jp/jp/auction/m1257502518) ¥980（入札0） 終了12/27 21:10 ストア（要確認）
+- **Tracks** / Tracks Tracks Tracks — [US盤 VA STREET TRACKS 65 HOT TRACKS ST65 1x12](https://auctions.yahoo.co.jp/jp/auction/w1253186960) ¥281（入札0） 終了12/26 22:41 ストア（要確認）
+- **Tracks** / Tracks Tracks Tracks — [見本盤/Various /Rare Tracks/MPF 1009【レコード/record/LP】 番号D2](https://auctions.yahoo.co.jp/jp/auction/m1255853206) ¥500（入札0） 終了12/26 21:16 ストア（要確認）
+- **Tracks** / Tracks Tracks Tracks — [■UKオリジ12■PANTERA-パンテラ / MOUTH FOR WAR LOUD MIX other 4 TRACKS EP 近所迷惑注意・爆音！](https://auctions.yahoo.co.jp/jp/auction/f1257367721) ¥3,300（入札0） 終了12/30 22:02 個人（要確認）
+- **Tracks** / Tracks Tracks Tracks — [★ Hot Tracks Series 9 Issue 9 (12inch×2) SA 9-9 C&C Music Factory Deee-Lite The Cover Girls Paul Lekakis House Hi NRG Euro House](https://auctions.yahoo.co.jp/jp/auction/k1251802299) ¥1,800（定額） 終了12/24 23:09 ストア（要確認）
+- **Tracks** / Tracks Tracks Tracks — [未開封/NBA 2K6: The Tracks/ DCN 29-DLP/レコード/record/LP 番号D2](https://auctions.yahoo.co.jp/jp/auction/o1255859005) ¥2,000（入札0） 終了12/26 21:28 ストア（要確認）
+- **Tracks** / Tracks Tracks Tracks — [帯付/LP/Oscar Peterson/Tracks/ULS-1580-P/レコード/record](https://auctions.yahoo.co.jp/jp/auction/b1248777387) ¥350（入札0） 即決¥1,080 終了12/25 21:57 ストア（要確認）
+- **Tracks** / Tracks Tracks Tracks — [◆12''◆小泉今日子「Fade Out (Remix)：Super Remix Tracks」SJX-7019 作詞作曲編曲：近田春夫 全曲試聴済 Acid House、House](https://auctions.yahoo.co.jp/jp/auction/t1257149257) ¥10,990（定額） 終了12/28 08:32 ストア（要確認）
+- **Tracks** / Tracks Tracks Tracks — [Mr. Dibbs/Primitive Tracks/CND001-1/Hip Hop 【レコード/record/LP】](https://auctions.yahoo.co.jp/jp/auction/g1246054140) ¥3,080（入札0） 即決¥12,800 終了12/25 21:16 ストア（要確認）
+- **Tracks** / Tracks Tracks Tracks — [スイス盤 BOB SINCLAR CHAMPS ELYSEES THEME (REMIXED BY JAMIE LEWIS) PURPLE TRACKS PT030 1x12](https://auctions.yahoo.co.jp/jp/auction/b1253882411) ¥280（入札0） 即決¥550 終了12/24 22:34 ストア（要確認）
+- **Tracks** / Tracks Tracks Tracks — [H-286 selections 5 tracks EP （帯付）](https://auctions.yahoo.co.jp/jp/auction/e1256606603) ¥370（入札0） 終了12/29 18:19 個人（要確認）
+- **Tracks** / Tracks Tracks Tracks — [1972年オリジナル！T.N.T. / MAKING TRACKS レコード LP](https://auctions.yahoo.co.jp/jp/auction/w1253419815) ¥25,800（定額） 終了12/29 07:35 個人（要確認）
+- **Tracks** / Tracks Tracks Tracks — [US盤 12インチ TR (Timmy Regisford) / Naive Track (Restricted Tracks RT1303) ディープハウス ガラージ Shelter](https://auctions.yahoo.co.jp/jp/auction/1257148137) ¥1,200（入札0） 終了12/24 20:06 個人（要確認）
+- **Tracks** / Tracks Tracks Tracks — [Madlib / Tracks From Shades Of Blue / Blue Note BTE 77987 / US盤 12インチ レコード / Hip Hop Jazz Downtempo](https://auctions.yahoo.co.jp/jp/auction/c1249837495) ¥1,270（入札0） 即決¥2,850 終了12/30 18:14 個人（要確認）
+- **Tracks** / Tracks Tracks Tracks — [Promo Onlyプロモオンリー！Prince プリンス / My Name Is Prince UK盤プロモ12インチシングル 6tracks](https://auctions.yahoo.co.jp/jp/auction/l1256851147) ¥3,800（入札0） 終了12/26 22:51 個人（要確認）
+- **Tracks** / Tracks Tracks Tracks — [★WORLD BRASIL LP★JOYCE / THE RARE TRACKS](https://auctions.yahoo.co.jp/jp/auction/o1247027354) ¥3,800（入札0） 終了12/24 22:22 個人（要確認）
+- **Tracks** / Tracks Tracks Tracks — [HOT TRACKS,ORINAL ) 12” 2枚 LISA // Rocket To Your Heart, Sex Dance](https://auctions.yahoo.co.jp/jp/auction/j1248344644) ¥7,500（入札0） 終了12/26 20:54 個人（要確認）
+- **Tracks** / Tracks Tracks Tracks — [Restaurant Tracks - Polish Au Pair](https://auctions.yahoo.co.jp/jp/auction/u1235917123) ¥850（入札0） 終了12/27 21:39 個人（要確認）
+- **Tracks** / Tracks Tracks Tracks — [ARTIFACTS / WRONG SIDE DA TRACKS](https://auctions.yahoo.co.jp/jp/auction/o1256759150) ¥4,580（入札0） 終了12/24 22:14 個人（要確認）
+- **Tracks** / Tracks Tracks Tracks — [ELEEN RODGERS/BLUE SWING PLUS 4 BONUS TRACKS](https://auctions.yahoo.co.jp/jp/auction/o1225090219) ¥500（入札0） 終了12/27 20:06 個人（要確認）
+- **Tracks** / Tracks Tracks Tracks — [LP/LOUDNESS/Never Stay Here, Never Forget You Loudness Best Tracks/AF-7436/レコード/record](https://auctions.yahoo.co.jp/jp/auction/o1257521613) ¥330（入札0） 即決¥1,080 終了12/27 21:31 ストア（要確認）
+- **Tracks** / Tracks Tracks Tracks — [US-Original / 美品!! Shrink!! V.A. / Acid Tracks レコード LP Trax Records Acid House アシッド・ハウス ハウス TX5003 03104750314](https://auctions.yahoo.co.jp/jp/auction/c1229347634) ¥3,000（定額） 終了12/26 22:46 個人（要確認）
+- **Tracks** / Tracks Tracks Tracks — [LP/ LUNIZ / OPERATION STACKOLA (6 TRACKS EP) / 国内盤 NOO TRYBE RECORDS VUST112](https://auctions.yahoo.co.jp/jp/auction/d1257042305) ¥3,800（入札0） 終了12/26 21:27 ストア（要確認）
+- **Tracks** / Tracks Tracks Tracks — [【2003年 国内企画盤】Boyz II Men / Remix Tracks +1 (Motown 642357524-1)(Busta Rhymes、Method Man、Keith Murray、Redman)](https://auctions.yahoo.co.jp/jp/auction/f1256245007) ¥500（入札0） 終了12/27 22:10 個人（要確認）
+- **Tracks** / Tracks Tracks Tracks — [【LP・赤盤】 アニマルズ No.2 animal Tracks OR 7149](https://auctions.yahoo.co.jp/jp/auction/1256470546) ¥3,960（入札0） 終了12/24 22:58 ストア（要確認）
+- **Tracks** / Tracks Tracks Tracks — [APC TRACKS VOL.1 Bill Laswell アナログレコード 12インチ 藤原ヒロシ Jean Touitou (ジャン・トゥイトゥ)](https://auctions.yahoo.co.jp/jp/auction/r1254787308) ¥2,000（入札0） 終了12/24 23:35 個人（要確認）
+- **Tracks** / Tracks Tracks Tracks — [パンカビリー：THE BOTS / WAOOO～～!+RARE TRACKS(1983年,ジミー倉田,JIMMY KURATA,KUBO,SHOW-B,2003年,BOMB-70,Time Bomb Records](https://auctions.yahoo.co.jp/jp/auction/c1232643641) ¥3,100（定額） 終了12/28 06:07 個人（要確認）
+- **Tracks** / Tracks Tracks Tracks — [〈未使用〉アナログLP「DAYDREAM TRACKS」PINK](https://auctions.yahoo.co.jp/jp/auction/w1249706195) ¥2,700（入札0） 終了12/27 21:40 個人（要確認）
+- **Asmus Tietchens** / Spat-Europa — [独LP Asmus Tietchens Spat-Europa BB142 Bureau B /00260](https://auctions.yahoo.co.jp/jp/auction/f1181863778) ¥5,216（定額） 終了12/25 12:04 ストア
+- **Asmus Tietchens** / In Die Nacht — [独LP Asmus Tietchens In Die Nacht BB143 Bureau B /00260](https://auctions.yahoo.co.jp/jp/auction/c1181861464) ¥5,216（定額） 終了12/25 07:18 ストア
+- **Francis Bebey** / Ballades Africaines — [FRANCIS BEBEY / BALLADES AFRICAINES (FRANCE ORIGINAL/'75年4thアルバム~FRENCH CAMEROON AFRO ELECTRONIC)](https://auctions.yahoo.co.jp/jp/auction/e1256356448) ¥21,835（定額） 終了12/29 16:47 ストア
+- **Company** / Fables — [オリジナル / Derek Bailey / デレク・ベイリー / Company / Fables / Incus / INCUS 36 / UK盤 / コーティング](https://auctions.yahoo.co.jp/jp/auction/l1212376167) ¥18,000（定額） 終了12/25 22:51 個人
+- **Company** / Epiphany — [2discs LP Company Epiphany (2LP) HJRLP211 Honest Jons UK /00480](https://auctions.yahoo.co.jp/jp/auction/l1231689299) ¥5,852（定額） 終了12/26 04:27 ストア
+- **John Lurie** / Down By Law — [John Lurie ジョン・ルーリー (=Lounge Lizards) - Down By Law 限定再発クリアー・カラー・アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/x1194077853) ¥7,480（定額） 終了12/28 00:09 個人
+- **Richard Abrams** / Levels And Degrees Of Light — [Richard Abrams / Levels And Degrees Of Light](https://auctions.yahoo.co.jp/jp/auction/r1237873398) ¥1,267（入札0） 終了12/24 22:37 ストア
+- **Richard Abrams** / Levels And Degrees Of Light — [中古LP RICHARD ABRAMS / LEVELS AND DEGREES OF LIGHT 帯付き](https://auctions.yahoo.co.jp/jp/auction/w1086265224) ¥703（入札0） 終了12/24 20:41 個人
+- **Richard Abrams** / Levels And Degrees Of Light — [Richard Abrams Levels And Degrees Of Light Delmark Records DS-413](https://auctions.yahoo.co.jp/jp/auction/r1154132689) ¥8,000（入札0） 終了12/25 20:45 個人
+- **Richard Abrams** / Levels And Degrees Of Light — [Richard Abrams - Levels And Degrees Of Light - Delmark ■](https://auctions.yahoo.co.jp/jp/auction/f1085496296) ¥3,800（定額） 終了12/31 10:26 個人
+- **Richard Abrams** / Levels And Degrees Of Light — [米DELMARKオリジLP！Muhal Richard Abrams / Levels And Degrees Of Light 1968年 DS-413 Anthony Braxton AACM free jazz スピリチュアル](https://auctions.yahoo.co.jp/jp/auction/1135630265) ¥7,980（定額） 終了12/24 23:08 個人
+- **The Sea Ensemble** / We Move Together — [[LP] The Sea Ensemble / We Move Together / Get Back / GET 1026 / Free Jazz](https://auctions.yahoo.co.jp/jp/auction/c1045056857) ¥2,079（定額） 終了12/25 21:56 個人
+- **伊平たけ** / しかたなしの極楽 — [帯付 伊平たけ 越後瞽女口説き しかたなしの極楽](https://auctions.yahoo.co.jp/jp/auction/l1059219612) ¥25,000（入札0） 終了12/26 20:46 個人
+- **Cushites** / Ethiopia II - Cushites — [英7” Cushites Cocaine CA001T Camara /00080](https://auctions.yahoo.co.jp/jp/auction/1216045623) ¥4,378（定額） 終了12/31 04:29 ストア（要確認）
+- **Cushites** / Ethiopia II - Cushites — [米7” Cushites Dont Trouble Trouble M101 Mabrak /00080](https://auctions.yahoo.co.jp/jp/auction/r1207011376) ¥3,630（定額） 終了12/26 05:38 ストア（要確認）
+- **Renaldo & The Loaf** / The Elbow Is Taboo — [2discs LP Renaldo & The Loaf Elbow Is Taboo / Elbonus RD7 Editions Mego 未開封 /00660](https://auctions.yahoo.co.jp/jp/auction/c1233210899) ¥6,979（定額） 終了12/25 10:36 ストア
 - **Bela Bartok** / Bilderbuch Fur Kinder — [独3LP Bela Bartok , Dezs? Ranki Fur Kinder 635338EK Telefunken /00520](https://auctions.yahoo.co.jp/jp/auction/e1182541125) ¥2,178（定額） 終了12/26 13:16 ストア（要確認）
 - **Bruno Spoerri & Reto Weber** / The Sound Of The UFOs — [LP Bruno Spoerri & Reto Weber The Sound Of The UFOs WRWTFWW015 We Release Whatever /00260](https://auctions.yahoo.co.jp/jp/auction/g1230847057) ¥4,791（定額） 終了12/29 19:43 ストア
 - **David Chesworth** / Layer On Layer — [【新宿】DAVID CHESWORTH/LAYER ON LAYER(CH136LP)](https://auctions.yahoo.co.jp/jp/auction/u1257414213) ¥3,520（定額） 終了12/30 12:03 ストア

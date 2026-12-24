@@ -1,12 +1,55 @@
 # sheyeye × ヤフオク 新着の履歴
 
-2026-12-24 時点。ヤフオクの「レコード」カテゴリで、sheyeye リストのアーティスト名を少しずつ検索しています（1回 200組、毎日13時・21時ごろ。リストの 2,412組のうち 331組を確認済み）。価格・入札数はそのアーティストを最後に確認したときのものです。
+2026-12-24 時点。ヤフオクの「レコード」カテゴリで、sheyeye リストのアーティスト名を少しずつ検索しています（1回 200組、毎日13時・21時ごろ。リストの 2,412組のうち 500組を確認済み）。価格・入札数はそのアーティストを最後に確認したときのものです。
 
-いま出品中の一致 111点 → [一覧](matches.md) ・ 同じアーティストの別タイトル 463点（今日の新着 463点）→ [新着順の一覧](same_artist.md)
+いま出品中の一致 148点 → [一覧](matches.md) ・ 同じアーティストの別タイトル 722点（今日の新着 722点）→ [新着順の一覧](same_artist.md)
 
 
 ## 2026-12-24
 
+- **Andrea Centazzo** / Indian Tapes — [ANDREA CENTAZZO/INDIAN TAPES●3LP LIMITED EDITION, BOX SET](https://auctions.yahoo.co.jp/jp/auction/j1222393749) ¥26,000（定額） 終了12/27 23:19 個人
+- **Roedelius** / Wasser Im Wind — [★即決 Roedelius / Wasser im Wind 204686 260527pr2 独オリジナル](https://auctions.yahoo.co.jp/jp/auction/b1231204714) ¥13,800（定額） 終了12/24 22:59 個人
+- **Roedelius** / Wasser Im Wind — [Roedelius-Wasser Im WindBureau B/BB069/2011年Germany盤](https://auctions.yahoo.co.jp/jp/auction/r1244830808) ¥4,500（定額） 終了12/27 23:32 個人
+- **Roedelius** / Wasser Im Wind — [独LP Hans-Joachim Roedelius Wasser Im Wind BB069 Bureau B /00260](https://auctions.yahoo.co.jp/jp/auction/b1181880960) ¥5,216（定額） 終了12/25 09:48 ストア
+- **Jay Clayton** / All-Out — [Jay Clayton - All Out - Anima ■](https://auctions.yahoo.co.jp/jp/auction/s1131209028) ¥9,800（定額） 終了12/31 10:29 個人
+- **Jay Clayton** / All-Out — [Jay Clayton / All-Out (Anima)](https://auctions.yahoo.co.jp/jp/auction/v1220353227) ¥11,000（定額） 終了12/27 21:43 個人
+- **Jay Clayton** / All-Out — [■Private ANIMA ★JAY CLAYTON Spiritual ALL OUT★ORIGINAL★JAZZ AVANT GARDE★送料無料(条件有り■](https://auctions.yahoo.co.jp/jp/auction/d1059219475) ¥19,800（入札0） 終了12/25 22:36 ストア
+- **Henry Kuntz** / Cross-Eyed Priest — [(LP) HENRY KUNTZ CROSS EYED PRIEST](https://auctions.yahoo.co.jp/jp/auction/w1250720759) ¥980（入札0） 終了12/24 22:41 個人
+- **Giger + Lenz + Marron** / Where The Hammer Hangs — [独 Ngar オリジナル Giger-Lenz-Marron／Where The Hammer Hangs mix 1015](https://auctions.yahoo.co.jp/jp/auction/l1198905173) ¥6,800（定額） 終了12/24 20:48 個人
+- **Tom van der Geld** / Small Mountain (Marimba Music - Music For Four Marimbas) — [Tom van der Geld トム・ファン・デア・ゲルト - Small Mountain (Marimba Music - Music For Four Marimbas) 限定再発アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/j1176739339) ¥7,980（定額） 終了12/31 00:11 個人
+- **Etron Fou Leloublan** / Les Trois Fou's Perdegagnent (Au Pays Des...) — [Etron Fou Leloublan エトロン・フー・ルルーブラン - Les Trois Fou's Perdgagnent (In the Land of...) 限定再発アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/m1080868232) ¥6,980（定額） 終了12/25 00:06 個人（要確認）
+- **Etron Fou Leloublan** / Les Poumons Gonfles — [Etron Fou Leloublan エトロン・フー・ルルーブラン - Les Poumons Gonfls 限定再発アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/o1083092345) ¥6,980（定額） 終了12/30 00:57 個人（要確認）
+- **UnknownmiX** / UX — [スイス7 Unknownmix Sincerely Habibi UX4501 UX /00080](https://auctions.yahoo.co.jp/jp/auction/g1149016356) ¥2,178（定額） 終了12/26 13:59 ストア
+- **Jan Johansson** / 300.000 — [Jan Johansson/300.000/Megafon オリジナル](https://auctions.yahoo.co.jp/jp/auction/u1235207542) ¥9,800（入札0） 終了12/27 21:05 個人
+- **Tim Berne + Bill Frisell** / ...Theoretically — [３枚で送料無料【独Minor Music】Tim Berne - Bill Frisell/...Theoretically](https://auctions.yahoo.co.jp/jp/auction/q359373668) ¥3,998（入札0） 終了12/28 22:48 個人
+- **Ennio Morricone** / Il Sorriso Del Grande Tentatore — [0( =^・_・^)=〇☆IT.Original:LP☆高貴な誘惑者の微笑み★エンニオ・モリコーネ★Il Sorriso del Grande Tentatore★Ennio Morricone☆](https://auctions.yahoo.co.jp/jp/auction/b1249216532) ¥5,000（入札0） 終了12/24 21:39 個人
+- **Ennio Morricone** / Il Sorriso Del Grande Tentatore — [エンニオ・モリコーネ30cmLPレコード Ennio Morricone-Il Sorriso Del Grande Tentatore(1974) 1974 Beat LPF 026 , not sealed](https://auctions.yahoo.co.jp/jp/auction/u1235273174) ¥3,100（定額） 終了12/29 08:26 個人
+- **Ennio Morricone** / I Film Della Violenza — [ENNIO MORRICONE / I FILM DELLA VIOLENZA 2LP](https://auctions.yahoo.co.jp/jp/auction/x1094207053) ¥6,300（入札0） 終了12/24 21:11 個人
+- **Real Fish** / Tenon — [1985年 オリジナル盤【帯付LP】リアル・フィッシュ / テナン (Real Fish / tenon / 80s ニューウェーヴ・インスト名盤 / VIH-28232](https://auctions.yahoo.co.jp/jp/auction/e1242069655) ¥8,000（入札0） 終了12/27 21:51 個人
+- **Julverne** / Coulonneux — [【SALE】年末特別5%OFF!! JULVERNE / COULONNEUX (オリジナル盤)](https://auctions.yahoo.co.jp/jp/auction/t1257548763) ¥13,428（定額） 終了12/31 10:16 ストア
+- **Jaan Raats** / Marginaalid — [ソ連LP Jaan Raats Marginaalid C10160312 Мелодия /00260](https://auctions.yahoo.co.jp/jp/auction/u1199434621) ¥3,520（定額） 終了12/28 13:29 ストア
+- **E.Q...ZAK** / Premonition Of Reality — [E.Q...ZAK Premonition Of Reality LPレコード ambient private press](https://auctions.yahoo.co.jp/jp/auction/h1221375499) ¥4,500（入札0） 終了12/26 23:39 個人
+- **Andrew Cyrille & Maono** / Junction — [【希少USオリジナル盤 LP】 Andrew Cyrille & Maono / Junction IPS ST003 David S. Ware Free Jazz フリージャズ](https://auctions.yahoo.co.jp/jp/auction/k1256620959) ¥10,000（入札0） 即決¥15,000 終了12/27 23:02 個人
+- **Andrew Cyrille & Maono** / Celebration — [Andrew Cyrille & Maono-Celebration/IPS ST002/1975年US盤](https://auctions.yahoo.co.jp/jp/auction/f1243423468) ¥5,800（定額） 終了12/27 23:45 個人
+- **Andrew Cyrille & Maono** / Celebration — [Andrew Cyrille & Maono - Celebration AVANT](https://auctions.yahoo.co.jp/jp/auction/b1239264066) ¥6,800（入札0） 終了12/31 19:59 個人
+- **Andrew Cyrille & Maono** / Celebration — [LP■JAZZ//FREE IMPROVISATION/ANDREW CYRILLE & MAONO/CELEBRATION/IPS ST002/US PRESS 75年ORIG/フリージャズ/AFRO FREE SPIRITUAL JAZZ](https://auctions.yahoo.co.jp/jp/auction/g1119912707) ¥7,800（定額） 終了12/24 23:29 個人
+- **Andrew Cyrille & Maono** / Junction — [３枚で送料無料【米IPS】Andrew Cyrille & Maono/Junction (Ted Daniel, David Ware, etc)](https://auctions.yahoo.co.jp/jp/auction/l576772359) ¥19,998（入札0） 終了12/27 22:58 個人
+- **宮下伸** / 驚異のサウンド - 三十絃の世界 — [宮下伸/ 驚異のサウンド 宮下伸 三十絃の世界 (2) SGS-3 邦楽 LP レコード 再生未確認](https://auctions.yahoo.co.jp/jp/auction/n1226787595) ¥2,880（定額） 終了12/29 01:38 ストア（要確認）
+- **宮下伸** / 驚異のサウンド - 三十絃の世界 — [即決 ダイレクト・カッティング 驚異のサウンド「三十弦の世界」 宮下伸](https://auctions.yahoo.co.jp/jp/auction/k1255723532) ¥2,500（定額） 終了12/30 21:46 個人（要確認）
+- **宮下伸** / 驚異のサウンド - 三十絃の世界 — [宮下伸 驚異のサウンド 三十絃の世界 ダイレクト カッティング](https://auctions.yahoo.co.jp/jp/auction/g1253472619) ¥3,580（入札0） 終了12/24 23:44 個人
+- **宮下伸** / 三十絃と打楽器のための「積」/ 三十絃独奏のための「メッセージ」 — [宮下伸/ 三十絃と打楽器のための「積」三十絃独奏のための「メッセージ」 SGS-21 邦楽 LP レコード 再生未確認](https://auctions.yahoo.co.jp/jp/auction/p1226791904) ¥7,060（定額） 終了12/29 05:14 ストア
+- **宮下伸** / 驚異のサウンド - 三十絃の世界 — [宮下伸/ 驚異のサウンド 宮下伸 三十絃の世界 (1) SGS-3 邦楽 LP レコード 再生未確認](https://auctions.yahoo.co.jp/jp/auction/1226786140) ¥2,880（定額） 終了12/29 05:34 ストア（要確認）
+- **Derek Bailey + Jamie Muir** / Dart Drug — [オリジナル / Derek Bailey デレクベイリー / Jamie Muir ジェイミーミューア / Dart Drug / Incus Records / INCUS 41 / UK盤](https://auctions.yahoo.co.jp/jp/auction/p1212367893) ¥12,200（定額） 終了12/25 22:51 個人
+- **Derek Bailey + Jamie Muir** / Dart Drug — [英LP Derek Bailey, Jamie Muir Dart Drug HJRLP206 Honest Jons UK /00250](https://auctions.yahoo.co.jp/jp/auction/v1200335207) ¥4,378（定額） 終了12/28 14:20 ストア
+- **Derek Bailey + Jamie Muir** / Dart Drug — [Derek Bailey デレク・ベイリー / Jamie Muir ジェイミー・ミューア - Dart Drug 限定リマスター再発アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/f1208399671) ¥6,980（定額） 終了12/29 00:05 個人
+- **Derek Bailey + Jamie Muir** / Dart Drug — [英LP Derek Bailey, Jamie Muir Dart Drug INCUS41 INCUS /00260](https://auctions.yahoo.co.jp/jp/auction/q1198240053) ¥16,478（定額） 終了12/26 09:14 ストア
+- **Mazlyn Jones** / Breaking Cover — [【LP】Nigel Mazlyn Jones - Breaking Cover [IOL 0230] UK盤オリジナル Isle Of Light プログレ フォーク SSW スペースロック](https://auctions.yahoo.co.jp/jp/auction/r1254589092) ¥7,990（入札0） 終了12/25 21:12 個人
+- **Vytas Brenner** / La Ofrenda De Vytas — [VYTAS BRENNER/OFRENDA●LP](https://auctions.yahoo.co.jp/jp/auction/g1225515082) ¥4,800（定額） 終了12/24 23:41 個人（要確認）
+- **Vytas Brenner** / La Ofrenda De Vytas — [★即決 Vytas Brenner / La Ofrenda de Vytas Lpy0114 br11235 ヴィタス・ブレンナー](https://auctions.yahoo.co.jp/jp/auction/c1100892528) ¥14,800（定額） 終了12/24 22:16 個人
+- **Ofrenda** / Jayeche — [★即決 Ofrenda / Jayeche LPDCM955 251114pr1 ヴェネズエラ・オリジナル コズミック/プログレ](https://auctions.yahoo.co.jp/jp/auction/w1207618561) ¥18,000（定額） 終了12/24 22:44 個人
+- **Tokio Hasegawa** / Stone Music — [【新宿】TOKIO HASEGAWA (長谷川時夫)/STONE MUSIC(NO.2)](https://auctions.yahoo.co.jp/jp/auction/h1257402061) ¥4,180（定額） 終了12/30 16:47 ストア
+- **Tokio Hasegawa** / Stone Music — [未開封 送料込 Tokio Hasegawa 長谷川時夫 - Stone Music レコード / 4582561395710](https://auctions.yahoo.co.jp/jp/auction/b1238916565) ¥16,980（入札0） 終了12/24 22:44 個人
+- **I Signori Della Galassia** / Iceman — [イタロ プログレ Org! LP ▼ I Signori Della Galassia - Iceman’77イタリアRifi 原盤 ▼ * シニョーリ・デッラ・ガラッシア * 伊初版 *](https://auctions.yahoo.co.jp/jp/auction/m1254148195) ¥24,480（入札0） 即決¥24,500 終了12/27 17:23 個人
 - **Gunter Schickert** / Uberfallig — [LP Gunter Schickert Uberfallig BB096 Bureau B 未開封](https://auctions.yahoo.co.jp/jp/auction/b1256233367) ¥5,646（定額） 終了12/28 15:05 ストア
 - **Muun Music Universe** / Muun Music Universe Vol. I - The Peace Church Concerts — [３枚で送料無料【Creative Music Communication】Karl Berger, Dave Holland, etc/Muun Music Universe- Peace Church Concerts (2LP)promo](https://auctions.yahoo.co.jp/jp/auction/r1237690025) ¥3,998（入札0） 終了12/28 22:49 個人（要確認）
 - **Bena Luluwa** / Sanza And Guitar - Music Of The Bena Luluwa Of Angola And Zaire — [LP Bena Luluwa Sanza And Guitar Music Of The Bena Luluwa Of Angola And Zaire African Folk field](https://auctions.yahoo.co.jp/jp/auction/j1174108812) ¥12,500（入札0） 終了12/27 22:34 個人

@@ -1,15 +1,17 @@
-# sheyeye × diskunion いま販売中の中古盤（115点）
+# sheyeye × diskunion いま販売中の中古盤（116点）
 
-2026-12-24 時点。sheyeye リスト 3,675点（V.A.を除く 3,151タイトル）のうち 107タイトルが diskunion で中古販売中です。確実 102点・要確認 13点。新しく見つかった順。
+2026-12-25 時点。sheyeye リスト 3,675点（V.A.を除く 3,151タイトル）のうち 107タイトルが diskunion で中古販売中です。確実 102点・要確認 14点。新しく見つかった順。
 
 [新着の履歴](latest.md) ・ [CSV](matches.csv) ・ [同じアーティストの別タイトル（新着順）](same_artist.md)
 
 | 初出 | 確度 | リストの名前 | diskunionの表記 | 盤質 | 在庫 | 中古価格 |
 |---|---|---|---|---|---|---|
+| 2026-12-25 | 要確認 | **Derek Bailey**<br>Improvisation | [IMPROVISATIONS FOR CELLO AND GUITAR](https://diskunion.net/used/detail/1006131450)<br>DAVE HOLLAND & DEREK BAILEY / デイヴ・ホランド＆デレク・ベイリー | B | 1点 | ¥3,850より |
+| 2026-12-25 | 確実 | **Etron Fou Leloublan**<br>Les Poumons Gonfles | [LES POUMONS GONFLES](https://diskunion.net/used/detail/1002893715)<br>ETRON FOU LELOUBLAN / エトロン・フー・ルルーブラン | B | 1点 | ¥4,650より |
+| 2026-12-25 | 確実 | **V.A.**<br>New Music For Electronic And Recorded Media | [NEW MUSIC FOR ELECTRONIC AND RECORDED MEDIA](https://diskunion.net/used/detail/1008888321)<br>V.A. (NOISE / AVANT-GARDE) | B+ | 1点 | ¥3,850より |
 | 2026-12-24 | 確実 | **J.Jasmine**<br>My New Music | [MY NEW MUSIC](https://diskunion.net/used/detail/1007191538)<br>J. JASMINE / J・ジャスミン | B+ | 1点 | ¥28,850より |
 | 2026-12-24 | 確実 | **Olivier Rogg**<br>Variations Sur GE/CH | [VARIATIONS SUR GE/CH](https://diskunion.net/used/detail/1008152865)<br>OLIVIER ROGG | B | 1点 | ¥30,850より |
 | 2026-12-24 | 確実 | **Robin Taylor**<br>Essay | [ESSAY](https://diskunion.net/used/detail/1007988764)<br>ROBIN TAYLOR / ロビン・テイラー | B | 1点 | ¥3,850より |
-| 2026-12-24 | 確実 | **Steve Beresford + Anne Marie Beretta**<br>Dancing The Line | [DANCING THE LINE](https://diskunion.net/used/detail/1008874098)<br>STEVE BERESFORD / スティーヴ・ベレスフォード | B | 1点 | ¥3,650より |
 | 2026-12-24 | 確実 | **V.A.**<br>Sunda: Musique Et Chants Traditionnels | [SUNDA MUSIQUE ET CHANTS TRADITIONNELS](https://diskunion.net/used/detail/1005178056)<br>V.A. / オムニバス | B | 1点 | ¥2,850より |
 | 2026-12-23 | 確実 | **Baroque Jazz Trio**<br>Baroque Jazz Trio | [BAROQUE JAZZ TRIO](https://diskunion.net/used/detail/1007924716)<br>BAROQUE JAZZ TRIO / バロック・ジャズ・トリオ | B+ | 1点 | ¥3,650より |
 | 2026-12-23 | 確実 | **Cheikh Tidiane Fall + Malachi Favors + Sunny Murray**<br>African Magic | [AFRICAN MAGIC](https://diskunion.net/used/detail/1002692791)<br>CHEIK TIDIANE FALL | B | 1点 | ¥18,850より |
@@ -19,7 +21,6 @@
 | 2026-12-22 | 確実 | **Egberto Gismonti**<br>Cidade Coracao | [CIDADE CORACAO](https://diskunion.net/used/detail/1002501925)<br>EGBERTO GISMONTI / エグベルト・ジスモンチ | B | 1点 | ¥7,250より |
 | 2026-12-21 | 確実 | **Beverly Glenn-Copeland**<br>Beverly Glenn-Copeland | [BEVERLY GLENN-COPELAND](https://diskunion.net/used/detail/1009067857)<br>BEVERLY GLENN-COPELAND / ビバリー・グレン・コープランド | A | 1点 | ¥4,850より |
 | 2026-12-21 | 確実 | **V.A.**<br>東アフリカの音楽 | [東アフリカの音楽](https://diskunion.net/used/detail/1002749446)<br>V.A. (世界の民族音楽シリーズ) | B+ | 1点 | ¥1,300より |
-| 2026-12-20 | 確実 | **Deux Filles**<br>Silence & Wisdom | [SILENCE & WISDOM](https://diskunion.net/used/detail/1002948986)<br>DEUX FILLES / ドゥ・フィーユ | B | 1点 | ¥19,850より |
 | 2026-12-20 | 確実 | **Julverne**<br>Emballade... | [EMBALLADE...](https://diskunion.net/used/detail/1002891695)<br>JULVERNE / ジュールヴェルヌ | B+ | 1点 | ¥4,250より |
 | 2026-12-20 | 確実 | **Pungo**<br>1980-1981 | [1980-1981](https://diskunion.net/used/detail/1006633241)<br>PUNGO | B | 1点 | ¥17,850より |
 | 2026-12-20 | 確実 | **Ralph Lundsten**<br>Discophrenia | [DISCOPHRENIA](https://diskunion.net/used/detail/1002916463)<br>RALPH LUNDSTEN / ラルフ・ランゼン | B+ | 1点 | ¥15,900より |

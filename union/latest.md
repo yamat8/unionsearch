@@ -1,9 +1,15 @@
 # sheyeye × diskunion 新着の履歴
 
-最終実行: 2026-12-24（毎日13時・21時ごろ）。いま販売中 115点 → [一覧](matches.md)
+最終実行: 2026-12-25（毎日13時・21時ごろ）。いま販売中 116点 → [一覧](matches.md)
 
-同じアーティストの別タイトル: 今回の新着 18点 → [新着順の一覧](same_artist.md)
+同じアーティストの別タイトル: 今回の新着 72点 → [新着順の一覧](same_artist.md)
 
+
+## 2026-12-25
+
+- **V.A.** / New Music For Electronic And Recorded Media — [NEW MUSIC FOR ELECTRONIC AND RECORDED MEDIA](https://diskunion.net/used/detail/1008888321) 盤質B+ ¥3,850より 在庫1点（新規）
+- **Derek Bailey** / Improvisation — [IMPROVISATIONS FOR CELLO AND GUITAR](https://diskunion.net/used/detail/1006131450) 盤質B ¥3,850より 在庫1点（新規・要確認）
+- **Etron Fou Leloublan** / Les Poumons Gonfles — [LES POUMONS GONFLES](https://diskunion.net/used/detail/1002893715) 盤質B ¥4,650より 在庫1点（新規）
 
 ## 2026-12-24
 

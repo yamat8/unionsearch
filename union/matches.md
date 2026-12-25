@@ -71,11 +71,11 @@
 | 2026-12-10 | 確実 | **Heiner Goebbels + Alfred Harth**<br>Der Durchdrungene Mensch / Indianer Fur Morgen | [DER DURCHDRUNGENE MENSCH / INDIANER FUR MORGEN](https://diskunion.net/used/detail/1009295946)<br>HEINER GOEBBELS / ハイナー・ゲッベルス | B | 1点 | ¥3,450より |
 | 2026-12-10 | 確実 | **Izumi Kobayashi**<br>iK.i | [iK.i](https://diskunion.net/used/detail/1008895229)<br>IZUMI "Mimi" KOBAYASHI / 小林泉美 | B+ | 3点 | ¥2,350より |
 | 2026-12-10 | 要確認 | **Jan Steele / John Cage**<br>Voices And Instruments | [VOICES AND INSTRUMEN](https://diskunion.net/used/detail/1002554169)<br>JAN STEELE/JOHN CAGE | B | 1点 | ¥5,450より |
-| 2026-12-10 | 確実 | **Jean Derome**<br>Confitures De Gagaku | [CONFITURES DE GAGAKU](https://diskunion.net/used/detail/1000523221)<br>JEAN DEROME / ジャン・デローム | B | 2点 | ¥1,700より |
+| 2026-12-10 | 確実 | **Jean Derome**<br>Confitures De Gagaku | [CONFITURES DE GAGAKU](https://diskunion.net/used/detail/1000523221)<br>JEAN DEROME / ジャン・デローム | B | 1点 | ¥1,700より |
 | 2026-12-10 | 確実 | **John Lurie**<br>Down By Law | [DOWN BY LAW](https://diskunion.net/used/detail/1001091431)<br>JOHN LURIE / ジョン・ルーリー | B | 1点 | ¥8,450より |
 | 2026-12-10 | 確実 | **John Lurie**<br>Down By Law | [DOWN BY LAW](https://diskunion.net/used/detail/1002548349)<br>JOHN LURIE / ジョン・ルーリー | B | 1点 | ¥7,450より |
 | 2026-12-10 | 確実 | **Jordi Sabates**<br>Ocells Del Mes Enlla | [OCELLS DEL MES ENLLA](https://diskunion.net/used/detail/1007339544)<br>JORDI SABATES | B | 1点 | ¥12,850より |
-| 2026-12-10 | 確実 | **Kudsi Erguner + Xavier Bellenger**<br>Ney & Kena: Conference Des Roseaux | [NEY & KENA CONFERENCE DES ROSEAUX](https://diskunion.net/used/detail/1002594785)<br>KUDSI ERGUNER / クドシ・エルグネル | B | 1点 | ¥3,050より |
+| 2026-12-10 | 確実 | **Kudsi Erguner + Xavier Bellenger**<br>Ney & Kena: Conference Des Roseaux | [NEY & KENA CONFERENCE DES ROSEAUX](https://diskunion.net/used/detail/1002594785)<br>KUDSI ERGUNER / クドシ・エルグネル | B | 2点 | ¥2,450より |
 | 2026-12-10 | 確実 | **L'atelier Populaire De Chanson**<br>Grain De Pave | [GRAIN DE PAVE](https://diskunion.net/used/detail/1009258277)<br>L' ATELIER POPULAIRE DE CHANSON | B | 1点 | ¥15,850より |
 | 2026-12-10 | 確実 | **La Lionetta**<br>Danze E Ballate Dell'Area Celtica Italiana | [DANZE E BALLATE DELL'AREA CELTICA ITALIANA](https://diskunion.net/used/detail/1002893327)<br>LA LIONETTA | B | 1点 | ¥1,500より |
 | 2026-12-10 | 確実 | **Los Deu Larvath**<br>Istoria Au Corn Deu Temps | [ISTORIA AU CORN DEU TEMPS](https://diskunion.net/used/detail/1005546271)<br>LOS DEU LARVATH | B+ | 1点 | ¥8,850より |
@@ -100,7 +100,7 @@
 | 2026-12-10 | 確実 | **Robert Ashley**<br>Automatic Writing | [AUTOMATIC WRITING (LP)](https://diskunion.net/used/detail/1007995584)<br>ROBERT ASHLEY / ロバート・アシュリー | B | 1点 | ¥4,050より |
 | 2026-12-10 | 確実 | **Roberto Laneri**<br>Anadyomene | [ANADYOMENE](https://diskunion.net/used/detail/1002891896)<br>ROBERTO LANERI / ロベルト・ラネリ | S | 1点 | ¥8,000より |
 | 2026-12-10 | 確実 | **Roland Becker**<br>Fallaen | [FALLAEN](https://diskunion.net/used/detail/1006114777)<br>ROLAND BECKER | B | 1点 | ¥1,500より |
-| 2026-12-10 | 確実 | **Sonny Sharrock**<br>Black Woman | [BLACK WOMAN](https://diskunion.net/used/detail/1003170063)<br>SONNY SHARROCK / ソニー・シャーロック | B | 2点 | ¥22,850より |
+| 2026-12-10 | 確実 | **Sonny Sharrock**<br>Black Woman | [BLACK WOMAN](https://diskunion.net/used/detail/1003170063)<br>SONNY SHARROCK / ソニー・シャーロック | B+ | 1点 | ¥26,850より |
 | 2026-12-10 | 確実 | **Steve Lacy Seven**<br>Prospectus | [PROSPECTUS](https://diskunion.net/used/detail/1002629016)<br>STEVE LACY / スティーヴ・レイシー | B | 1点 | ¥4,350より |
 | 2026-12-10 | 確実 | **Steve Tibbetts**<br>Yr | [YR](https://diskunion.net/used/detail/1007244474)<br>STEVE TIBBETTS / スティーヴ・ティべッツ | B | 1点 | ¥14,850より |
 | 2026-12-10 | 確実 | **Sylvia Moore**<br>Jungle Magic | [JUNGLE MAGIC](https://diskunion.net/used/detail/1006462286)<br>SYLVIA MOORE | B | 2点 | ¥18,850より |

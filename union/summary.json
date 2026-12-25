@@ -8,8 +8,8 @@
  "rows": 116,
  "sure": 102,
  "check": 14,
- "same_artist_rows": 1117,
- "du_requests": 7327,
+ "same_artist_rows": 1109,
+ "du_requests": 7332,
  "du_queries": 7273,
  "du_failed": 0,
  "broad_artists": [
@@ -33,8 +33,8 @@
   "□9"
  ],
  "date": "2026-12-25",
- "events": 3,
+ "events": 1,
  "list_added": 0,
  "partial": false,
- "same_artist_new": 72
+ "same_artist_new": 77
 }

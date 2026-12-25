@@ -1,9 +1,43 @@
 # sheyeye × ヤフオク 新着の履歴
 
-2026-12-24 時点。ヤフオクの「レコード」カテゴリで、sheyeye リストのアーティスト名を少しずつ検索しています（1回 200組、毎日13時・21時ごろ。リストの 2,412組のうち 500組を確認済み）。価格・入札数はそのアーティストを最後に確認したときのものです。
+2026-12-25 時点。ヤフオクの「レコード」カテゴリで、sheyeye リストのアーティスト名を少しずつ検索しています（1回 200組、毎日13時・21時ごろ。リストの 2,412組のうち 667組を確認済み）。価格・入札数はそのアーティストを最後に確認したときのものです。
 
-いま出品中の一致 148点 → [一覧](matches.md) ・ 同じアーティストの別タイトル 722点（今日の新着 722点）→ [新着順の一覧](same_artist.md)
+いま出品中の一致 138点 → [一覧](matches.md) ・ 同じアーティストの別タイトル 736点（今日の新着 221点）→ [新着順の一覧](same_artist.md)
 
+
+## 2026-12-25
+
+- **Leo Smith** / Creative Music - 1 (Six Solo Improvisations) — [Marion Brown Leo Smith / Creative Improvisation Ensemble 国内盤 LP](https://auctions.yahoo.co.jp/jp/auction/c1207409412) ¥5,800（入札0） 終了12/27 21:20 個人（要確認）
+- **Leo Smith** / Creative Music - 1 (Six Solo Improvisations) — [▲LP CREATIVE CONSTRUCTION COMPANY (ANTHONY BRAXTON、WADADA LEO SMITH、RICHARD DAIVSほか) / VOL. II US盤 MUSE MR 5097 ◇r70428](https://auctions.yahoo.co.jp/jp/auction/w1182926234) ¥4,400（入札0） 終了12/25 23:01 ストア（要確認）
+- **Leo Smith** / Creative Music - 1 (Six Solo Improvisations) — [Creative Construction Company Vol II 国内盤 LP FreeJazz Anthony Braxton Leo Smith](https://auctions.yahoo.co.jp/jp/auction/v1238561811) ¥4,800（入札0） 終了12/27 21:16 個人（要確認）
+- **Care Of The Cow** / Dogs' Ears Are Stupid — [LP Care Of The Cow Dogs Ears Are Stupid MENT028 Mental Experience 未開封 /00260](https://auctions.yahoo.co.jp/jp/auction/k1227457194) ¥4,548（定額） 終了12/29 17:17 ストア
+- **Georges Rodi** / Actual 2 — [■STARNGE SYNTH ELECTRO★GEORGES RODI Library Cosmic ACTUAL 2★ORIGINAL★送料無料(条件有り)■](https://auctions.yahoo.co.jp/jp/auction/s1040340166) ¥8,580（入札0） 終了12/25 22:12 ストア
+- **Comet Club** / Modern Voice — [Comet Club / 大友邦彰 / MODERN VOICE / LP / レコード](https://auctions.yahoo.co.jp/jp/auction/x1230346536) ¥2,500（入札0） 終了12/26 21:11 個人
+- **Comet Club** / Modern Voice — [・帯付き見本盤 Comet Club コメットクラブ(大友邦彰＋ジミー中山）／ モダンヴォイス MODERN VOICE（28-3H-110）](https://auctions.yahoo.co.jp/jp/auction/1193680322) ¥3,500（入札0） 終了12/27 20:24 個人
+- **Andy Boggs** / Go With The Flow — [Andy Boggs Go With The Flow LPレコード プライベートプレス](https://auctions.yahoo.co.jp/jp/auction/o1221287033) ¥3,000（入札0） 終了12/26 23:39 個人
+- **Horrific Child** / L'Etrange Mr Whinster — [L'ETRANGE MR WHINSTER HORRIFIC CHILD / JEAN PIERRE MASSIERA FINDERS KEEPERS ANDY VOTEL FKR027LP シュリンク付き](https://auctions.yahoo.co.jp/jp/auction/s1257635998) ¥6,980（入札0） 終了12/30 21:29 個人
+- **Giedrius Kuprevicius** / Erotidijos — [GIEDRIUS KUPREVICIUS/EROTIDIJOS](https://auctions.yahoo.co.jp/jp/auction/w1082664922) ¥4,950（定額） 終了12/27 16:52 個人
+- **Roberto Laneri** / Anadyomene — [◆美品◆オブスキュア/無国籍/エクスぺ◆Roberto Laneri(Prima Materia)◆Anadyomene](https://auctions.yahoo.co.jp/jp/auction/s1232270880) ¥5,380（入札0） 終了12/25 21:02 個人
+- **Erik Wollo** / Dreams Of Pyramids — [ERIK WOLLO/DREAMS OF PYRAMIDS](https://auctions.yahoo.co.jp/jp/auction/b1197651409) ¥5,500（定額） 終了12/25 17:17 個人
+- **Anode/Cathode** / Punkanachrock — [[ 7 / レコード ] Anode/Cathode - Punkanachrock ( Experimental ) Pinakotheca - PR-0 エクスペリメンタル ピナコテカ](https://auctions.yahoo.co.jp/jp/auction/t1229134046) ¥11,939（入札0） 終了12/28 23:39 個人
+- **Alan Shearer** / Dark Is The Color — [Alan Shearer アラン・シアラー - Dark Is The Color 限定再発アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/x1129184521) ¥6,980（定額） 終了01/01 00:16 個人
+- **Arthea** / Masques — [CD Arthea Masques 30859 NOT ON LABEL /00110](https://auctions.yahoo.co.jp/jp/auction/c1232266764) ¥2,178（定額） 終了12/30 16:13 ストア
+- **Klaus Roder** / Kompositionen 1981 - 83 — [★即決 Klaus Roder / Kompositionen 1981-83 0683 251031av1 独オリジナル 自主制作/電子音楽作品 KRAFTWERK](https://auctions.yahoo.co.jp/jp/auction/o1205893815) ¥9,800（定額） 終了12/25 22:49 個人
+- **Laughing Hands** / Dog Photos — [Laughing Hands Dog Photos/adhesive 2/Electronic【レコード/record/LP】 番号D1](https://auctions.yahoo.co.jp/jp/auction/w1250287782) ¥30,800（入札0） 終了12/25 21:05 ストア
+- **Muzzi Loffredo** / Tu Ti Nni Futti — [ITALY it ORIGINAL ZSLT 70031★MUZZI LOFFREDO (with PIERROT LUNAIRE) / Tu Ti Nni Futti! 1976年 ピエロ アルトゥーロ・スタルテリ](https://auctions.yahoo.co.jp/jp/auction/l1255043787) ¥19,800（入札0） 終了12/26 23:52 個人
+- **Christopher Hobbs / John Adams / Gavin Bryars** / Ensemble Pieces — [mQ3｜【 LP / 1975 Obscure/Island UK MAT: A1/B1 】Christopher Hobbs「Ensemble Pieces」Brian Eno](https://auctions.yahoo.co.jp/jp/auction/r1106663110) ¥8,000（入札0） 終了12/27 22:08 個人
+- **Christopher Hobbs / John Adams / Gavin Bryars** / Ensemble Pieces — [LP Christopher Hobbs / John Adams Ensemble Pieces DIALP927 Dialogo 未開封 /00260](https://auctions.yahoo.co.jp/jp/auction/1226894744) ¥5,252（定額） 終了12/29 15:34 ストア
+- **Hajime Mizoguchi** / Halfinch Dessert — [【見本盤】/LP/Hajime Mizoguchi/Halfinch Dessert/28AH 1990/レコード/record](https://auctions.yahoo.co.jp/jp/auction/n1249820720) ¥2,580（入札0） 終了12/27 21:43 ストア
+- **新津章夫** / I/O — [非売品・見本盤 新津章夫（Akio Niitsu） I・O（イオ） 規格番号：S-7067](https://auctions.yahoo.co.jp/jp/auction/d1257362507) ¥25,000（入札0） 終了12/30 22:21 個人
+- **新津章夫** / Winter Wonderland — [新津章夫 ウィンター・ワンダーランド Winter Wonderland ミニ LP](https://auctions.yahoo.co.jp/jp/auction/m1121173036) ¥6,800（入札0） 終了12/29 21:41 個人
+- **新津章夫** / Winter Wonderland — [【80】レコード LP 新津章夫 Niitsu Akio / Winter Wonderland 15SW-4507（管理No.9）](https://auctions.yahoo.co.jp/jp/auction/c1134346239) ¥11,000（入札0） 終了12/26 21:40 個人
+- **新津章夫** / Pet Step — [1982年 original Japan Record 新津章夫 Pet Step LP JAL-27 国内盤 akio niitsu レコード 細野晴臣](https://auctions.yahoo.co.jp/jp/auction/q1217484876) ¥42,000（定額） 終了12/26 00:55 個人
+- **新津章夫** / I/O — [1978年 original Philips盤 新津章夫 I・O イオ LP S-7067 横尾忠則 レコード 見本盤 Akio niitsu](https://auctions.yahoo.co.jp/jp/auction/b1217482751) ¥30,000（定額） 終了12/27 21:25 個人
+- **田村洋** / 弥生の笛 — [田村 洋 - Hiroshi Tamura / 弥生の笛 (Toshiba) Free Jazz - Free Improvisation - Experimental](https://auctions.yahoo.co.jp/jp/auction/m1215694059) ¥3,000（定額） 終了12/29 21:20 個人
+- **Imitation** / Muscle And Heat — [【コピス吉祥寺】IMITATION/MUSCLE AND HEAT(28MS0014)](https://auctions.yahoo.co.jp/jp/auction/x1229770493) ¥8,800（定額） 終了12/30 13:31 ストア
+- **Imitation** / Muscle And Heat — [【心斎橋】IMITATION/MUSCLE AND HEAT(28MS0014)](https://auctions.yahoo.co.jp/jp/auction/v1244791362) ¥11,000（定額） 終了12/30 04:40 ストア
+- **Imitation** / Muscle And Heat — [LP Imitation Muscle And Heat 28MS0014PROMO KITTIY プロモ /00260](https://auctions.yahoo.co.jp/jp/auction/h1156814627) ¥9,878（定額） 終了12/27 07:53 ストア
+- **Mother Mallard's Portable Masterpiece Company** / Like A Duck To Water — [MOTHER MALLARD'S PORTABLE MASTERPIECE CO./LIKE A DUCK TO WATER●LP](https://auctions.yahoo.co.jp/jp/auction/l1232225910) ¥7,800（定額） 終了12/29 22:44 個人
 
 ## 2026-12-24
 

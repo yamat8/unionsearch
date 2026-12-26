@@ -1,11 +1,12 @@
-# sheyeye × diskunion いま販売中の中古盤（115点）
+# sheyeye × diskunion いま販売中の中古盤（114点）
 
-2026-12-26 時点。sheyeye リスト 3,675点（V.A.を除く 3,151タイトル）のうち 106タイトルが diskunion で中古販売中です。確実 101点・要確認 14点。新しく見つかった順。
+2026-12-26 時点。sheyeye リスト 3,675点（V.A.を除く 3,151タイトル）のうち 105タイトルが diskunion で中古販売中です。確実 99点・要確認 15点。新しく見つかった順。
 
 [新着の履歴](latest.md) ・ [CSV](matches.csv) ・ [同じアーティストの別タイトル（新着順）](same_artist.md)
 
 | 初出 | 確度 | リストの名前 | diskunionの表記 | 盤質 | 在庫 | 中古価格 |
 |---|---|---|---|---|---|---|
+| 2026-12-26 | 要確認 | **Beverly Glenn-Copeland**<br>...Keyboard Fantasies... | [KEYBOARD FANTASIES REIMAGINED (LP)](https://diskunion.net/used/detail/1008365287)<br>BEVERLY GLENN-COPELAND / ビバリー・グレン・コープランド | B | 1点 | ¥3,650より |
 | 2026-12-26 | 確実 | **Hans-Joachim Roedelius**<br>Durch Die Wuste | [DURCH DIE WUSTE](https://diskunion.net/used/detail/1002643612)<br>HANS-JOACHIM ROEDELIUS / ハンス・ヨアヒム・ローデリウス | B | 1点 | ¥12,850より |
 | 2026-12-25 | 要確認 | **Derek Bailey**<br>Improvisation | [IMPROVISATIONS FOR CELLO AND GUITAR](https://diskunion.net/used/detail/1006131450)<br>DAVE HOLLAND & DEREK BAILEY / デイヴ・ホランド＆デレク・ベイリー | B | 1点 | ¥3,850より |
 | 2026-12-25 | 確実 | **Etron Fou Leloublan**<br>Les Poumons Gonfles | [LES POUMONS GONFLES](https://diskunion.net/used/detail/1002893715)<br>ETRON FOU LELOUBLAN / エトロン・フー・ルルーブラン | B | 1点 | ¥4,650より |
@@ -56,14 +57,13 @@
 | 2026-12-10 | 確実 | **Christopher Hobbs / John Adams / Gavin Bryars**<br>Ensemble Pieces | [ENSEMBLE PIECES](https://diskunion.net/used/detail/1002573115)<br>CHRISTOPHER HOBBS / クリストファー・ホブス | B+ | 1点 | ¥4,650より |
 | 2026-12-10 | 確実 | **Claudio Rocchi**<br>La Norma Del Cielo (Volo Magico N. 2) | [LA NORMA DEL CIELO](https://diskunion.net/used/detail/1006381953)<br>CLAUDIO ROCCHI / クラウディオ・ロッキ | B+ | 1点 | ¥13,850より |
 | 2026-12-10 | 確実 | **Conrad Schnitzler**<br>Con | [CON](https://diskunion.net/used/detail/1006614042)<br>CONRAD SCHNITZLER / コンラッド・シュニッツラー | B+ | 1点 | ¥32,850より |
-| 2026-12-10 | 確実 | **Conrad Schnitzler**<br>Con 3 | [CON 3](https://diskunion.net/used/detail/1002643641)<br>CONRAD SCHNITZLER / コンラッド・シュニッツラー | B+ | 1点 | ¥12,850より |
 | 2026-12-10 | 確実 | **D-Day**<br>Grape Iris | [GRAPE IRIS](https://diskunion.net/used/detail/1002706819)<br>D-DAY / ディーデイ | B | 3点 | ¥5,750より |
 | 2026-12-10 | 確実 | **David Behrman**<br>On The Other Ocean | [ON THE OTHER OCEAN](https://diskunion.net/used/detail/1003123711)<br>DAVID BEHRMAN / デヴィッド・バーマン | S | 1点 | ¥30,850より |
 | 2026-12-10 | 確実 | **David Toop / Max Eastley**<br>New And Rediscovered Musical Instruments | [NEW AND REDISCOVERED MUSICAL INSTRUMENTS](https://diskunion.net/used/detail/1002564506)<br>MAX EASTLEY / DAVID TOOP | B | 1点 | ¥7,850より |
 | 2026-12-10 | 要確認 | **Don Cherry**<br>Organic Music Society | [ORGANIC MUSIC](https://diskunion.net/used/detail/1002916216)<br>DON CHERRY / ドン・チェリー | B | 1点 | ¥49,850より |
 | 2026-12-10 | 確実 | **Dorothy Carter**<br>Troubadour | [TROUBADOUR (LP)](https://diskunion.net/used/detail/1008874731)<br>DOROTHY CARTER / ドロシー・カーター | B | 1点 | ¥4,050より |
 | 2026-12-10 | 確実 | **Egberto Gismonti**<br>Agua & Vinho | [AGUA & VINHO](https://diskunion.net/used/detail/1002502445)<br>EGBERTO GISMONTI / エグベルト・ジスモンチ | B | 1点 | ¥9,850より |
-| 2026-12-10 | 確実 | **Gontiti**<br>脇役であるとも知らずに | [脇役であるとも知らずに](https://diskunion.net/used/detail/1002735171)<br>GONTITI / ゴンチチ | B+ | 3点 | ¥4,250より |
+| 2026-12-10 | 確実 | **Gontiti**<br>脇役であるとも知らずに | [脇役であるとも知らずに](https://diskunion.net/used/detail/1002735171)<br>GONTITI / ゴンチチ | B | 2点 | ¥5,250より |
 | 2026-12-10 | 確実 | **Grattons-Labeur**<br>Le Bal Des Sorciers | [LE BAL DES SORCIERS](https://diskunion.net/used/detail/1006931581)<br>GRATTONS LABEUR | B | 1点 | ¥12,350より |
 | 2026-12-10 | 確実 | **Gregorio Paniagua**<br>La Folia De La Spagna | [LA FOLIA DE LA SPAGNA](https://diskunion.net/used/detail/1006594500)<br>GREGORIO PANIAGUA / グレゴリオ・パニアグワ | B | 5点 | ¥5,250より |
 | 2026-12-10 | 確実 | **Hajime Mizoguchi**<br>Halfinch Dessert | [Halfinch Dessert / ハーフインチ･デザート](https://diskunion.net/used/detail/1007733750)<br>HAJIME MIZOGUCHI / 溝口肇 | B | 1点 | ¥4,850より |
@@ -79,7 +79,7 @@
 | 2026-12-10 | 確実 | **La Lionetta**<br>Danze E Ballate Dell'Area Celtica Italiana | [DANZE E BALLATE DELL'AREA CELTICA ITALIANA](https://diskunion.net/used/detail/1002893327)<br>LA LIONETTA | B | 1点 | ¥1,500より |
 | 2026-12-10 | 確実 | **Los Deu Larvath**<br>Istoria Au Corn Deu Temps | [ISTORIA AU CORN DEU TEMPS](https://diskunion.net/used/detail/1005546271)<br>LOS DEU LARVATH | B+ | 1点 | ¥8,850より |
 | 2026-12-10 | 確実 | **Mara + Nana Vasconcelos**<br>Ntsano | [NTSANO](https://diskunion.net/used/detail/1009165400)<br>NANA VASCONCELOS & MARA / ナナ・ヴァスコンセロス & マラ | S | 5点 | ¥3,850より |
-| 2026-12-10 | 確実 | **Mark Glynne & Bart Zwier**<br>Home Comfort | [HOME COMFORT](https://diskunion.net/used/detail/1006072049)<br>MARK GLYNNE/BART ZWI | B | 1点 | ¥10,850より |
+| 2026-12-10 | 確実 | **Mark Glynne & Bart Zwier**<br>Home Comfort | [HOME COMFORT](https://diskunion.net/used/detail/1006072049)<br>MARK GLYNNE/BART ZWI | B | 2点 | ¥10,850より |
 | 2026-12-10 | 確実 | **Mauricio Kagel**<br>Exotica | [EXOTICA (LP) / KAGEL:EXOTICA (LP)](https://diskunion.net/used/detail/1009266282)<br>MAURICIO KAGEL / マウリシオ・カーゲル | B+ | 1点 | ¥5,650より |
 | 2026-12-10 | 確実 | **Mauro Pagani**<br>Mauro Pagani | [MAURO PAGANI](https://diskunion.net/used/detail/1009253116)<br>MAURO PAGANI / マウロ・パガーニ | B | 1点 | ¥1,700より |
 | 2026-12-10 | 確実 | **Max Eastley / Steve Beresford / Paul Burwell / David Toop**<br>Whirled Music | [WHIRLED MUSIC](https://diskunion.net/used/detail/1008698358)<br>MAX EASTLEY / マックス・イーストリー | B | 2点 | ¥12,850より |
@@ -114,7 +114,6 @@
 | 2026-12-10 | 確実 | **V.A.**<br>Jamiila - Songs From A Somali City | [JAMIILA SONGS FROM A SOMALI CITY](https://diskunion.net/used/detail/1003181908)<br>VA / V.A | B | 1点 | ¥14,850より |
 | 2026-12-10 | 確実 | **Wha-Ha-Ha**<br>げたはいてこなくちゃ | [げたはいてこなくちゃ](https://diskunion.net/used/detail/1002716569)<br>WHA-HA-HA | B | 1点 | ¥4,250より |
 | 2026-12-10 | 確実 | **Wha-ha-ha**<br>死ぬ時は別 | [死ぬ時は別](https://diskunion.net/used/detail/1002716550)<br>WHA-HA-HA | B | 3点 | ¥780より |
-| 2026-12-10 | 確実 | **Zeit**<br>Un Giorno In Una Piazza Del Mediterraneo | [UN GIORNO IN UNA PIAZZA DEL MEDITERRANEO [LP]](https://diskunion.net/used/detail/1007331996)<br>ZEIT | S | 1点 | ¥3,250より |
 | 2026-12-10 | 確実 | **伊平たけ**<br>しかたなしの極楽 | [しかたなしの極楽](https://diskunion.net/used/detail/1006555487)<br>TAKE IHIRA / 伊平たけ | B | 1点 | ¥9,850より |
 | 2026-12-10 | 確実 | **佐久間正英**<br>Lisa | [LISA](https://diskunion.net/used/detail/1003238959)<br>MASAHIDE SAKUMA / 佐久間正英 | B | 1点 | ¥3,650より |
 | 2026-12-10 | 要確認 | **宮下伸**<br>三十絃と打楽器のための「積」/ 三十絃独奏のための「メッセージ」 | [宮下秀冽: 三十絃と打楽器のための「積」 / 宮下伸: 三十絃独奏のための「メッセージ」](https://diskunion.net/used/detail/1002846013)<br>SHIN MIYASHITA / 宮下伸 | B | 2点 | ¥2,950より |

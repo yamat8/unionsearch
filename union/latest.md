@@ -1,12 +1,14 @@
 # sheyeye × diskunion 新着の履歴
 
-最終実行: 2026-12-26（毎日13時・21時ごろ）。いま販売中 115点 → [一覧](matches.md)
+最終実行: 2026-12-26（毎日13時・21時ごろ）。いま販売中 114点 → [一覧](matches.md)
 
-同じアーティストの別タイトル: 今回の新着 10点 → [新着順の一覧](same_artist.md)
+同じアーティストの別タイトル: 今回の新着 82点 → [新着順の一覧](same_artist.md)
 
 
 ## 2026-12-26
 
+- **Mark Glynne & Bart Zwier** / Home Comfort — [HOME COMFORT](https://diskunion.net/used/detail/1006072049) 盤質B ¥10,850より 在庫2点（在庫+1）
+- **Beverly Glenn-Copeland** / ...Keyboard Fantasies... — [KEYBOARD FANTASIES REIMAGINED (LP)](https://diskunion.net/used/detail/1008365287) 盤質B ¥3,650より 在庫1点（新規・要確認）
 - **Hans-Joachim Roedelius** / Durch Die Wuste — [DURCH DIE WUSTE](https://diskunion.net/used/detail/1002643612) 盤質B ¥12,850より 在庫1点（新規）
 
 ## 2026-12-25

@@ -1,15 +1,15 @@
-# sheyeye × diskunion いま販売中の中古盤（116点）
+# sheyeye × diskunion いま販売中の中古盤（115点）
 
-2026-12-25 時点。sheyeye リスト 3,675点（V.A.を除く 3,151タイトル）のうち 107タイトルが diskunion で中古販売中です。確実 102点・要確認 14点。新しく見つかった順。
+2026-12-26 時点。sheyeye リスト 3,675点（V.A.を除く 3,151タイトル）のうち 106タイトルが diskunion で中古販売中です。確実 101点・要確認 14点。新しく見つかった順。
 
 [新着の履歴](latest.md) ・ [CSV](matches.csv) ・ [同じアーティストの別タイトル（新着順）](same_artist.md)
 
 | 初出 | 確度 | リストの名前 | diskunionの表記 | 盤質 | 在庫 | 中古価格 |
 |---|---|---|---|---|---|---|
+| 2026-12-26 | 確実 | **Hans-Joachim Roedelius**<br>Durch Die Wuste | [DURCH DIE WUSTE](https://diskunion.net/used/detail/1002643612)<br>HANS-JOACHIM ROEDELIUS / ハンス・ヨアヒム・ローデリウス | B | 1点 | ¥12,850より |
 | 2026-12-25 | 要確認 | **Derek Bailey**<br>Improvisation | [IMPROVISATIONS FOR CELLO AND GUITAR](https://diskunion.net/used/detail/1006131450)<br>DAVE HOLLAND & DEREK BAILEY / デイヴ・ホランド＆デレク・ベイリー | B | 1点 | ¥3,850より |
 | 2026-12-25 | 確実 | **Etron Fou Leloublan**<br>Les Poumons Gonfles | [LES POUMONS GONFLES](https://diskunion.net/used/detail/1002893715)<br>ETRON FOU LELOUBLAN / エトロン・フー・ルルーブラン | B | 1点 | ¥4,650より |
 | 2026-12-25 | 確実 | **V.A.**<br>New Music For Electronic And Recorded Media | [NEW MUSIC FOR ELECTRONIC AND RECORDED MEDIA](https://diskunion.net/used/detail/1008888321)<br>V.A. (NOISE / AVANT-GARDE) | B+ | 1点 | ¥3,850より |
-| 2026-12-24 | 確実 | **J.Jasmine**<br>My New Music | [MY NEW MUSIC](https://diskunion.net/used/detail/1007191538)<br>J. JASMINE / J・ジャスミン | B+ | 1点 | ¥28,850より |
 | 2026-12-24 | 確実 | **Olivier Rogg**<br>Variations Sur GE/CH | [VARIATIONS SUR GE/CH](https://diskunion.net/used/detail/1008152865)<br>OLIVIER ROGG | B | 1点 | ¥30,850より |
 | 2026-12-24 | 確実 | **Robin Taylor**<br>Essay | [ESSAY](https://diskunion.net/used/detail/1007988764)<br>ROBIN TAYLOR / ロビン・テイラー | B | 1点 | ¥3,850より |
 | 2026-12-24 | 確実 | **V.A.**<br>Sunda: Musique Et Chants Traditionnels | [SUNDA MUSIQUE ET CHANTS TRADITIONNELS](https://diskunion.net/used/detail/1005178056)<br>V.A. / オムニバス | B | 1点 | ¥2,850より |
@@ -71,7 +71,6 @@
 | 2026-12-10 | 確実 | **Heiner Goebbels + Alfred Harth**<br>Der Durchdrungene Mensch / Indianer Fur Morgen | [DER DURCHDRUNGENE MENSCH / INDIANER FUR MORGEN](https://diskunion.net/used/detail/1009295946)<br>HEINER GOEBBELS / ハイナー・ゲッベルス | B | 1点 | ¥3,450より |
 | 2026-12-10 | 確実 | **Izumi Kobayashi**<br>iK.i | [iK.i](https://diskunion.net/used/detail/1008895229)<br>IZUMI "Mimi" KOBAYASHI / 小林泉美 | B+ | 3点 | ¥2,350より |
 | 2026-12-10 | 要確認 | **Jan Steele / John Cage**<br>Voices And Instruments | [VOICES AND INSTRUMEN](https://diskunion.net/used/detail/1002554169)<br>JAN STEELE/JOHN CAGE | B | 1点 | ¥5,450より |
-| 2026-12-10 | 確実 | **Jean Derome**<br>Confitures De Gagaku | [CONFITURES DE GAGAKU](https://diskunion.net/used/detail/1000523221)<br>JEAN DEROME / ジャン・デローム | B | 1点 | ¥1,700より |
 | 2026-12-10 | 確実 | **John Lurie**<br>Down By Law | [DOWN BY LAW](https://diskunion.net/used/detail/1001091431)<br>JOHN LURIE / ジョン・ルーリー | B | 1点 | ¥8,450より |
 | 2026-12-10 | 確実 | **John Lurie**<br>Down By Law | [DOWN BY LAW](https://diskunion.net/used/detail/1002548349)<br>JOHN LURIE / ジョン・ルーリー | B | 1点 | ¥7,450より |
 | 2026-12-10 | 確実 | **Jordi Sabates**<br>Ocells Del Mes Enlla | [OCELLS DEL MES ENLLA](https://diskunion.net/used/detail/1007339544)<br>JORDI SABATES | B | 1点 | ¥12,850より |

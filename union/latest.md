@@ -1,9 +1,13 @@
 # sheyeye × diskunion 新着の履歴
 
-最終実行: 2026-12-25（毎日13時・21時ごろ）。いま販売中 116点 → [一覧](matches.md)
+最終実行: 2026-12-26（毎日13時・21時ごろ）。いま販売中 115点 → [一覧](matches.md)
 
-同じアーティストの別タイトル: 今回の新着 77点 → [新着順の一覧](same_artist.md)
+同じアーティストの別タイトル: 今回の新着 10点 → [新着順の一覧](same_artist.md)
 
+
+## 2026-12-26
+
+- **Hans-Joachim Roedelius** / Durch Die Wuste — [DURCH DIE WUSTE](https://diskunion.net/used/detail/1002643612) 盤質B ¥12,850より 在庫1点（新規）
 
 ## 2026-12-25
 

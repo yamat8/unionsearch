@@ -1,9 +1,41 @@
 # sheyeye × ヤフオク 新着の履歴
 
-2026-12-25 時点。ヤフオクの「レコード」カテゴリで、sheyeye リストのアーティスト名を少しずつ検索しています（1回 200組、毎日13時・21時ごろ。リストの 2,412組のうち 835組を確認済み）。価格・入札数はそのアーティストを最後に確認したときのものです。
+2026-12-26 時点。ヤフオクの「レコード」カテゴリで、sheyeye リストのアーティスト名を少しずつ検索しています（1回 200組、毎日13時・21時ごろ。リストの 2,412組のうち 1,002組を確認済み）。価格・入札数はそのアーティストを最後に確認したときのものです。
 
-いま出品中の一致 168点 → [一覧](matches.md) ・ 同じアーティストの別タイトル 1,022点（今日の新着 536点）→ [新着順の一覧](same_artist.md)
+いま出品中の一致 165点 → [一覧](matches.md) ・ 同じアーティストの別タイトル 1,141点（今日の新着 288点）→ [新着順の一覧](same_artist.md)
 
+
+## 2026-12-26
+
+- **Sylvia Moore** / Jungle Magic — [SYLVIA MOORE★JUNGLE MAGIC UK SUNSHINE オリジナル](https://auctions.yahoo.co.jp/jp/auction/j1042536662) ¥35,000（入札0） 終了12/27 21:47 ストア
+- **Lena Platonos** / Lepidoptera — [Lena Platonos - Lepidoptera Remixes / DE-244 Dark Entries / Anatolian Weapons, Pasiphae, June, Morah / Synth-pop, Acid, Techno](https://auctions.yahoo.co.jp/jp/auction/u1224283860) ¥1,760（入札0） 終了12/27 22:23 個人
+- **Boomerang** / The Boomerang Jazz Ensemble — [Бумеранг = Boomerang Jazz Fusion Ensemble - The Complete Recordings 100枚限定リマスター再発四枚組アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/g1122067761) ¥49,880（定額） 終了12/29 00:06 個人（要確認）
+- **Junji Hirose + Yoshihide Otomo** / Silanganan Ingay — [【LP】広瀬淳二(LM3063コジマ録音1989年/SILANGANAN INGAY/大友良英/JAPANESE JAZZ/JUNJI HIROSE/YOSHIHIDE OTOMO)](https://auctions.yahoo.co.jp/jp/auction/s1006760781) ¥48,000（入札0） 終了12/28 07:05 個人
+- **Collage** / Kaokiri — [試聴済 Collage(コラージュ) Kaokiri（カオキリ）1978年 Melodiya/C60-08739-40 ファーストプレス / オリジナル盤 LP](https://auctions.yahoo.co.jp/jp/auction/q1237797217) ¥17,760（定額） 終了01/01 21:30 個人
+- **Elephant Chateau** / Offshore Drilling — [独LP Elephant Chateau Dreamings & Offshore Drilling ? Pearls And Turtles BB328 Bureau B /00260](https://auctions.yahoo.co.jp/jp/auction/k1176237965) ¥4,508（定額） 終了12/29 10:06 ストア
+- **Robbie Basho** / The Grail & The Lotus — [243814 ROBBIE BASHO / The Grail & The Lotus(LP)](https://auctions.yahoo.co.jp/jp/auction/c1047657224) ¥14,176（入札0） 終了12/26 22:34 ストア
+- **Robbie Basho** / Venus In Cancer — [★即決 Robbie Basho / Venus in Cancer Bts10 260903ao2 米オリジナル](https://auctions.yahoo.co.jp/jp/auction/w1242918241) ¥28,000（定額） 終了12/26 22:03 個人
+- **Detree** / Architectura Celestis — [DETREE / Architectura Celestis / オリジナル盤 SM1037 LP Ambient Drone Experimental](https://auctions.yahoo.co.jp/jp/auction/l1224175777) ¥9,500（入札0） 終了12/27 21:07 個人
+- **Disconnection** / Bali Ha'i — [UK ORIGINAL DISCONNECTION / BALI HA’I / Y RECORDS Y 32 / UK ORIGINAL 12インチ / 1982 ［レコード/record/LP］](https://auctions.yahoo.co.jp/jp/auction/e1245011347) ¥12,001（入札0） 終了12/29 21:25 ストア
+- **Aurora Moreno** / Aynadamar — [西LP Aurora Moreno Aynadamar MSD4002 SAGA /00260](https://auctions.yahoo.co.jp/jp/auction/n1162932911) ¥2,182（定額） 終了12/30 17:01 ストア
+- **Keope** / The King and I — [Keope - The King and I シュリンク AVANT](https://auctions.yahoo.co.jp/jp/auction/m1197499402) ¥9,800（入札0） 終了01/01 19:35 個人
+- **Ruins** / Marea / Tide — [蘭LP Ruins Marea / Tide MFM043 Music From Memory /00400](https://auctions.yahoo.co.jp/jp/auction/x1164509321) ¥4,228（定額） 終了12/29 16:30 ストア
+- **Hubert Bognermayr & Harald Zuschrader** / Erdenklang — [【LP】Hubert Bognermayr & Harald Zuschrader - Erdenklang [6.2503] ドイツ盤オリジナル ニューエイジシンセ エレクトロ フェアライトCMI](https://auctions.yahoo.co.jp/jp/auction/j1254589422) ¥3,120（入札0） 終了12/28 21:12 個人
+- **Orient Express** / Inch Allah / Abdullah Dollar — [Orient Express - Inch Allah / Abdullah Dollar (used 5)](https://auctions.yahoo.co.jp/jp/auction/d1253602703) ¥8,800（入札0） 終了12/26 21:17 個人
+- **Everything Play** / POSH — [『希少/シュリンク/見本盤』 Everything Play A.K.A. Ruam Plaeng Orchestra - Posh - Koh Hak - RWP-7 細野晴臣](https://auctions.yahoo.co.jp/jp/auction/q1257667899) ¥1,000（入札0） 終了12/27 22:24 個人
+- **Priscilla Ermel** / Campo De Sonhos — [BRA盤92年オリジ！ほぼ美盤！ブラジル女性マルチインスト奏者のアンビエント～スピリチュアル傑作！Priscilla Ermel / Campo De Sonhos](https://auctions.yahoo.co.jp/jp/auction/p1257159506) ¥33,000（入札0） 終了12/27 21:43 個人
+- **Sheila Chandra** / Quiet! — [LP Sheila Chandra Quiet! SCH2 INDIPOP](https://auctions.yahoo.co.jp/jp/auction/j1254616883) ¥4,378（定額） 終了12/30 03:04 ストア
+- **Peter Gordon** / Innocent — [Peter Gordon Innocent / Arthur Russell Gene Tyranny Peter Zummo David Van Tieghem](https://auctions.yahoo.co.jp/jp/auction/1090344439) ¥3,480（入札0） 終了12/26 21:36 個人
+- **Atrium Musicae de Madrid** / Thibaut De Navarre — [Atrium Musicae De Madrid / Gregorio Paniagua Thibaut De Navarre LP Harmonia Mundi VIC-28137 Japan 見本盤](https://auctions.yahoo.co.jp/jp/auction/w1237071734) ¥3,300（定額） 終了12/28 22:26 個人
+- **Bruno Spoerri** / Voice Of Taurus — [スイスLP Bruno Spoerri Voice Of Taurus WRWTFWW014 We Release Whatever /00260](https://auctions.yahoo.co.jp/jp/auction/s1181888238) ¥4,791（定額） 終了12/29 15:08 ストア
+- **Bruno Spoerri** / Teddy Bar — [英LP Bruno Spoerri Teddy Bar / Lilith CACHE05LP Cache Cache /00260](https://auctions.yahoo.co.jp/jp/auction/s1176860756) ¥4,764（定額） 終了12/29 14:24 ストア
+- **Simon Fisher Turner** / Caravaggio 1610 — [★ Simon Fisher Turner / Caravaggio 1610 (Sound Sketches For Michele Of The Shadows) ★ 1986年 UK盤 LP El ACME 6 ネオアコ 美品](https://auctions.yahoo.co.jp/jp/auction/m1238518846) ¥5,000（入札0） 終了12/27 23:24 個人
+- **森下登喜彦** / 妖怪幻想 水木しげる — [LP Japan1978orig 森下登喜彦 Tokihiko Morishita/水木しげる 妖怪幻想[オリジナル盤:初年度1978年Press:帯:解説:Victor KVX-1039]★和モノ](https://auctions.yahoo.co.jp/jp/auction/d1248654660) ¥10,000（入札0） 即決¥20,000 終了12/31 19:29 個人（要確認）
+- **森下登喜彦** / 妖怪幻想 水木しげる — [★美盤! 見本盤! LPレコード★ 水木しげる 妖怪幻想 森下登喜彦 妖怪画付 プロモ盤 電子音楽 シンセサイザー Shigeru Mizuki](https://auctions.yahoo.co.jp/jp/auction/1216548334) ¥9,999（入札0） 終了12/26 22:44 個人（要確認）
+- **森下登喜彦** / 妖怪幻想 水木しげる — [水木しげる、森下登喜彦 / 妖怪幻想 強烈な電子音、1978年シンセサイザーで表現される妖怪の世界LP（ふはっ！）！電子音楽インジャパン](https://auctions.yahoo.co.jp/jp/auction/m1135200704) ¥13,800（入札0） 即決¥14,000 終了12/30 21:33 個人（要確認）
+- **森下登喜彦** / 妖怪幻想 水木しげる — [LP 森下登喜彦 妖怪幻想 水木しげる KVX1039 VICTOR /00260](https://auctions.yahoo.co.jp/jp/auction/j1237895335) ¥8,228（定額） 終了12/29 18:51 ストア
+- **森下登喜彦** / 妖怪幻想 水木しげる — [LP★水木しげる/妖怪幻想(帯+妖怪画付/Victor,KVX-1039,￥2,500,'78)★森下登喜彦Tokihiko Morishita,Shigeru Mizuki/WITH OBI/Electronic](https://auctions.yahoo.co.jp/jp/auction/n1122507956) ¥17,500（入札0） 終了12/26 21:18 個人（要確認）
+- **Tasaday** / L'Eterna Risata — [TASADAY / L'ETERNA RISATA 1991 ITALY LIMITED EDITION LP EXPERIMENTAL イタリア前衛地下音楽](https://auctions.yahoo.co.jp/jp/auction/d1124215504) ¥12,800（定額） 終了12/31 21:22 個人
 
 ## 2026-12-25
 

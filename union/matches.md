@@ -1,11 +1,16 @@
-# sheyeye × diskunion いま販売中の中古盤（114点）
+# sheyeye × diskunion いま販売中の中古盤（119点）
 
-2026-12-26 時点。sheyeye リスト 3,675点（V.A.を除く 3,151タイトル）のうち 105タイトルが diskunion で中古販売中です。確実 99点・要確認 15点。新しく見つかった順。
+2026-12-27 時点。sheyeye リスト 3,675点（V.A.を除く 3,151タイトル）のうち 109タイトルが diskunion で中古販売中です。確実 102点・要確認 17点。新しく見つかった順。
 
 [新着の履歴](latest.md) ・ [CSV](matches.csv) ・ [同じアーティストの別タイトル（新着順）](same_artist.md)
 
 | 初出 | 確度 | リストの名前 | diskunionの表記 | 盤質 | 在庫 | 中古価格 |
 |---|---|---|---|---|---|---|
+| 2026-12-27 | 確実 | **Baroque Jazz Trio**<br>Orientasie / Largo | [ORIENTASIE / LARGO](https://diskunion.net/used/detail/1007924718)<br>BAROQUE JAZZ TRIO / バロック・ジャズ・トリオ | B | 1点 | ¥880より |
+| 2026-12-27 | 要確認 | **Derek Bailey**<br>Notes: Solo Guitar Improvisations | [IMPROVISATION](https://diskunion.net/used/detail/1002682121)<br>DEREK BAILEY / デレク・ベイリー | B | 1点 | ¥7,850より |
+| 2026-12-27 | 確実 | **Derek Bailey**<br>Improvisation | [IMPROVISATION](https://diskunion.net/used/detail/1002682121)<br>DEREK BAILEY / デレク・ベイリー | B | 1点 | ¥7,850より |
+| 2026-12-27 | 要確認 | **Joan Bibiloni**<br>Joana Lluna | [JOANA LLUNA KIKO NAVARRO MIXES](https://diskunion.net/used/detail/1007498853)<br>JOAN BIBILONI / ジョアン・ビビローニ | B | 1点 | ¥880より |
+| 2026-12-27 | 確実 | **Nirgal Vallis / Arturo Meza & Maja Rustige**<br>Y Murio La Tarde / In Principio... | [Y MURIO LA TARDE / IN PRINCIPIO](https://diskunion.net/used/detail/1008225164)<br>NIRGAL VALLIS | B+ | 1点 | ¥4,250より |
 | 2026-12-26 | 要確認 | **Beverly Glenn-Copeland**<br>...Keyboard Fantasies... | [KEYBOARD FANTASIES REIMAGINED (LP)](https://diskunion.net/used/detail/1008365287)<br>BEVERLY GLENN-COPELAND / ビバリー・グレン・コープランド | B | 1点 | ¥3,650より |
 | 2026-12-26 | 確実 | **Hans-Joachim Roedelius**<br>Durch Die Wuste | [DURCH DIE WUSTE](https://diskunion.net/used/detail/1002643612)<br>HANS-JOACHIM ROEDELIUS / ハンス・ヨアヒム・ローデリウス | B | 1点 | ¥12,850より |
 | 2026-12-25 | 要確認 | **Derek Bailey**<br>Improvisation | [IMPROVISATIONS FOR CELLO AND GUITAR](https://diskunion.net/used/detail/1006131450)<br>DAVE HOLLAND & DEREK BAILEY / デイヴ・ホランド＆デレク・ベイリー | B | 1点 | ¥3,850より |
@@ -66,7 +71,7 @@
 | 2026-12-10 | 確実 | **Gontiti**<br>脇役であるとも知らずに | [脇役であるとも知らずに](https://diskunion.net/used/detail/1002735171)<br>GONTITI / ゴンチチ | B | 2点 | ¥5,250より |
 | 2026-12-10 | 確実 | **Grattons-Labeur**<br>Le Bal Des Sorciers | [LE BAL DES SORCIERS](https://diskunion.net/used/detail/1006931581)<br>GRATTONS LABEUR | B | 1点 | ¥12,350より |
 | 2026-12-10 | 確実 | **Gregorio Paniagua**<br>La Folia De La Spagna | [LA FOLIA DE LA SPAGNA](https://diskunion.net/used/detail/1006594500)<br>GREGORIO PANIAGUA / グレゴリオ・パニアグワ | B | 5点 | ¥5,250より |
-| 2026-12-10 | 確実 | **Hajime Mizoguchi**<br>Halfinch Dessert | [Halfinch Dessert / ハーフインチ･デザート](https://diskunion.net/used/detail/1007733750)<br>HAJIME MIZOGUCHI / 溝口肇 | B | 1点 | ¥4,850より |
+| 2026-12-10 | 確実 | **Hajime Mizoguchi**<br>Halfinch Dessert | [Halfinch Dessert / ハーフインチ･デザート](https://diskunion.net/used/detail/1007733750)<br>HAJIME MIZOGUCHI / 溝口肇 | B | 2点 | ¥3,050より |
 | 2026-12-10 | 確実 | **Hans Otte**<br>Das Buch Der Klange / The Book Of Sounds | [DAS BUCH DER KLANGE / THE BOOK OF SOUNDS](https://diskunion.net/used/detail/1008106201)<br>HANS OTTE / ハンス・オッテ | B | 1点 | ¥3,650より |
 | 2026-12-10 | 確実 | **Heiner Goebbels + Alfred Harth**<br>Der Durchdrungene Mensch / Indianer Fur Morgen | [DER DURCHDRUNGENE MENSCH / INDIANER FUR MORGEN](https://diskunion.net/used/detail/1009295946)<br>HEINER GOEBBELS / ハイナー・ゲッベルス | B | 1点 | ¥3,450より |
 | 2026-12-10 | 確実 | **Izumi Kobayashi**<br>iK.i | [iK.i](https://diskunion.net/used/detail/1008895229)<br>IZUMI "Mimi" KOBAYASHI / 小林泉美 | B+ | 3点 | ¥2,350より |

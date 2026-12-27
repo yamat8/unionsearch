@@ -1,9 +1,17 @@
 # sheyeye × diskunion 新着の履歴
 
-最終実行: 2026-12-26（毎日13時・21時ごろ）。いま販売中 114点 → [一覧](matches.md)
+最終実行: 2026-12-27（毎日13時・21時ごろ）。いま販売中 119点 → [一覧](matches.md)
 
-同じアーティストの別タイトル: 今回の新着 82点 → [新着順の一覧](same_artist.md)
+同じアーティストの別タイトル: 今回の新着 21点 → [新着順の一覧](same_artist.md)
 
+
+## 2026-12-27
+
+- **Hajime Mizoguchi** / Halfinch Dessert — [Halfinch Dessert / ハーフインチ･デザート](https://diskunion.net/used/detail/1007733750) 盤質B ¥3,050より 在庫2点（在庫+1）
+- **Nirgal Vallis / Arturo Meza & Maja Rustige** / Y Murio La Tarde / In Principio... — [Y MURIO LA TARDE / IN PRINCIPIO](https://diskunion.net/used/detail/1008225164) 盤質B+ ¥4,250より 在庫1点（新規）
+- **Derek Bailey** / Notes: Solo Guitar Improvisations — [IMPROVISATION](https://diskunion.net/used/detail/1002682121) 盤質B ¥7,850より 在庫1点（新規・要確認）
+- **Joan Bibiloni** / Joana Lluna — [JOANA LLUNA KIKO NAVARRO MIXES](https://diskunion.net/used/detail/1007498853) 盤質B ¥880より 在庫1点（新規・要確認）
+- **Baroque Jazz Trio** / Orientasie / Largo — [ORIENTASIE / LARGO](https://diskunion.net/used/detail/1007924718) 盤質B ¥880より 在庫1点（新規）
 
 ## 2026-12-26
 

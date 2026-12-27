@@ -1,19 +1,17 @@
-# sheyeye × diskunion いま販売中の中古盤（119点）
+# sheyeye × diskunion いま販売中の中古盤（116点）
 
-2026-12-27 時点。sheyeye リスト 3,675点（V.A.を除く 3,151タイトル）のうち 109タイトルが diskunion で中古販売中です。確実 102点・要確認 17点。新しく見つかった順。
+2026-12-27 時点。sheyeye リスト 3,675点（V.A.を除く 3,151タイトル）のうち 107タイトルが diskunion で中古販売中です。確実 100点・要確認 16点。新しく見つかった順。
 
 [新着の履歴](latest.md) ・ [CSV](matches.csv) ・ [同じアーティストの別タイトル（新着順）](same_artist.md)
 
 | 初出 | 確度 | リストの名前 | diskunionの表記 | 盤質 | 在庫 | 中古価格 |
 |---|---|---|---|---|---|---|
-| 2026-12-27 | 確実 | **Baroque Jazz Trio**<br>Orientasie / Largo | [ORIENTASIE / LARGO](https://diskunion.net/used/detail/1007924718)<br>BAROQUE JAZZ TRIO / バロック・ジャズ・トリオ | B | 1点 | ¥880より |
 | 2026-12-27 | 要確認 | **Derek Bailey**<br>Notes: Solo Guitar Improvisations | [IMPROVISATION](https://diskunion.net/used/detail/1002682121)<br>DEREK BAILEY / デレク・ベイリー | B | 1点 | ¥7,850より |
 | 2026-12-27 | 確実 | **Derek Bailey**<br>Improvisation | [IMPROVISATION](https://diskunion.net/used/detail/1002682121)<br>DEREK BAILEY / デレク・ベイリー | B | 1点 | ¥7,850より |
 | 2026-12-27 | 要確認 | **Joan Bibiloni**<br>Joana Lluna | [JOANA LLUNA KIKO NAVARRO MIXES](https://diskunion.net/used/detail/1007498853)<br>JOAN BIBILONI / ジョアン・ビビローニ | B | 1点 | ¥880より |
 | 2026-12-27 | 確実 | **Nirgal Vallis / Arturo Meza & Maja Rustige**<br>Y Murio La Tarde / In Principio... | [Y MURIO LA TARDE / IN PRINCIPIO](https://diskunion.net/used/detail/1008225164)<br>NIRGAL VALLIS | B+ | 1点 | ¥4,250より |
 | 2026-12-26 | 要確認 | **Beverly Glenn-Copeland**<br>...Keyboard Fantasies... | [KEYBOARD FANTASIES REIMAGINED (LP)](https://diskunion.net/used/detail/1008365287)<br>BEVERLY GLENN-COPELAND / ビバリー・グレン・コープランド | B | 1点 | ¥3,650より |
 | 2026-12-26 | 確実 | **Hans-Joachim Roedelius**<br>Durch Die Wuste | [DURCH DIE WUSTE](https://diskunion.net/used/detail/1002643612)<br>HANS-JOACHIM ROEDELIUS / ハンス・ヨアヒム・ローデリウス | B | 1点 | ¥12,850より |
-| 2026-12-25 | 要確認 | **Derek Bailey**<br>Improvisation | [IMPROVISATIONS FOR CELLO AND GUITAR](https://diskunion.net/used/detail/1006131450)<br>DAVE HOLLAND & DEREK BAILEY / デイヴ・ホランド＆デレク・ベイリー | B | 1点 | ¥3,850より |
 | 2026-12-25 | 確実 | **Etron Fou Leloublan**<br>Les Poumons Gonfles | [LES POUMONS GONFLES](https://diskunion.net/used/detail/1002893715)<br>ETRON FOU LELOUBLAN / エトロン・フー・ルルーブラン | B | 1点 | ¥4,650より |
 | 2026-12-25 | 確実 | **V.A.**<br>New Music For Electronic And Recorded Media | [NEW MUSIC FOR ELECTRONIC AND RECORDED MEDIA](https://diskunion.net/used/detail/1008888321)<br>V.A. (NOISE / AVANT-GARDE) | B+ | 1点 | ¥3,850より |
 | 2026-12-24 | 確実 | **Olivier Rogg**<br>Variations Sur GE/CH | [VARIATIONS SUR GE/CH](https://diskunion.net/used/detail/1008152865)<br>OLIVIER ROGG | B | 1点 | ¥30,850より |
@@ -44,7 +42,6 @@
 | 2026-12-14 | 要確認 | **Thomas Mera Gartz**<br>Luftsånger = Cloudsongs | [LUFTSANGER](https://diskunion.net/used/detail/1008264778)<br>THOMAS MERA GARTZ | B+ | 1点 | ¥39,900より |
 | 2026-12-13 | 要確認 | **Anima**<br>Der Regt Mich Auf / A Controversy | [DER REGT MICH AUF](https://diskunion.net/used/detail/1005054255)<br>ANIMA / アニマ | B+ | 1点 | ¥14,850より |
 | 2026-12-13 | 確実 | **Aurora Moreno**<br>Aynadamar | [AYNADAMAR](https://diskunion.net/used/detail/1002892486)<br>AURORA MORENO / アウロラ・モレーノ | B | 1点 | ¥2,850より |
-| 2026-12-13 | 確実 | **Thick Pigeon**<br>Too Crazy Cowboys | [TOO CRAZY COWBOYS](https://diskunion.net/used/detail/1002559625)<br>THICK PIGEON | B | 1点 | ¥6,750より |
 | 2026-12-13 | 要確認 | **Wolfgang Dauner Group**<br>This Is Wolfgang Dauner | [WOLFGANG DAUNER / EBERHARD WEBER / JURGEN KARG / FRED BRACEFUL](https://diskunion.net/used/detail/1002606576)<br>WOLFGANG DAUNER / ウォルフガング・ダウナー | B | 1点 | ¥12,850より |
 | 2026-12-10 | 確実 | **0.720 Aleacion**<br>0.720 Aleacion | [0.720 ALEACION](https://diskunion.net/used/detail/1003245032)<br>0.720 ALEACION | B | 1点 | ¥3,650より |
 | 2026-12-10 | 確実 | **Aksak Maboul**<br>Un peu de l'ame des bandits | [UN PEU DE L'AME DES BANDITS](https://diskunion.net/used/detail/1002655942)<br>AQSAK MABOUL | B | 5点 | ¥9,850より |

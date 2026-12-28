@@ -2,11 +2,12 @@
 
 最終実行: 2026-12-28（毎日13時・21時ごろ）。いま販売中 116点 → [一覧](matches.md)
 
-同じアーティストの別タイトル: 今回の新着 26点 → [新着順の一覧](same_artist.md)
+同じアーティストの別タイトル: 今回の新着 31点 → [新着順の一覧](same_artist.md)
 
 
 ## 2026-12-28
 
+- **William Eaton** / Music By William Eaton — [MUSIC BY WILLIAM EATON](https://diskunion.net/used/detail/1009357647) 盤質B ¥1,800より 在庫1点（新規）
 - **Alvin Lucier** / Music For Solo Performer — [Appearance/Music for Solo Performer: Compositions by Toshi Ichiyanagi and Alvin Lucier, featuring John Cage and David Tudor / Appearance / Music for Solo Performer: Compositions by Toshi Ichiyanagi and Alvin Lucier, featuring John Cage and David Tudor](https://diskunion.net/used/detail/1009143033) 盤質S ¥2,850より 在庫3点（在庫+1・要確認）
 - **Mauricio Kagel** / Exotica — [EXOTICA (LP) / KAGEL:EXOTICA (LP)](https://diskunion.net/used/detail/1009266282) 盤質B+ ¥5,650より 在庫2点（在庫+1）
 

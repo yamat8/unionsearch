@@ -8,10 +8,10 @@
  "rows": 116,
  "sure": 100,
  "check": 16,
- "same_artist_rows": 1115,
- "du_requests": 7334,
+ "same_artist_rows": 1110,
+ "du_requests": 7344,
  "du_queries": 7279,
- "du_failed": 0,
+ "du_failed": 2,
  "broad_artists": [
   "'Are'are",
   "... Oh!",
@@ -33,8 +33,8 @@
   "□9"
  ],
  "date": "2026-12-28",
- "events": 2,
+ "events": 1,
  "list_added": 0,
- "partial": false,
- "same_artist_new": 26
+ "partial": true,
+ "same_artist_new": 31
 }

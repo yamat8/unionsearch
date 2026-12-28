@@ -6,6 +6,7 @@
 
 | 初出 | 確度 | リストの名前 | diskunionの表記 | 盤質 | 在庫 | 中古価格 |
 |---|---|---|---|---|---|---|
+| 2026-12-28 | 確実 | **William Eaton**<br>Music By William Eaton | [MUSIC BY WILLIAM EATON](https://diskunion.net/used/detail/1009357647)<br>WILLIAM EATON | B | 1点 | ¥1,800より |
 | 2026-12-27 | 要確認 | **Derek Bailey**<br>Notes: Solo Guitar Improvisations | [IMPROVISATION](https://diskunion.net/used/detail/1002682121)<br>DEREK BAILEY / デレク・ベイリー | B | 1点 | ¥7,850より |
 | 2026-12-27 | 確実 | **Derek Bailey**<br>Improvisation | [IMPROVISATION](https://diskunion.net/used/detail/1002682121)<br>DEREK BAILEY / デレク・ベイリー | B | 1点 | ¥7,850より |
 | 2026-12-27 | 要確認 | **Joan Bibiloni**<br>Joana Lluna | [JOANA LLUNA KIKO NAVARRO MIXES](https://diskunion.net/used/detail/1007498853)<br>JOAN BIBILONI / ジョアン・ビビローニ | B | 1点 | ¥880より |
@@ -20,7 +21,6 @@
 | 2026-12-23 | 確実 | **Baroque Jazz Trio**<br>Baroque Jazz Trio | [BAROQUE JAZZ TRIO](https://diskunion.net/used/detail/1007924716)<br>BAROQUE JAZZ TRIO / バロック・ジャズ・トリオ | B+ | 1点 | ¥3,650より |
 | 2026-12-23 | 確実 | **Cheikh Tidiane Fall + Malachi Favors + Sunny Murray**<br>African Magic | [AFRICAN MAGIC](https://diskunion.net/used/detail/1002692791)<br>CHEIK TIDIANE FALL | B | 1点 | ¥18,850より |
 | 2026-12-23 | 確実 | **Egberto Gismonti**<br>Egberto Gismonti | [EGBERTO GISMONTI](https://diskunion.net/used/detail/1002502499)<br>EGBERTO GISMONTI / エグベルト・ジスモンチ | B | 1点 | ¥18,850より |
-| 2026-12-23 | 確実 | **Giedrius Kuprevicius**<br>Erotidijos | [EROTIDIJOS](https://diskunion.net/used/detail/1008362368)<br>GIEDRIUS KUPREVICIUS | S | 1点 | ¥2,650より |
 | 2026-12-23 | 確実 | **Joe McPhee and John Snyder**<br>Pieces Of Light | [PIECES OF LIGHT](https://diskunion.net/used/detail/1008437325)<br>JOE MCPHEE / ジョー・マクフィー | B+ | 1点 | ¥24,850より |
 | 2026-12-22 | 確実 | **Egberto Gismonti**<br>Cidade Coracao | [CIDADE CORACAO](https://diskunion.net/used/detail/1002501925)<br>EGBERTO GISMONTI / エグベルト・ジスモンチ | B | 1点 | ¥7,250より |
 | 2026-12-21 | 確実 | **Beverly Glenn-Copeland**<br>Beverly Glenn-Copeland | [BEVERLY GLENN-COPELAND](https://diskunion.net/used/detail/1009067857)<br>BEVERLY GLENN-COPELAND / ビバリー・グレン・コープランド | A | 1点 | ¥4,850より |

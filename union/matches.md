@@ -1,6 +1,6 @@
 # sheyeye × diskunion いま販売中の中古盤（116点）
 
-2026-12-27 時点。sheyeye リスト 3,675点（V.A.を除く 3,151タイトル）のうち 107タイトルが diskunion で中古販売中です。確実 100点・要確認 16点。新しく見つかった順。
+2026-12-28 時点。sheyeye リスト 3,675点（V.A.を除く 3,151タイトル）のうち 107タイトルが diskunion で中古販売中です。確実 100点・要確認 16点。新しく見つかった順。
 
 [新着の履歴](latest.md) ・ [CSV](matches.csv) ・ [同じアーティストの別タイトル（新着順）](same_artist.md)
 
@@ -47,7 +47,7 @@
 | 2026-12-10 | 確実 | **Aksak Maboul**<br>Un peu de l'ame des bandits | [UN PEU DE L'AME DES BANDITS](https://diskunion.net/used/detail/1002655942)<br>AQSAK MABOUL | B | 5点 | ¥9,850より |
 | 2026-12-10 | 確実 | **Alan Silva**<br>Inner Song | [INNER SONG](https://diskunion.net/used/detail/1005112335)<br>ALAN SILVA / アラン・シルヴァ | B | 1点 | ¥5,050より |
 | 2026-12-10 | 確実 | **Alia Musica**<br>Alia Musica | [ALIA MUSICA](https://diskunion.net/used/detail/1005103346)<br>ALIA MUSICA | B+ | 2点 | ¥28,850より |
-| 2026-12-10 | 要確認 | **Alvin Lucier**<br>Music For Solo Performer | [Appearance/Music for Solo Performer: Compositions by Toshi Ichiyanagi and Alvin Lucier, featuring John Cage and David Tudor / Appearance / Music for Solo Performer: Compositions by Toshi Ichiyanagi and Alvin Lucier, featuring John Cage and David Tudor](https://diskunion.net/used/detail/1009143033)<br>John Cage, Lowell Cross, Toshi Ichiyanagi, Alvin Lucier and David Tudor | B+ | 2点 | ¥3,650より |
+| 2026-12-10 | 要確認 | **Alvin Lucier**<br>Music For Solo Performer | [Appearance/Music for Solo Performer: Compositions by Toshi Ichiyanagi and Alvin Lucier, featuring John Cage and David Tudor / Appearance / Music for Solo Performer: Compositions by Toshi Ichiyanagi and Alvin Lucier, featuring John Cage and David Tudor](https://diskunion.net/used/detail/1009143033)<br>John Cage, Lowell Cross, Toshi Ichiyanagi, Alvin Lucier and David Tudor | S | 3点 | ¥2,850より |
 | 2026-12-10 | 確実 | **Andre Jaume Quartet + Groupe Tavagna**<br>:Incontru | [:INCONTRU](https://diskunion.net/used/detail/1008279786)<br>ANDRÉ JAUME QUARTET/GROUPE TAVAGNA | B | 1点 | ¥4,150より |
 | 2026-12-10 | 確実 | **Andrew Cyrille & Maono**<br>Celebration | [CELEBRATION](https://diskunion.net/used/detail/1002693939)<br>ANDREW CYRILLE / アンドリュー・シリル | B | 2点 | ¥8,850より |
 | 2026-12-10 | 確実 | **Anima**<br>Anima | [ANIMA](https://diskunion.net/used/detail/1005243168)<br>ANIMA / アニマ | B+ | 1点 | ¥32,850より |
@@ -82,7 +82,7 @@
 | 2026-12-10 | 確実 | **Los Deu Larvath**<br>Istoria Au Corn Deu Temps | [ISTORIA AU CORN DEU TEMPS](https://diskunion.net/used/detail/1005546271)<br>LOS DEU LARVATH | B+ | 1点 | ¥8,850より |
 | 2026-12-10 | 確実 | **Mara + Nana Vasconcelos**<br>Ntsano | [NTSANO](https://diskunion.net/used/detail/1009165400)<br>NANA VASCONCELOS & MARA / ナナ・ヴァスコンセロス & マラ | S | 5点 | ¥3,850より |
 | 2026-12-10 | 確実 | **Mark Glynne & Bart Zwier**<br>Home Comfort | [HOME COMFORT](https://diskunion.net/used/detail/1006072049)<br>MARK GLYNNE/BART ZWI | B | 2点 | ¥10,850より |
-| 2026-12-10 | 確実 | **Mauricio Kagel**<br>Exotica | [EXOTICA (LP) / KAGEL:EXOTICA (LP)](https://diskunion.net/used/detail/1009266282)<br>MAURICIO KAGEL / マウリシオ・カーゲル | B+ | 1点 | ¥5,650より |
+| 2026-12-10 | 確実 | **Mauricio Kagel**<br>Exotica | [EXOTICA (LP) / KAGEL:EXOTICA (LP)](https://diskunion.net/used/detail/1009266282)<br>MAURICIO KAGEL / マウリシオ・カーゲル | B+ | 2点 | ¥5,650より |
 | 2026-12-10 | 確実 | **Mauro Pagani**<br>Mauro Pagani | [MAURO PAGANI](https://diskunion.net/used/detail/1009253116)<br>MAURO PAGANI / マウロ・パガーニ | B | 1点 | ¥1,700より |
 | 2026-12-10 | 確実 | **Max Eastley / Steve Beresford / Paul Burwell / David Toop**<br>Whirled Music | [WHIRLED MUSIC](https://diskunion.net/used/detail/1008698358)<br>MAX EASTLEY / マックス・イーストリー | B | 2点 | ¥12,850より |
 | 2026-12-10 | 確実 | **Meredith Monk**<br>Our Lady Of Late | [OUR LADY OF LATE](https://diskunion.net/used/detail/1005105342)<br>MEREDITH MONK / メレディス・モンク | B | 1点 | ¥7,850より |

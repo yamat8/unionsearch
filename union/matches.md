@@ -1,6 +1,6 @@
-# sheyeye × diskunion いま販売中の中古盤（117点）
+# sheyeye × diskunion いま販売中の中古盤（116点）
 
-2026-12-29 時点。sheyeye リスト 3,675点（V.A.を除く 3,151タイトル）のうち 108タイトルが diskunion で中古販売中です。確実 101点・要確認 16点。新しく見つかった順。
+2026-12-29 時点。sheyeye リスト 3,675点（V.A.を除く 3,151タイトル）のうち 107タイトルが diskunion で中古販売中です。確実 100点・要確認 16点。新しく見つかった順。
 
 [新着の履歴](latest.md) ・ [CSV](matches.csv) ・ [同じアーティストの別タイトル（新着順）](same_artist.md)
 
@@ -55,7 +55,6 @@
 | 2026-12-10 | 確実 | **Anode/Cathode**<br>Punkanachrock | [Punkanachrock (7"*2) / Punkanachrock (7"×2)](https://diskunion.net/used/detail/1008815318)<br>ANODE/CATHODE / アノード・カソード | B | 1点 | ¥3,250より |
 | 2026-12-10 | 確実 | **Bernt Rosengren**<br>Notes From Underground | [NOTES FROM UNDERGROUND](https://diskunion.net/used/detail/1007734866)<br>BERNT ROSENGREN / ベルント・ローゼングレン | B | 1点 | ¥26,000より |
 | 2026-12-10 | 確実 | **Bernt Rosengren Big Band**<br>First Moves | [FIRST MOVES](https://diskunion.net/used/detail/1002916459)<br>BERNT ROSENGREN / ベルント・ローゼングレン | B | 2点 | ¥3,850より |
-| 2026-12-10 | 確実 | **Between**<br>Contemplation | [CONTEMPLATION](https://diskunion.net/used/detail/1005335586)<br>BETWEEN / ビトウィーン | B+ | 1点 | ¥4,650より |
 | 2026-12-10 | 要確認 | **Byard Lancaster + Keno Speller**<br>Exactement Volume 1 | [EXACTEMENT (2LP)](https://diskunion.net/used/detail/1009247184)<br>BYARD LANCASTER / バイアード・ランカスター | S | 1点 | ¥6,850より |
 | 2026-12-10 | 確実 | **Christopher Hobbs / John Adams / Gavin Bryars**<br>Ensemble Pieces | [ENSEMBLE PIECES](https://diskunion.net/used/detail/1002573115)<br>CHRISTOPHER HOBBS / クリストファー・ホブス | B+ | 1点 | ¥4,650より |
 | 2026-12-10 | 確実 | **Claudio Rocchi**<br>La Norma Del Cielo (Volo Magico N. 2) | [LA NORMA DEL CIELO](https://diskunion.net/used/detail/1006381953)<br>CLAUDIO ROCCHI / クラウディオ・ロッキ | B+ | 1点 | ¥13,850より |

@@ -1,11 +1,12 @@
-# sheyeye × diskunion いま販売中の中古盤（116点）
+# sheyeye × diskunion いま販売中の中古盤（117点）
 
-2026-12-28 時点。sheyeye リスト 3,675点（V.A.を除く 3,151タイトル）のうち 107タイトルが diskunion で中古販売中です。確実 100点・要確認 16点。新しく見つかった順。
+2026-12-29 時点。sheyeye リスト 3,675点（V.A.を除く 3,151タイトル）のうち 108タイトルが diskunion で中古販売中です。確実 101点・要確認 16点。新しく見つかった順。
 
 [新着の履歴](latest.md) ・ [CSV](matches.csv) ・ [同じアーティストの別タイトル（新着順）](same_artist.md)
 
 | 初出 | 確度 | リストの名前 | diskunionの表記 | 盤質 | 在庫 | 中古価格 |
 |---|---|---|---|---|---|---|
+| 2026-12-29 | 確実 | **Jon Hassell**<br>Dream Theory In Malaya (Fourth World Volume Two) | [DREAM THEORY IN MALAYA](https://diskunion.net/used/detail/1003077240)<br>JON HASSELL / ジョン・ハッセル | B | 1点 | ¥5,050より |
 | 2026-12-28 | 確実 | **William Eaton**<br>Music By William Eaton | [MUSIC BY WILLIAM EATON](https://diskunion.net/used/detail/1009357647)<br>WILLIAM EATON | B | 1点 | ¥1,800より |
 | 2026-12-27 | 要確認 | **Derek Bailey**<br>Notes: Solo Guitar Improvisations | [IMPROVISATION](https://diskunion.net/used/detail/1002682121)<br>DEREK BAILEY / デレク・ベイリー | B | 1点 | ¥7,850より |
 | 2026-12-27 | 確実 | **Derek Bailey**<br>Improvisation | [IMPROVISATION](https://diskunion.net/used/detail/1002682121)<br>DEREK BAILEY / デレク・ベイリー | B | 1点 | ¥7,850より |

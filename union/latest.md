@@ -1,9 +1,13 @@
 # sheyeye × diskunion 新着の履歴
 
-最終実行: 2026-12-28（毎日13時・21時ごろ）。いま販売中 116点 → [一覧](matches.md)
+最終実行: 2026-12-29（毎日13時・21時ごろ）。いま販売中 117点 → [一覧](matches.md)
 
-同じアーティストの別タイトル: 今回の新着 31点 → [新着順の一覧](same_artist.md)
+同じアーティストの別タイトル: 今回の新着 12点 → [新着順の一覧](same_artist.md)
 
+
+## 2026-12-29
+
+- **Jon Hassell** / Dream Theory In Malaya (Fourth World Volume Two) — [DREAM THEORY IN MALAYA](https://diskunion.net/used/detail/1003077240) 盤質B ¥5,050より 在庫1点（新規）
 
 ## 2026-12-28
 

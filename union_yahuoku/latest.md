@@ -1,12 +1,68 @@
 # sheyeye × ヤフオク 新着の履歴
 
-2026-12-29 時点。ヤフオクの「レコード」カテゴリで、sheyeye リストのアーティスト名を少しずつ検索しています（1回 200組、毎日13時・21時ごろ。リストの 2,412組のうち 2,037組を確認済み）。価格・入札数はそのアーティストを最後に確認したときのものです。
+2026-12-29 時点。ヤフオクの「レコード」カテゴリで、sheyeye リストのアーティスト名を少しずつ検索しています（1回 200組、毎日13時・21時ごろ。リストの 2,412組のうち 2,220組を確認済み）。価格・入札数はそのアーティストを最後に確認したときのものです。
 
-いま出品中の一致 225点 → [一覧](matches.md) ・ 同じアーティストの別タイトル 1,197点（今日の新着 252点）→ [新着順の一覧](same_artist.md)
+いま出品中の一致 261点 → [一覧](matches.md) ・ 同じアーティストの別タイトル 1,318点（今日の新着 453点）→ [新着順の一覧](same_artist.md)
 
 
 ## 2026-12-29
 
+- **Prima Materia** / La Coda Della Tigre - Tail Of The Tiger — [米LP Prima Materia La Coda Della Tigre - Tail Of The Tiger SV191 /00260](https://auctions.yahoo.co.jp/jp/auction/h1164537252) ¥4,620（定額） 終了01/05 05:16 ストア
+- **Le Marvelous Band** / Sept Jeunes Et Fiers Maris — [Le Marvelous Band / Sept Jeunes Et Fiers Maris / ARFI AM 010 / 85年フランス オリジナル](https://auctions.yahoo.co.jp/jp/auction/q1257418992) ¥2,800（入札0） 終了01/02 21:14 個人
+- **Gregory Jones & Roy Sablosky** / No Imagination — [Gregory Jones & Roy Sablosky No Imagination LP](https://auctions.yahoo.co.jp/jp/auction/d1245433633) ¥10,000（入札0） 終了01/01 12:55 個人
+- **Douglas Leedy** / Entropical Paradise — [米3discs LP Douglas Leedy Entropical Paradise SIC6060 SERAPHIM /00740](https://auctions.yahoo.co.jp/jp/auction/c1156791762) ¥14,080（定額） 終了01/03 16:45 ストア
+- **Krozier & The Generator** / Tranceformer — [英2LP Geoff Krozier & Rainbow Genera Tranceformer FKR081LP Finders Keepers Reco /00520](https://auctions.yahoo.co.jp/jp/auction/p1181875766) ¥5,183（定額） 終了01/05 08:16 ストア
+- **Harald Weiss** / Trommelgefluster — [■即決 Harald Weiss / Trommelgefluster ECM1249 251126ecm1 独オリジナル](https://auctions.yahoo.co.jp/jp/auction/p1209080137) ¥8,800（定額） 終了12/29 21:44 個人
+- **Harald Weiss** / Trommelgefluster — [Harald Weiss / Trommelgefluster / 83年独盤 ECM LP](https://auctions.yahoo.co.jp/jp/auction/l1217016198) ¥5,600（入札0） 終了01/04 21:55 個人
+- **Harald Weiss** / Trommelgefluster — [HARALD WEISS/TROMMELGEFLUSTER](https://auctions.yahoo.co.jp/jp/auction/m1111614922) ¥6,000（定額） 終了01/01 15:01 個人
+- **Los Iniciados** / El Cantor De Jazz — [LP Los Iniciados La Marca De Anubis + El Cantor De Jazz (Lp+7”) MENT023 Mental Experience 未開封 /00260](https://auctions.yahoo.co.jp/jp/auction/u1227464527) ¥5,211（定額） 終了01/05 06:08 ストア
+- **Steve Tibbetts** / Yr — [Steve Tibbetts / Yr LP シールド未開封 ECM レコード 自主制作](https://auctions.yahoo.co.jp/jp/auction/o1225897460) ¥14,500（定額） 終了01/04 22:26 個人
+- **Steve Tibbetts** / Yr — [STEVE TIBBETTS / YR (152225)](https://auctions.yahoo.co.jp/jp/auction/h1249072337) ¥16,335（定額） 終了01/05 11:59 ストア
+- **Mkwaju Ensemble** / Ki-Motion — [★Promo プロモ盤★MKWAJU ensemble ムクワジュ・アンサンブル♪KI-MOTION 樹モーション★高田みどり★千野秀一★BETTER DAYS★orig盤LP★](https://auctions.yahoo.co.jp/jp/auction/w1174106965) ¥14,800（入札1） 終了12/29 22:07 個人
+- **Art Ensemble Of Chicago** / Message To Our Folks — [LP 仏 Orig Art Ensemble Of Chicago / Message To Our Folks / BYG 529 328](https://auctions.yahoo.co.jp/jp/auction/o1250366021) ¥6,500（入札0） 終了01/01 21:09 個人
+- **Art Ensemble Of Chicago** / Message To Our Folks — [【71年国内盤】アート・アンサンブル・オブ・シカゴ / Art Ensemble Of Chicago - Message To Our Folks / BYG-26](https://auctions.yahoo.co.jp/jp/auction/p1218073437) ¥4,500（入札0） 終了12/31 22:18 個人
+- **Art Ensemble Of Chicago** / Message To Our Folks — [Art Ensemble Of Chicago / A Jackson In Your House - Message To Our Folks (BYG) 国内盤 - 帯 - 2LP](https://auctions.yahoo.co.jp/jp/auction/h1256490994) ¥5,800（定額） 終了12/30 21:23 個人
+- **Art Ensemble Of Chicago** / Message To Our Folks — [Art Ensemble Of Chicago / Message To Our Folks / 伊盤 actuel LP](https://auctions.yahoo.co.jp/jp/auction/j1215460323) ¥4,000（入札0） 終了01/04 21:39 個人
+- **Art Ensemble Of Chicago** / Message To Our Folks — [LP Art Ensemble Of Chicago Message To Our Folks (180g) 529328 BYG 未開封](https://auctions.yahoo.co.jp/jp/auction/w1253865808) ¥5,775（定額） 終了01/01 18:08 ストア
+- **Art Ensemble Of Chicago** / Message To Our Folks — [2CD ART ENSEMBLE OF CHICAGO / a jackson in your house / message to our folks / reese and the smooth ones しか シカゴ 中古](https://auctions.yahoo.co.jp/jp/auction/q1218933533) ¥2,500（入札0） 終了12/30 22:04 個人
+- **Art Ensemble Of Chicago** / Message To Our Folks — [The Art Ensemble Of Chicago アート・アンサンブル・オブ・シカゴ - Message To Our Folks 限定再発アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/f1080524693) ¥4,480（定額） 終了01/04 00:25 個人
+- **Art Ensemble Of Chicago** / Message To Our Folks — [UK盤★Message To Our Folks / Art Ensemble Of Chicago(アート・アンサンブル・オブ・シカゴ)★LP](https://auctions.yahoo.co.jp/jp/auction/r1199280715) ¥2,000（入札0） 終了01/03 22:06 個人
+- **Art Ensemble Of Chicago** / Message To Our Folks — [Art Ensemble Of Chicago / Message To Our Folks / UK盤 LP](https://auctions.yahoo.co.jp/jp/auction/l1222090732) ¥2,000（入札0） 終了01/04 21:45 個人
+- **Art Ensemble Of Chicago** / Message To Our Folks — [３枚で送料無料【仏BYGオリジナル】Art Ensemble of Chicago/Message To Our Folks](https://auctions.yahoo.co.jp/jp/auction/u243432377) ¥13,998（入札0） 終了01/01 22:53 個人
+- **Art Ensemble Of Chicago** / Message To Our Folks — [Art Ensemble Of Chicago - "Great Black Music" - A Jackson In Your House / Message To Our Folks BYG AVANT](https://auctions.yahoo.co.jp/jp/auction/k1211416677) ¥7,800（入札0） 終了01/01 19:35 個人
+- **Bernt Rosengren** / Notes From Underground — [■即決 Bernt Rosengren / Notes From Underground 4E154-34958/9 260811esj2 スウェーデン・オリジナル](https://auctions.yahoo.co.jp/jp/auction/s1240155582) ¥38,000（定額） 終了12/29 21:38 個人
+- **Michele Buirette** / La Mise En Plis — [LP Michele Buirette La Mise En Plis GRRR1009 GRRR 未開封 /00260](https://auctions.yahoo.co.jp/jp/auction/x1231680155) ¥3,467（定額） 終了01/05 08:11 ストア
+- **Oswald D'Andrea** / Piano-Formes — [■即決 FUSION Oswald D'Andrea / Piano Formes Mn12019 ejf11988 仏オリジナル オズワルド・ディアンドレア](https://auctions.yahoo.co.jp/jp/auction/j1177313085) ¥5,800（定額） 終了12/29 21:57 個人
+- **Joan La Barbara** / Voice Is The Original Instrument — [Joan La Barbara Voice Is The Original Instrument LP](https://auctions.yahoo.co.jp/jp/auction/h1173584779) ¥15,000（入札0） 終了01/01 12:53 個人
+- **Baroque Jazz Trio** / Orientasie / Largo — [7” Baroque Jazz Trio Orientasie Largo / Largo FFL057 Souffle Continu Reco /00048](https://auctions.yahoo.co.jp/jp/auction/v1231538600) ¥1,958（定額） 終了12/31 11:24 ストア
+- **Baroque Jazz Trio** / Orientasie / Largo — [新品7inch BAROQUE JAZZ TRIO BAROQUE JAZZ TRIO + Orientasie Largo Saravahl Jazzman dev large free soul ryuhei the man 黒田大介](https://auctions.yahoo.co.jp/jp/auction/k463658955) ¥3,000（入札0） 即決¥3,100 終了12/30 20:39 個人
+- **Baroque Jazz Trio** / Orientasie / Largo — [7” Baroque Jazz Trio Orientasie Largo / Largo FFL057 Souffle Continu Reco 未開封 /00048](https://auctions.yahoo.co.jp/jp/auction/k1232370880) ¥2,365（定額） 終了01/01 05:50 ストア
+- **Metabolist** / Hansten Klork — [【コピス吉祥寺】METABOLIST/HANSTEN KLORK(DRO2)](https://auctions.yahoo.co.jp/jp/auction/o1253702382) ¥6,050（定額） 終了12/30 13:33 ストア
+- **Metabolist** / Hansten Klork — [LP Metabolist Hansten Klork DRO2 DROMM /00260](https://auctions.yahoo.co.jp/jp/auction/x1238648646) ¥7,128（定額） 終了01/04 12:34 ストア
+- **Anita Livstrand** / Motet — [ANITA LIVSTRAND / MOTET 1978 SWEDEN LP 呪術 ディジュリドゥ 民族 エクスペリメンタル](https://auctions.yahoo.co.jp/jp/auction/h1132816709) ¥7,980（定額） 終了01/03 21:17 個人
+- **Gareth Williams & Mary Currie** / Flaming Tunes — [英 レコメン/アヴァンギャルド・ロック[Flaming Tunes/same]ディス・ヒート This Heat/Gareth Williams/Charles Bullen/Mick Hobbs](https://auctions.yahoo.co.jp/jp/auction/1258154469) ¥6,800（入札0） 終了01/05 23:18 個人
+- **Gareth Williams & Mary Currie** / Flaming Tunes — [Flaming Tunes (Gareth Williams=Former Member of This Heat) ダウンロード・コード付限定再発アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/c1163777726) ¥8,980（定額） 終了01/02 00:56 個人
+- **Denny Zeitlin** / Expansion — [★ 人気orig！DENNY ZEITLIN / EXPANSION WITH GEORGE MARSH AND MEL GRAVES](https://auctions.yahoo.co.jp/jp/auction/n1257881365) ¥4,999（入札0） 終了01/03 23:44 個人
+- **Denny Zeitlin** / Expansion — [LP/Denny Zeitlin with George Marsh and Mel Graves/Expansion/1758/レコード/record](https://auctions.yahoo.co.jp/jp/auction/r1258026805) ¥3,980（入札0） 即決¥7,980 終了12/31 21:08 ストア
+- **Areski et Brigitte Fontaine** / Je Ne Connais Pas Cet Homme — [若干反りがあり/ポスター付き/LP/Areski et Brigitte Fontaine/je ne connais pas cet homme./YZ-27-SH/レコード/record](https://auctions.yahoo.co.jp/jp/auction/j1257537848) ¥1,380（入札0） 即決¥2,880 終了12/30 21:11 ストア
+- **Areski et Brigitte Fontaine** / Je Ne Connais Pas Cet Homme — [Areski アレスキ Et Brigitte Fontaine ブリジット・フォンテーヌ - Je Ne Connais Pas Cet Homme 限定リマスター再発アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/j1081204697) ¥5,980（定額） 終了12/31 00:39 個人
+- **Areski et Brigitte Fontaine** / Je Ne Connais Pas Cet Homme — [Areski Et Brigitte Fontaine - Je Ne Connais Pas Cet Homme AVANT](https://auctions.yahoo.co.jp/jp/auction/w400155998) ¥6,800（入札0） 終了01/04 19:49 個人
+- **Lol Coxhill / Morgan Fisher** / Slow Music — [LP Lol Coxhill, Morgan-Fisher Slow Music PIPE1 Pipe /00260](https://auctions.yahoo.co.jp/jp/auction/t1225845964) ¥9,328（定額） 終了12/30 11:03 ストア
+- **Barre Phillips** / Basse Barre — [David H Holland / Barre Phillips / Music From Two Basses / ECM ドイツオリジナル盤 FreeJazz](https://auctions.yahoo.co.jp/jp/auction/f1184007122) ¥5,000（入札0） 終了01/04 21:39 個人（要確認）
+- **Barre Phillips** / Basse Barre — [David Holland Barre Phillips / Music From Two Basses LP ECM Records ・TRIO](https://auctions.yahoo.co.jp/jp/auction/g1101758871) ¥7,480（定額） 終了01/03 10:36 ストア（要確認）
+- **Mary Lou Williams** / Black Christ Of The Andes — [■即決 Mary Lou Williams / Black Christ of the Andes fj2843 261208sj1 米オリジナル](https://auctions.yahoo.co.jp/jp/auction/w1255218400) ¥38,000（定額） 終了12/29 21:51 個人
+- **John Greaves + Peter Blegvad + Lisa Herman** / Kew. Rhone. — [John Greaves, Peter Blegvad and Lisa Herman【アナログLP 国内盤】Kew. Rhone.](https://auctions.yahoo.co.jp/jp/auction/e1166102082) ¥2,000（入札0） 終了01/02 21:51 個人
+- **Max Eastley / Steve Beresford / Paul Burwell / David Toop** / Whirled Music — [■UK-Quartz Publicationsオリジナル””w/insert,MASTERED BY NIMBUS Copy””!! Max Eastley / Whirled Music](https://auctions.yahoo.co.jp/jp/auction/g1248313337) ¥16,335（定額） 終了12/30 13:10 ストア
+- **Max Eastley / Steve Beresford / Paul Burwell / David Toop** / Whirled Music — [MAX EASTLEY,STEVE BEREFORD,PAUL BURWELL,DAVID TOOP/WHIRLED MUSIC●LP インサート付き](https://auctions.yahoo.co.jp/jp/auction/q1251778647) ¥18,000（定額） 終了12/31 23:21 個人
+- **Algebra Suicide** / The Secret Like Crazy — [US盤LP！Algebra Suicide / The Secret Like Crazy【RRRecords / RRR 022】 アルゲブラ・スーサイド RRRECORDS DOM ELCHKLANG Postpunk](https://auctions.yahoo.co.jp/jp/auction/v1255957593) ¥15,800（入札0） 終了12/30 22:10 個人
+- **Demetrio Stratos** / Cantare La Voce — [Demetrio Stratos デメトリオ・ストラトス - Cantare La Voce CD付1,000枚限定リマスター再発アナログ・レコード・ボックス](https://auctions.yahoo.co.jp/jp/auction/w1103786979) ¥10,980（定額） 終了01/01 00:12 個人
+- **Iskra** / Allemansratt — [■即決 Iskra / Allemansratt eefj0579 スウェーデン・オリジ NURSE WITH WOUNDリスト掲載 Archimedes Badkar](https://auctions.yahoo.co.jp/jp/auction/m1072591042) ¥8,800（定額） 終了12/30 22:16 個人
+- **Iskra** / Allemansratt — [★即決 Iskra / Allemansratt 0465 Nurse with Wound リスト掲載 FREE JAZZ Swedenオリジナル](https://auctions.yahoo.co.jp/jp/auction/r1047788965) ¥12,800（定額） 終了12/30 22:38 個人
+- **Jose Pivin** / Opera Du Cameroun — [■即決 Jose Pivin / Opera Du Cameroun 558536 260126br1 カメルーンの現地録音 OCORAもの](https://auctions.yahoo.co.jp/jp/auction/o1217172893) ¥8,800（定額） 終了12/29 21:57 個人
+- **Raffaele Serra** / Kodak Ghost Poems — [RAFFAELE SERRA / KODAK GHOST POEMS 1988 ITALY LP イタリアン ミニマル 電子音楽](https://auctions.yahoo.co.jp/jp/auction/m1117429633) ¥19,800（定額） 終了12/31 21:22 個人
+- **Philippe Mate / Daniel Vallancien** / Mate/Vallancien — [【HMV渋谷】PHILIPPE MATE /DANIEL VALLANCIEN/PHILIPPE MATE/DANIEL VALLANCIEN(SH10009)](https://auctions.yahoo.co.jp/jp/auction/q1227719944) ¥44,000（定額） 終了01/02 05:53 ストア（要確認）
+- **Areski** / Un Beau Matin — [LP：ARESKI UN BEAU MATIN アレスキー： SARAVAH：仏盤](https://auctions.yahoo.co.jp/jp/auction/v1254261730) ¥2,590（入札0） 終了01/03 22:11 ストア
+- **Jean-Pierre Bottura** / Danse Jazz Training — [RARE Jean Pierre Bottura Danse - Choregraphies Not On Label 71 France Funk Soul Jazz Latin library](https://auctions.yahoo.co.jp/jp/auction/g1204369009) ¥10,000（入札0） 終了12/29 22:27 個人（要確認）
 - **Thomas Almqvist** / Nyanser — [デッドストック 未開封 / Thomas Almqvist / トーマスアルムクヴィスト / Nyanser / Be With Records / BEWITH 079LP](https://auctions.yahoo.co.jp/jp/auction/w1254552157) ¥8,000（定額） 終了12/29 22:20 個人
 - **Arbete Och Fritid** / Arbete & Fritids Andra Lp — [■即決 Arbete Och Fritid / Arbete Och Fritid MNW39P 261126pr2 スウェーデン・オリジナル](https://auctions.yahoo.co.jp/jp/auction/l1253633250) ¥15,800（定額） 終了12/29 21:45 個人（要確認）
 - **Arbete Och Fritid** / Arbete & Fritids Andra Lp — [★即決 Anita Livstrand / Motet MNW87P スゥエーデン・オリジ Arbete Och Fritid Samla Mammas Manna ACID Archimedes Badkar](https://auctions.yahoo.co.jp/jp/auction/j1165451917) ¥6,800（定額） 終了12/29 21:26 個人（要確認）
@@ -260,62 +316,3 @@
 - **Aleuda** / Oferenda — [Aleuda / Oferenda LP 2set Far Out Recordings](https://auctions.yahoo.co.jp/jp/auction/e1053155598) ¥4,400（定額） 終了12/29 15:52 ストア
 - **Mitsogho / Bateke** / Gabon: Musiques Des Mitsogho Et Des Bateke — [【Ocora】Mitsogho Batk / Gabon Musiques Des Mitsogho Et Des Batk LP OCR 84 France レコード](https://auctions.yahoo.co.jp/jp/auction/h1237070988) ¥6,800（定額） 終了12/28 22:25 個人（要確認）
 - **Freshly Wrapped Candies** / I Like You — [LP Freshly Wrapped Candies I Like You RR89541 RALPH 未開封](https://auctions.yahoo.co.jp/jp/auction/k1253446141) ¥2,508（定額） 終了12/29 04:49 ストア
-- **Kim Kristensen** / Aner — [KIM KRISTENSEN/ANER●LP](https://auctions.yahoo.co.jp/jp/auction/1225093249) ¥3,800（定額） 終了12/27 01:00 個人
-- **Carl Orff + Gunild Keetman** / Musica Poetica Orff-Schulwerk 6-10 — [LP/Carl Orff, Gunild Keetman/Musica Poetica — Orff-Schulwerk III: Dur Dominanten/HMS 530 652 A/レコード/record](https://auctions.yahoo.co.jp/jp/auction/c1256607163) ¥1,580（入札0） 終了12/26 21:44 ストア（要確認）
-- **Carl Orff + Gunild Keetman** / Musica Poetica Orff-Schulwerk 6-10 — [● 輸入GERMANY盤 LP CARL ORFF GUNILD KEETMAN/MUSICA POETICA ORFF-SCHULWERK 3 カールオルフ ムジカポエティカ 2021023-5 ◇r50901](https://auctions.yahoo.co.jp/jp/auction/f1155913253) ¥1,057（入札0） 終了12/26 23:05 ストア（要確認）
-- **Carl Orff + Gunild Keetman** / Musica Poetica Orff-Schulwerk 6-10 — [独LP Carl Orff, Gunild Keetman Musica Poetica Teil 5 - Orff Schulwerk - ?olisch ”R HM30654 Harmonia Mundi /00260](https://auctions.yahoo.co.jp/jp/auction/w1180229176) ¥2,178（定額） 終了12/29 19:20 ストア（要確認）
-- **Carl Orff + Gunild Keetman** / Musica Poetica Orff-Schulwerk 6-10 — [独LP Carl Orff, Gunild Keetman Musica Poetica Teil 10 - Orff Schulwerk - Sprechsze 20210308 BASF, Harmonia Mundi /00400](https://auctions.yahoo.co.jp/jp/auction/o1180244286) ¥2,178（定額） 終了12/30 18:02 ストア（要確認）
-- **Carl Orff + Gunild Keetman** / Musica Poetica Orff-Schulwerk 6-10 — [独LP Carl Orff, Gunild Keetman Musica Poetica Teil 3 - Orff-Schulwerk - Spielliede 20210235 BASF, Harmonia Mundi /00400](https://auctions.yahoo.co.jp/jp/auction/e1180234712) ¥2,178（定額） 終了12/30 12:12 ストア（要確認）
-- **Carl Orff + Gunild Keetman** / Musica Poetica Orff-Schulwerk 6-10 — [独LP Carl Orff, Gunild Keetman Musica Poetica Teil 7 - Orff Schulwerk - Klangst?ck 20210278 BASF, Harmonia Mundi /00400](https://auctions.yahoo.co.jp/jp/auction/h1180248314) ¥2,178（定額） 終了12/30 18:14 ストア（要確認）
-- **Susan Allen** / New Music For Harp — [■即決 現代音楽/ハープ Susan Allen / New Music For Harp S-1787 av1836 米オリジナル](https://auctions.yahoo.co.jp/jp/auction/l1159812749) ¥8,800（定額） 終了12/26 22:35 個人
-- **Bewth** / Over De Dauw Van Dit Land — [BEWTH / OVER DE DAUW VAN DIT LAND (オリジナル盤/蘭SPACE RECORDS初版,泡沫GIPSY PSYCH EXPERIMENTAL72年唯一作)](https://auctions.yahoo.co.jp/jp/auction/j1239977533) ¥27,335（定額） 終了01/01 14:27 ストア
-- **Egberto Gismonti** / Trem Caipira — [Egberto Gismonti / Trem Caipira LP レコード Brazilorig盤](https://auctions.yahoo.co.jp/jp/auction/q1193692702) ¥7,800（入札0） 終了12/26 22:49 個人
-- **Egberto Gismonti** / Trem Caipira — [■即決 Egberto Gismonti / Trem Caipira 31c064422957 261116br1 ブラジル・オリジナル](https://auctions.yahoo.co.jp/jp/auction/u1252404941) ¥6,800（定額） 終了12/26 22:47 個人
-- **Egberto Gismonti** / Trem Caipira — [★即決 Egberto Gismonti / Trem Caipira 87619 ブラジル・オリジナル エグベルト・ジスモンチ](https://auctions.yahoo.co.jp/jp/auction/k1194182789) ¥8,800（定額） 終了12/26 22:48 個人
-- **Henry Kaiser** / Guitars — [★希少盤 アヴァンギャルド・ギター名作★ GUITAR SOLOS 3 LP Henry Kaiser / Chip Handy フレッド・フリス プログレ 即興音楽](https://auctions.yahoo.co.jp/jp/auction/e1232247995) ¥3,999（入札0） 終了12/26 22:42 個人
-- **Henry Kaiser** / Guitars — [●VARIOUS /Guitar Solos 3 (Fred Frith/Henry Kaiser/Akira Iijima/Chip Handy/Avantgarde/Experimental) ※英国盤LP【RIFT 1】1979年発売](https://auctions.yahoo.co.jp/jp/auction/v1244693855) ¥2,980（入札0） 終了01/02 19:42 個人
-- **Henry Kaiser** / Guitars — [■ 詳細有り FRED FRITH ★GUITAR SOLOS 3 AMBIENT PSYCH ★Henry Kaiser★RED 1979 ORIGINAL★送料無料(条件有り)■](https://auctions.yahoo.co.jp/jp/auction/m1043795846) ¥5,280（入札0） 終了12/27 22:19 ストア
-- **Henry Kaiser** / Guitars — [■即決 FREE VA / Guitar Solos 3 fj11396 Henry Kaiser Chip Handy Fred Frith Eugene Chadbourne](https://auctions.yahoo.co.jp/jp/auction/r1085479469) ¥5,800（定額） 終了12/26 22:06 個人
-- **Sylvia Moore** / Jungle Magic — [SYLVIA MOORE★JUNGLE MAGIC UK SUNSHINE オリジナル](https://auctions.yahoo.co.jp/jp/auction/j1042536662) ¥35,000（入札0） 終了12/27 21:47 ストア
-- **Lena Platonos** / Lepidoptera — [Lena Platonos - Lepidoptera Remixes / DE-244 Dark Entries / Anatolian Weapons, Pasiphae, June, Morah / Synth-pop, Acid, Techno](https://auctions.yahoo.co.jp/jp/auction/u1224283860) ¥1,760（入札0） 終了12/27 22:23 個人
-- **Boomerang** / The Boomerang Jazz Ensemble — [Бумеранг = Boomerang Jazz Fusion Ensemble - The Complete Recordings 100枚限定リマスター再発四枚組アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/g1122067761) ¥49,880（定額） 終了12/29 00:06 個人（要確認）
-- **Junji Hirose + Yoshihide Otomo** / Silanganan Ingay — [【LP】広瀬淳二(LM3063コジマ録音1989年/SILANGANAN INGAY/大友良英/JAPANESE JAZZ/JUNJI HIROSE/YOSHIHIDE OTOMO)](https://auctions.yahoo.co.jp/jp/auction/s1006760781) ¥48,000（入札0） 終了12/28 07:05 個人
-- **Collage** / Kaokiri — [試聴済 Collage(コラージュ) Kaokiri（カオキリ）1978年 Melodiya/C60-08739-40 ファーストプレス / オリジナル盤 LP](https://auctions.yahoo.co.jp/jp/auction/q1237797217) ¥17,760（定額） 終了01/01 21:30 個人
-- **Elephant Chateau** / Offshore Drilling — [独LP Elephant Chateau Dreamings & Offshore Drilling ? Pearls And Turtles BB328 Bureau B /00260](https://auctions.yahoo.co.jp/jp/auction/k1176237965) ¥4,508（定額） 終了12/29 10:06 ストア
-- **Robbie Basho** / The Grail & The Lotus — [243814 ROBBIE BASHO / The Grail & The Lotus(LP)](https://auctions.yahoo.co.jp/jp/auction/c1047657224) ¥14,176（入札0） 終了12/26 22:34 ストア
-- **Robbie Basho** / Venus In Cancer — [★即決 Robbie Basho / Venus in Cancer Bts10 260903ao2 米オリジナル](https://auctions.yahoo.co.jp/jp/auction/w1242918241) ¥28,000（定額） 終了12/26 22:03 個人
-- **Detree** / Architectura Celestis — [DETREE / Architectura Celestis / オリジナル盤 SM1037 LP Ambient Drone Experimental](https://auctions.yahoo.co.jp/jp/auction/l1224175777) ¥9,500（入札0） 終了12/27 21:07 個人
-- **Disconnection** / Bali Ha'i — [UK ORIGINAL DISCONNECTION / BALI HA’I / Y RECORDS Y 32 / UK ORIGINAL 12インチ / 1982 ［レコード/record/LP］](https://auctions.yahoo.co.jp/jp/auction/e1245011347) ¥12,001（入札0） 終了12/29 21:25 ストア
-- **Aurora Moreno** / Aynadamar — [西LP Aurora Moreno Aynadamar MSD4002 SAGA /00260](https://auctions.yahoo.co.jp/jp/auction/n1162932911) ¥2,182（定額） 終了12/30 17:01 ストア
-- **Keope** / The King and I — [Keope - The King and I シュリンク AVANT](https://auctions.yahoo.co.jp/jp/auction/m1197499402) ¥9,800（入札0） 終了01/01 19:35 個人
-- **Ruins** / Marea / Tide — [蘭LP Ruins Marea / Tide MFM043 Music From Memory /00400](https://auctions.yahoo.co.jp/jp/auction/x1164509321) ¥4,228（定額） 終了12/29 16:30 ストア
-- **Hubert Bognermayr & Harald Zuschrader** / Erdenklang — [【LP】Hubert Bognermayr & Harald Zuschrader - Erdenklang [6.2503] ドイツ盤オリジナル ニューエイジシンセ エレクトロ フェアライトCMI](https://auctions.yahoo.co.jp/jp/auction/j1254589422) ¥3,120（入札0） 終了12/28 21:12 個人
-- **Orient Express** / Inch Allah / Abdullah Dollar — [Orient Express - Inch Allah / Abdullah Dollar (used 5)](https://auctions.yahoo.co.jp/jp/auction/d1253602703) ¥8,800（入札0） 終了12/26 21:17 個人
-- **Everything Play** / POSH — [『希少/シュリンク/見本盤』 Everything Play A.K.A. Ruam Plaeng Orchestra - Posh - Koh Hak - RWP-7 細野晴臣](https://auctions.yahoo.co.jp/jp/auction/q1257667899) ¥1,000（入札0） 終了12/27 22:24 個人
-- **Priscilla Ermel** / Campo De Sonhos — [BRA盤92年オリジ！ほぼ美盤！ブラジル女性マルチインスト奏者のアンビエント～スピリチュアル傑作！Priscilla Ermel / Campo De Sonhos](https://auctions.yahoo.co.jp/jp/auction/p1257159506) ¥33,000（入札0） 終了12/27 21:43 個人
-- **Sheila Chandra** / Quiet! — [LP Sheila Chandra Quiet! SCH2 INDIPOP](https://auctions.yahoo.co.jp/jp/auction/j1254616883) ¥4,378（定額） 終了12/30 03:04 ストア
-- **Peter Gordon** / Innocent — [Peter Gordon Innocent / Arthur Russell Gene Tyranny Peter Zummo David Van Tieghem](https://auctions.yahoo.co.jp/jp/auction/1090344439) ¥3,480（入札0） 終了12/26 21:36 個人
-- **Atrium Musicae de Madrid** / Thibaut De Navarre — [Atrium Musicae De Madrid / Gregorio Paniagua Thibaut De Navarre LP Harmonia Mundi VIC-28137 Japan 見本盤](https://auctions.yahoo.co.jp/jp/auction/w1237071734) ¥3,300（定額） 終了12/28 22:26 個人
-- **Bruno Spoerri** / Voice Of Taurus — [スイスLP Bruno Spoerri Voice Of Taurus WRWTFWW014 We Release Whatever /00260](https://auctions.yahoo.co.jp/jp/auction/s1181888238) ¥4,791（定額） 終了12/29 15:08 ストア
-- **Bruno Spoerri** / Teddy Bar — [英LP Bruno Spoerri Teddy Bar / Lilith CACHE05LP Cache Cache /00260](https://auctions.yahoo.co.jp/jp/auction/s1176860756) ¥4,764（定額） 終了12/29 14:24 ストア
-- **Simon Fisher Turner** / Caravaggio 1610 — [★ Simon Fisher Turner / Caravaggio 1610 (Sound Sketches For Michele Of The Shadows) ★ 1986年 UK盤 LP El ACME 6 ネオアコ 美品](https://auctions.yahoo.co.jp/jp/auction/m1238518846) ¥5,000（入札0） 終了12/27 23:24 個人
-- **森下登喜彦** / 妖怪幻想 水木しげる — [LP Japan1978orig 森下登喜彦 Tokihiko Morishita/水木しげる 妖怪幻想[オリジナル盤:初年度1978年Press:帯:解説:Victor KVX-1039]★和モノ](https://auctions.yahoo.co.jp/jp/auction/d1248654660) ¥10,000（入札0） 即決¥20,000 終了12/31 19:29 個人（要確認）
-- **森下登喜彦** / 妖怪幻想 水木しげる — [★美盤! 見本盤! LPレコード★ 水木しげる 妖怪幻想 森下登喜彦 妖怪画付 プロモ盤 電子音楽 シンセサイザー Shigeru Mizuki](https://auctions.yahoo.co.jp/jp/auction/1216548334) ¥9,999（入札0） 終了12/26 22:44 個人（要確認）
-- **森下登喜彦** / 妖怪幻想 水木しげる — [水木しげる、森下登喜彦 / 妖怪幻想 強烈な電子音、1978年シンセサイザーで表現される妖怪の世界LP（ふはっ！）！電子音楽インジャパン](https://auctions.yahoo.co.jp/jp/auction/m1135200704) ¥13,800（入札0） 即決¥14,000 終了12/30 21:33 個人（要確認）
-- **森下登喜彦** / 妖怪幻想 水木しげる — [LP 森下登喜彦 妖怪幻想 水木しげる KVX1039 VICTOR /00260](https://auctions.yahoo.co.jp/jp/auction/j1237895335) ¥8,228（定額） 終了12/29 18:51 ストア
-- **森下登喜彦** / 妖怪幻想 水木しげる — [LP★水木しげる/妖怪幻想(帯+妖怪画付/Victor,KVX-1039,￥2,500,'78)★森下登喜彦Tokihiko Morishita,Shigeru Mizuki/WITH OBI/Electronic](https://auctions.yahoo.co.jp/jp/auction/n1122507956) ¥17,500（入札0） 終了12/26 21:18 個人（要確認）
-- **Tasaday** / L'Eterna Risata — [TASADAY / L'ETERNA RISATA 1991 ITALY LIMITED EDITION LP EXPERIMENTAL イタリア前衛地下音楽](https://auctions.yahoo.co.jp/jp/auction/d1124215504) ¥12,800（定額） 終了12/31 21:22 個人
-
-## 2026-12-25
-
-- **D-Day** / Grape Iris — [Y18/LP/D-DAY/GRAPE IRIS/BALCONY BOYS5](https://auctions.yahoo.co.jp/jp/auction/m1191852770) ¥5,000（入札0） 終了12/27 21:12 個人
-- **D-Day** / Grape Iris — [LP D-day Grape Iris BOYS5 BALCONY /00260](https://auctions.yahoo.co.jp/jp/auction/p1146581223) ¥7,678（定額） 終了12/26 01:41 ストア
-- **Somei Satoh** / Hymn For The Sun (Works Of Somei Satoh) — [LP/SOMEI SATOH/HYMN FOR THE SUN/AL-11/レコード/record](https://auctions.yahoo.co.jp/jp/auction/s1252542804) ¥6,080（入札0） 即決¥12,001 終了12/25 21:19 ストア
-- **Somei Satoh** / Hymn For The Sun (Works Of Somei Satoh) — [242299 佐藤聰明: SOMEI SATOH / Hymn For The Sun (Works Of Somei Satoh)(LP)](https://auctions.yahoo.co.jp/jp/auction/g1047632269) ¥10,876（入札0） 終了12/26 22:19 ストア
-- **Somei Satoh** / Hymn For The Sun (Works Of Somei Satoh) — [【LP】佐藤聡明(AL11太陽讃歌コジマ録音1976年HYMN FOR THE SUN/WORKS OF SOMEI SATOH)](https://auctions.yahoo.co.jp/jp/auction/u314952933) ¥7,800（入札0） 終了12/28 07:01 個人
-- **Conrad Schnitzler** / Con — [【LP+CD】Conrad Schnitzler & Schneider TM - Con-Struct [BB252] ドイツ盤 Bureau B Tangerine Dream Cluster 電子音楽 クラウトロック](https://auctions.yahoo.co.jp/jp/auction/f1208694981) ¥3,120（入札0） 終了12/25 21:12 個人
-- **Conrad Schnitzler** / Con — [Conrad Schnitzler /// Con LP 帯付き レア盤 名作！ Tangerine Dream / Kluster](https://auctions.yahoo.co.jp/jp/auction/n1244293925) ¥8,000（入札0） 終了12/27 22:53 個人
-- **Conrad Schnitzler** / Con — [国内サンプル帯付き Conrad Schnitzler / Con GP-709 全体にキレイです。](https://auctions.yahoo.co.jp/jp/auction/w1250974960) ¥8,800（定額） 終了12/29 22:31 個人
-- **Conrad Schnitzler** / Con — [独LP Conrad Schnitzler & Frank Bret Con-Struct BB349 Bureau B /00260](https://auctions.yahoo.co.jp/jp/auction/n1176229447) ¥4,501（定額） 終了12/29 15:43 ストア
-- **Conrad Schnitzler** / Con — [独LP Conrad Schnitzler & Gen Ken Mo Cas-Con II BB424 Bureau B /00260](https://auctions.yahoo.co.jp/jp/auction/p1176252109) ¥4,794（定額） 終了12/29 06:47 ストア
-- **Conrad Schnitzler** / Con — [欧LP Conrad Schnitzler Con 84 BB411 Bureau B /00260](https://auctions.yahoo.co.jp/jp/auction/v1181876294) ¥5,216（定額） 終了01/01 10:54 ストア

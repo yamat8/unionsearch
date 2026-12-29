@@ -1,17 +1,17 @@
 {
  "date": "2026-12-29",
- "run": "2026-12-29 12:42",
+ "run": "2026-12-29 20:42",
  "batch": 200,
- "checked": 180,
+ "checked": 183,
  "artists_total": 2412,
- "artists_checked_ever": 2037,
+ "artists_checked_ever": 2220,
  "requests": 300,
  "failed": 0,
  "outside_record_category": 0,
  "search_category": 22260,
- "events": 58,
+ "events": 56,
  "stopped": false,
- "active": 225,
- "same_artist": 1197,
- "same_new": 252
+ "active": 261,
+ "same_artist": 1318,
+ "same_new": 453
 }

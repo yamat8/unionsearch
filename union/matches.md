@@ -1,6 +1,6 @@
-# sheyeye × diskunion いま販売中の中古盤（122点）
+# sheyeye × diskunion いま販売中の中古盤（121点）
 
-2026-12-30 時点。sheyeye リスト 3,675点（V.A.を除く 3,151タイトル）のうち 113タイトルが diskunion で中古販売中です。確実 105点・要確認 17点。新しく見つかった順。
+2026-12-30 時点。sheyeye リスト 3,675点（V.A.を除く 3,151タイトル）のうち 112タイトルが diskunion で中古販売中です。確実 104点・要確認 17点。新しく見つかった順。
 
 [新着の履歴](latest.md) ・ [CSV](matches.csv) ・ [同じアーティストの別タイトル（新着順）](same_artist.md)
 
@@ -10,7 +10,6 @@
 | 2026-12-30 | 確実 | **Dorothy Carter**<br>Waillee Waillee | [WAILLEE WAILLEE (LP)](https://diskunion.net/used/detail/1008763108)<br>DOROTHY CARTER / ドロシー・カーター | B | 1点 | ¥3,650より |
 | 2026-12-30 | 確実 | **John Greaves + Peter Blegvad + Lisa Herman**<br>Kew. Rhone. | [KEW.RHONE](https://diskunion.net/used/detail/1007365892)<br>PETER BLEGVAD/JOHN GREAVES / ピーター・ブレグヴァド&ジョン・グリーヴス | B | 1点 | ¥3,250より |
 | 2026-12-30 | 要確認 | **Musicanova**<br>Quanno Turnammo A Nascere | [QUANNO TURNAMMO A](https://diskunion.net/used/detail/1002683814)<br>MUSICANOVA / ムジカノヴァ | B | 1点 | ¥1,300より |
-| 2026-12-30 | 確実 | **Tony Esposito**<br>Un Complicato Intrigo Di Donne Vicoli E Delitti | [UN COMPLICATO INTRIGO DI DONNE VICOLI E DELITTI](https://diskunion.net/used/detail/1008714328)<br>TONY ESPOSITO / トニー・エスポジト | B | 1点 | ¥2,250より |
 | 2026-12-30 | 確実 | **荒武タミ**<br>ゴッタン - 謎の楽器をたずねて - | [ゴッタン ～謎の楽器をたずねて～](https://diskunion.net/used/detail/1002732719)<br>荒武タミ | B | 1点 | ¥13,850より |
 | 2026-12-29 | 確実 | **Jon Hassell**<br>Dream Theory In Malaya (Fourth World Volume Two) | [DREAM THEORY IN MALAYA](https://diskunion.net/used/detail/1003077240)<br>JON HASSELL / ジョン・ハッセル | B | 1点 | ¥5,050より |
 | 2026-12-28 | 確実 | **William Eaton**<br>Music By William Eaton | [MUSIC BY WILLIAM EATON](https://diskunion.net/used/detail/1009357647)<br>WILLIAM EATON | B | 1点 | ¥1,800より |
@@ -82,7 +81,7 @@
 | 2026-12-10 | 確実 | **John Lurie**<br>Down By Law | [DOWN BY LAW](https://diskunion.net/used/detail/1001091431)<br>JOHN LURIE / ジョン・ルーリー | B | 1点 | ¥8,450より |
 | 2026-12-10 | 確実 | **John Lurie**<br>Down By Law | [DOWN BY LAW](https://diskunion.net/used/detail/1002548349)<br>JOHN LURIE / ジョン・ルーリー | B | 1点 | ¥7,450より |
 | 2026-12-10 | 確実 | **Jordi Sabates**<br>Ocells Del Mes Enlla | [OCELLS DEL MES ENLLA](https://diskunion.net/used/detail/1007339544)<br>JORDI SABATES | B | 1点 | ¥12,850より |
-| 2026-12-10 | 確実 | **Kudsi Erguner + Xavier Bellenger**<br>Ney & Kena: Conference Des Roseaux | [NEY & KENA CONFERENCE DES ROSEAUX](https://diskunion.net/used/detail/1002594785)<br>KUDSI ERGUNER / クドシ・エルグネル | B | 2点 | ¥2,450より |
+| 2026-12-10 | 確実 | **Kudsi Erguner + Xavier Bellenger**<br>Ney & Kena: Conference Des Roseaux | [NEY & KENA CONFERENCE DES ROSEAUX](https://diskunion.net/used/detail/1002594785)<br>KUDSI ERGUNER / クドシ・エルグネル | B | 1点 | ¥3,050より |
 | 2026-12-10 | 確実 | **L'atelier Populaire De Chanson**<br>Grain De Pave | [GRAIN DE PAVE](https://diskunion.net/used/detail/1009258277)<br>L' ATELIER POPULAIRE DE CHANSON | B | 1点 | ¥15,850より |
 | 2026-12-10 | 確実 | **La Lionetta**<br>Danze E Ballate Dell'Area Celtica Italiana | [DANZE E BALLATE DELL'AREA CELTICA ITALIANA](https://diskunion.net/used/detail/1002893327)<br>LA LIONETTA | B | 1点 | ¥1,500より |
 | 2026-12-10 | 確実 | **Los Deu Larvath**<br>Istoria Au Corn Deu Temps | [ISTORIA AU CORN DEU TEMPS](https://diskunion.net/used/detail/1005546271)<br>LOS DEU LARVATH | B+ | 1点 | ¥8,850より |
@@ -121,8 +120,8 @@
 | 2026-12-10 | 確実 | **V.A.**<br>Welcome To Dreamland | [WELCOME TO DREAMLAND](https://diskunion.net/used/detail/1003063153)<br>V.A. / オムニバス | B | 1点 | ¥4,650より |
 | 2026-12-10 | 確実 | **V.A.**<br>Jamiila - Songs From A Somali City | [JAMIILA SONGS FROM A SOMALI CITY](https://diskunion.net/used/detail/1003181908)<br>VA / V.A | B | 1点 | ¥14,850より |
 | 2026-12-10 | 確実 | **Wha-Ha-Ha**<br>げたはいてこなくちゃ | [げたはいてこなくちゃ](https://diskunion.net/used/detail/1002716569)<br>WHA-HA-HA | B | 2点 | ¥2,250より |
-| 2026-12-10 | 確実 | **Wha-ha-ha**<br>死ぬ時は別 | [死ぬ時は別](https://diskunion.net/used/detail/1002716550)<br>WHA-HA-HA | B | 3点 | ¥780より |
-| 2026-12-10 | 確実 | **伊平たけ**<br>しかたなしの極楽 | [しかたなしの極楽](https://diskunion.net/used/detail/1006555487)<br>TAKE IHIRA / 伊平たけ | B | 3点 | ¥5,750より |
+| 2026-12-10 | 確実 | **Wha-ha-ha**<br>死ぬ時は別 | [死ぬ時は別](https://diskunion.net/used/detail/1002716550)<br>WHA-HA-HA | B | 2点 | ¥1,500より |
+| 2026-12-10 | 確実 | **伊平たけ**<br>しかたなしの極楽 | [しかたなしの極楽](https://diskunion.net/used/detail/1006555487)<br>TAKE IHIRA / 伊平たけ | B | 2点 | ¥9,850より |
 | 2026-12-10 | 確実 | **佐久間正英**<br>Lisa | [LISA](https://diskunion.net/used/detail/1003238959)<br>MASAHIDE SAKUMA / 佐久間正英 | B | 1点 | ¥3,650より |
 | 2026-12-10 | 要確認 | **宮下伸**<br>三十絃と打楽器のための「積」/ 三十絃独奏のための「メッセージ」 | [宮下秀冽: 三十絃と打楽器のための「積」 / 宮下伸: 三十絃独奏のための「メッセージ」](https://diskunion.net/used/detail/1002846013)<br>SHIN MIYASHITA / 宮下伸 | B | 2点 | ¥2,950より |
 | 2026-12-10 | 要確認 | **宮下伸**<br>驚異のサウンド - 三十絃の世界 | [三十絃の世界](https://diskunion.net/used/detail/1005201752)<br>SHIN MIYASHITA / 宮下伸 | B | 2点 | ¥1,100より |

@@ -1,12 +1,15 @@
 # sheyeye × ヤフオク 新着の履歴
 
-2026-12-30 時点。ヤフオクの「レコード」カテゴリで、sheyeye リストのアーティスト名を少しずつ検索しています（1回 200組、毎日13時・21時ごろ。リストの 2,412組のうち 2,407組を確認済み）。価格・入札数はそのアーティストを最後に確認したときのものです。
+2026-12-30 時点。ヤフオクの「レコード」カテゴリで、sheyeye リストのアーティスト名を少しずつ検索しています（1回 200組、毎日13時・21時ごろ。リストの 2,412組をひととおり確認済み）。価格・入札数はそのアーティストを最後に確認したときのものです。
 
-いま出品中の一致 263点 → [一覧](matches.md) ・ 同じアーティストの別タイトル 1,138点（今日の新着 137点）→ [新着順の一覧](same_artist.md)
+いま出品中の一致 277点 → [一覧](matches.md) ・ 同じアーティストの別タイトル 1,239点（今日の新着 162点）→ [新着順の一覧](same_artist.md)
 
 
 ## 2026-12-30
 
+- **Hermine** / Lonely at the top — [【SALE】年末特別10%OFF!! HERMINE / LONELY AT THE TOP (UK-ORIGINAL)](https://auctions.yahoo.co.jp/jp/auction/v1258171358) ¥4,650（定額） 終了01/06 01:07 ストア
+- **Popol Vuh** / In Den Garten Pharaos — [POPOL VUH (GER) / IN DEN GARTEN PHARAO (GERMAN ORIGINAL/71年2ndアルバム～KRAUT MINIMAL CLASSIC)](https://auctions.yahoo.co.jp/jp/auction/m1258032094) ¥44,935（定額） 終了01/04 09:22 ストア（要確認）
+- **Karin Krog & John Surman** / Cloud Line Blue — [■即決 FUSION Karin Krog John Surman / Cloud Line Blue 2382093 esj3349 独オリジナル](https://auctions.yahoo.co.jp/jp/auction/q1142376112) ¥8,800（定額） 終了12/30 21:51 個人
 - **Gerard Manset** / Gerard Manset 1968 — [【SALE】年末特別10%OFF!! GERARD MANSET / LA MORT D'ORION (フランス盤)](https://auctions.yahoo.co.jp/jp/auction/s1258179568) ¥4,650（定額） 終了01/05 13:51 ストア（要確認）
 - **Gerard Manset** / Gerard Manset 1968 — [France 歌物プログレ Org LP ▼ Gerard Manset - La Mort D'Orion’70フランスPathe原盤 ▼ * フレンチProg * ジェラール・マンセット *](https://auctions.yahoo.co.jp/jp/auction/l1255202648) ¥14,480（入札0） 即決¥14,500 終了01/04 17:19 個人（要確認）
 - **Jacques Thollot** / Watch Devil Go — [新品 JACQUES THOLLOT / Watch Devil Go (LP)](https://auctions.yahoo.co.jp/jp/auction/l1039453863) ¥4,700（入札0） 即決¥5,700 終了12/30 21:07 個人
@@ -313,6 +316,3 @@
 - **Daniel Schell + Dick Annegarn** / Egmont And The Ff Boom — [英LP Daniel Schell - Dick Annegarn Egmont And The FF Boom FKR115LP Finders Keepers Reco /00260](https://auctions.yahoo.co.jp/jp/auction/j1178959506) ¥5,756（定額） 終了01/01 09:10 ストア
 - **Un Drame Musical Instantane** / Rideau! — [Un Drame Musical Instantane / Rideau! /仏GRRR/オリジ/ノイズ フリージャズ](https://auctions.yahoo.co.jp/jp/auction/b1255160488) ¥3,800（入札1） 終了12/27 20:57 個人
 - **Un Drame Musical Instantane** / A Travail Egal Salaire Egal — [Un Drame Musical Instantane / A TRAVAIL EGAL SALAIRE EGAL /仏GRRR/オリジ/ノイズ フリージャズ](https://auctions.yahoo.co.jp/jp/auction/w1255173010) ¥3,800（入札0） 終了12/27 20:43 個人
-- **Un Drame Musical Instantane** / Les Bons Contes Font Les Bons Amis — [Un Drame Musical Instantane / LES BONS CONTES FONT LES /仏GRRR/オリジ/ノイズ フリージャズ](https://auctions.yahoo.co.jp/jp/auction/r1255173578) ¥3,800（入札0） 終了12/27 20:53 個人（要確認）
-- **Canem** / Cave Canem — [西LP Canem Cave Canem DMC1 DI FUSIO MEDITERRANIA /00260](https://auctions.yahoo.co.jp/jp/auction/q1146907556) ¥4,822（定額） 終了12/31 06:35 ストア
-- **Carlos Maria Trindade + Nuno Canavarro** / Mr. Wollogallu — [★即決 ニューエイジ Carlos Maria Trindade Nuno Canavarro / Mr Wollogallu UiM002 nw3666 スペイン盤、2018年リマスター盤](https://auctions.yahoo.co.jp/jp/auction/r1164027704) ¥6,800（定額） 終了12/28 22:38 個人

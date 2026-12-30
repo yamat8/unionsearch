@@ -1,9 +1,20 @@
 # sheyeye × diskunion 新着の履歴
 
-最終実行: 2026-12-29（毎日13時・21時ごろ）。いま販売中 116点 → [一覧](matches.md)
+最終実行: 2026-12-30（毎日13時・21時ごろ）。いま販売中 122点 → [一覧](matches.md)
 
-同じアーティストの別タイトル: 今回の新着 14点 → [新着順の一覧](same_artist.md)
+同じアーティストの別タイトル: 今回の新着 38点 → [新着順の一覧](same_artist.md)
 
+
+## 2026-12-30
+
+- **伊平たけ** / しかたなしの極楽 — [しかたなしの極楽](https://diskunion.net/used/detail/1006555487) 盤質B ¥5,750より 在庫3点（在庫+2）
+- **Billy Green** / Stone — [STONE](https://diskunion.net/used/detail/1001214264) 盤質S ¥3,550より 在庫1点（新規）
+- **Tony Esposito** / Un Complicato Intrigo Di Donne Vicoli E Delitti — [UN COMPLICATO INTRIGO DI DONNE VICOLI E DELITTI](https://diskunion.net/used/detail/1008714328) 盤質B ¥2,250より 在庫1点（新規）
+- **荒武タミ** / ゴッタン - 謎の楽器をたずねて - — [ゴッタン ～謎の楽器をたずねて～](https://diskunion.net/used/detail/1002732719) 盤質B ¥13,850より 在庫1点（新規）
+- **Wha-Ha-Ha** / げたはいてこなくちゃ — [げたはいてこなくちゃ](https://diskunion.net/used/detail/1002716569) 盤質B ¥2,250より 在庫2点（在庫+1）
+- **Musicanova** / Quanno Turnammo A Nascere — [QUANNO TURNAMMO A](https://diskunion.net/used/detail/1002683814) 盤質B ¥1,300より 在庫1点（新規・要確認）
+- **Dorothy Carter** / Waillee Waillee — [WAILLEE WAILLEE (LP)](https://diskunion.net/used/detail/1008763108) 盤質B ¥3,650より 在庫1点（新規）
+- **John Greaves + Peter Blegvad + Lisa Herman** / Kew. Rhone. — [KEW.RHONE](https://diskunion.net/used/detail/1007365892) 盤質B ¥3,250より 在庫1点（新規）
 
 ## 2026-12-29
 

@@ -1,14 +1,19 @@
-# sheyeye × diskunion いま販売中の中古盤（121点）
+# sheyeye × diskunion いま販売中の中古盤（124点）
 
-2026-12-30 時点。sheyeye リスト 3,675点（V.A.を除く 3,151タイトル）のうち 112タイトルが diskunion で中古販売中です。確実 104点・要確認 17点。新しく見つかった順。
+2026-12-31 時点。sheyeye リスト 3,675点（V.A.を除く 3,151タイトル）のうち 113タイトルが diskunion で中古販売中です。確実 107点・要確認 17点。新しく見つかった順。
 
 [新着の履歴](latest.md) ・ [CSV](matches.csv) ・ [同じアーティストの別タイトル（新着順）](same_artist.md)
 
 | 初出 | 確度 | リストの名前 | diskunionの表記 | 盤質 | 在庫 | 中古価格 |
 |---|---|---|---|---|---|---|
+| 2026-12-31 | 確実 | **Annette Peacock**<br>Sky-skating | [SKY SKATING](https://diskunion.net/used/detail/1002891884)<br>ANNETTE PEACOCK / アネット・ピーコック | B+ | 1点 | ¥7,850より |
+| 2026-12-31 | 要確認 | **David Toop / Max Eastley**<br>New And Rediscovered Musical Instruments | [NEW AND REDISCOVERED](https://diskunion.net/used/detail/1005015024)<br>MAX EASTLEY / DAVID TOOP | B | 1点 | ¥4,650より |
+| 2026-12-31 | 確実 | **Harald Weiss**<br>Trommelgefluster | [TROMMELGEFLUSTER](https://diskunion.net/used/detail/1006231780)<br>HARALD WEISS | B | 1点 | ¥1,500より |
+| 2026-12-31 | 確実 | **Lindsay Cooper**<br>Rags | [RAGS](https://diskunion.net/used/detail/1002576126)<br>LINDSAY COOPER / リンジー・クーパー | B | 1点 | ¥1,900より |
+| 2026-12-31 | 確実 | **Lost Gringos**<br>Nippon Samba | [NIPPON SAMBA](https://diskunion.net/used/detail/1002603551)<br>LOST GRINGOS / ロスト・グリンゴス | B | 1点 | ¥6,750より |
+| 2026-12-31 | 確実 | **V.A.**<br>ビルマの竪琴 | [ビルマの竪琴](https://diskunion.net/used/detail/1002749450)<br>V.A. (世界の民族音楽シリーズ) | B | 1点 | ¥780より |
 | 2026-12-30 | 確実 | **Billy Green**<br>Stone | [STONE](https://diskunion.net/used/detail/1001214264)<br>BILLY GREEN | S | 1点 | ¥3,550より |
 | 2026-12-30 | 確実 | **Dorothy Carter**<br>Waillee Waillee | [WAILLEE WAILLEE (LP)](https://diskunion.net/used/detail/1008763108)<br>DOROTHY CARTER / ドロシー・カーター | B | 1点 | ¥3,650より |
-| 2026-12-30 | 確実 | **John Greaves + Peter Blegvad + Lisa Herman**<br>Kew. Rhone. | [KEW.RHONE](https://diskunion.net/used/detail/1007365892)<br>PETER BLEGVAD/JOHN GREAVES / ピーター・ブレグヴァド&ジョン・グリーヴス | B | 1点 | ¥3,250より |
 | 2026-12-30 | 要確認 | **Musicanova**<br>Quanno Turnammo A Nascere | [QUANNO TURNAMMO A](https://diskunion.net/used/detail/1002683814)<br>MUSICANOVA / ムジカノヴァ | B | 1点 | ¥1,300より |
 | 2026-12-30 | 確実 | **荒武タミ**<br>ゴッタン - 謎の楽器をたずねて - | [ゴッタン ～謎の楽器をたずねて～](https://diskunion.net/used/detail/1002732719)<br>荒武タミ | B | 1点 | ¥13,850より |
 | 2026-12-29 | 確実 | **Jon Hassell**<br>Dream Theory In Malaya (Fourth World Volume Two) | [DREAM THEORY IN MALAYA](https://diskunion.net/used/detail/1003077240)<br>JON HASSELL / ジョン・ハッセル | B | 1点 | ¥5,050より |
@@ -45,7 +50,6 @@
 | 2026-12-14 | 確実 | **Francis Bebey**<br>Ballades Africaines | [BALLADES AFRICAINES](https://diskunion.net/used/detail/1006803007)<br>FRANCIS BEBEY | B+ | 1点 | ¥19,850より |
 | 2026-12-14 | 確実 | **Interior**<br>Interior | [INTERIOR](https://diskunion.net/used/detail/1006847814)<br>INTERIOR | B+ | 1点 | ¥5,450より |
 | 2026-12-14 | 確実 | **King Zerand Orchestra**<br>King Zerand | [KING ZERAND](https://diskunion.net/used/detail/1007673034)<br>KING ZERAND ORCHESTRA | B | 1点 | ¥14,850より |
-| 2026-12-14 | 要確認 | **Thomas Mera Gartz**<br>Luftsånger = Cloudsongs | [LUFTSANGER](https://diskunion.net/used/detail/1008264778)<br>THOMAS MERA GARTZ | B+ | 1点 | ¥39,900より |
 | 2026-12-13 | 要確認 | **Anima**<br>Der Regt Mich Auf / A Controversy | [DER REGT MICH AUF](https://diskunion.net/used/detail/1005054255)<br>ANIMA / アニマ | B+ | 1点 | ¥14,850より |
 | 2026-12-13 | 確実 | **Aurora Moreno**<br>Aynadamar | [AYNADAMAR](https://diskunion.net/used/detail/1002892486)<br>AURORA MORENO / アウロラ・モレーノ | B | 1点 | ¥2,850より |
 | 2026-12-13 | 要確認 | **Wolfgang Dauner Group**<br>This Is Wolfgang Dauner | [WOLFGANG DAUNER / EBERHARD WEBER / JURGEN KARG / FRED BRACEFUL](https://diskunion.net/used/detail/1002606576)<br>WOLFGANG DAUNER / ウォルフガング・ダウナー | B | 1点 | ¥12,850より |
@@ -75,7 +79,6 @@
 | 2026-12-10 | 確実 | **Gregorio Paniagua**<br>La Folia De La Spagna | [LA FOLIA DE LA SPAGNA](https://diskunion.net/used/detail/1006594500)<br>GREGORIO PANIAGUA / グレゴリオ・パニアグワ | B | 5点 | ¥5,250より |
 | 2026-12-10 | 確実 | **Hajime Mizoguchi**<br>Halfinch Dessert | [Halfinch Dessert / ハーフインチ･デザート](https://diskunion.net/used/detail/1007733750)<br>HAJIME MIZOGUCHI / 溝口肇 | B | 2点 | ¥3,050より |
 | 2026-12-10 | 確実 | **Hans Otte**<br>Das Buch Der Klange / The Book Of Sounds | [DAS BUCH DER KLANGE / THE BOOK OF SOUNDS](https://diskunion.net/used/detail/1008106201)<br>HANS OTTE / ハンス・オッテ | B | 1点 | ¥3,650より |
-| 2026-12-10 | 確実 | **Heiner Goebbels + Alfred Harth**<br>Der Durchdrungene Mensch / Indianer Fur Morgen | [DER DURCHDRUNGENE MENSCH / INDIANER FUR MORGEN](https://diskunion.net/used/detail/1009295946)<br>HEINER GOEBBELS / ハイナー・ゲッベルス | B | 1点 | ¥3,450より |
 | 2026-12-10 | 確実 | **Izumi Kobayashi**<br>iK.i | [iK.i](https://diskunion.net/used/detail/1008895229)<br>IZUMI "Mimi" KOBAYASHI / 小林泉美 | B+ | 3点 | ¥2,350より |
 | 2026-12-10 | 要確認 | **Jan Steele / John Cage**<br>Voices And Instruments | [VOICES AND INSTRUMEN](https://diskunion.net/used/detail/1002554169)<br>JAN STEELE/JOHN CAGE | B | 1点 | ¥5,450より |
 | 2026-12-10 | 確実 | **John Lurie**<br>Down By Law | [DOWN BY LAW](https://diskunion.net/used/detail/1001091431)<br>JOHN LURIE / ジョン・ルーリー | B | 1点 | ¥8,450より |

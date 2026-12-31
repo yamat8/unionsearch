@@ -1,9 +1,18 @@
 # sheyeye × diskunion 新着の履歴
 
-最終実行: 2026-12-30（毎日13時・21時ごろ）。いま販売中 121点 → [一覧](matches.md)
+最終実行: 2026-12-31（毎日13時・21時ごろ）。いま販売中 124点 → [一覧](matches.md)
 
-同じアーティストの別タイトル: 今回の新着 34点 → [新着順の一覧](same_artist.md)
+同じアーティストの別タイトル: 今回の新着 25点 → [新着順の一覧](same_artist.md)
 
+
+## 2026-12-31
+
+- **V.A.** / ビルマの竪琴 — [ビルマの竪琴](https://diskunion.net/used/detail/1002749450) 盤質B ¥780より 在庫1点（新規）
+- **David Toop / Max Eastley** / New And Rediscovered Musical Instruments — [NEW AND REDISCOVERED](https://diskunion.net/used/detail/1005015024) 盤質B ¥4,650より 在庫1点（新規・要確認）
+- **Harald Weiss** / Trommelgefluster — [TROMMELGEFLUSTER](https://diskunion.net/used/detail/1006231780) 盤質B ¥1,500より 在庫1点（新規）
+- **Lindsay Cooper** / Rags — [RAGS](https://diskunion.net/used/detail/1002576126) 盤質B ¥1,900より 在庫1点（新規）
+- **Annette Peacock** / Sky-skating — [SKY SKATING](https://diskunion.net/used/detail/1002891884) 盤質B+ ¥7,850より 在庫1点（新規）
+- **Lost Gringos** / Nippon Samba — [NIPPON SAMBA](https://diskunion.net/used/detail/1002603551) 盤質B ¥6,750より 在庫1点（新規）
 
 ## 2026-12-30
 

@@ -1,12 +1,16 @@
 # sheyeye × diskunion 新着の履歴
 
-最終実行: 2026-12-31（毎日13時・21時ごろ）。いま販売中 124点 → [一覧](matches.md)
+最終実行: 2026-12-31（毎日13時・21時ごろ）。いま販売中 121点 → [一覧](matches.md)
 
-同じアーティストの別タイトル: 今回の新着 25点 → [新着順の一覧](same_artist.md)
+同じアーティストの別タイトル: 今回の新着 52点 → [新着順の一覧](same_artist.md)
 
 
 ## 2026-12-31
 
+- **Izumi Kobayashi** / iK.i — [iK.i](https://diskunion.net/used/detail/1008895229) 盤質B ¥1,700より 在庫4点（在庫+1）
+- **佐久間正英** / Lisa — [LISA](https://diskunion.net/used/detail/1008496011) 盤質A ¥1,900より 在庫1点（新規）
+- **Deux Filles** / Silence & Wisdom — [SILENCE & WISDOM](https://diskunion.net/used/detail/1002948986) 盤質B ¥26,850より 在庫1点（新規）
+- **Areski et Brigitte Fontaine** / Je Ne Connais Pas Cet Homme — [JE NE CONNAIS PAS CET HOMME](https://diskunion.net/used/detail/1000372155) 盤質B ¥2,650より 在庫1点（新規）
 - **V.A.** / ビルマの竪琴 — [ビルマの竪琴](https://diskunion.net/used/detail/1002749450) 盤質B ¥780より 在庫1点（新規）
 - **David Toop / Max Eastley** / New And Rediscovered Musical Instruments — [NEW AND REDISCOVERED](https://diskunion.net/used/detail/1005015024) 盤質B ¥4,650より 在庫1点（新規・要確認）
 - **Harald Weiss** / Trommelgefluster — [TROMMELGEFLUSTER](https://diskunion.net/used/detail/1006231780) 盤質B ¥1,500より 在庫1点（新規）

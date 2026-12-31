@@ -1,22 +1,42 @@
-# sheyeye × ヤフオク 同じアーティストの別タイトル（1,239点）
+# sheyeye × ヤフオク 同じアーティストの別タイトル（1,232点）
 
-2026-12-30 時点。ヤフオクの「レコード」カテゴリで、sheyeye リストのアーティスト名を少しずつ検索しています（1回 200組、毎日13時・21時ごろ。リストの 2,412組をひととおり確認済み）。価格・入札数はそのアーティストを最後に確認したときのものです。 sheyeye リストのアーティストの、リストにないタイトルの出品。初めて見つかった日の新しい順（今日の新着 162点）。
+2026-12-31 時点。ヤフオクの「レコード」カテゴリで、sheyeye リストのアーティスト名を少しずつ検索しています（1回 200組、毎日13時・21時ごろ。リストの 2,412組をひととおり確認済み）。価格・入札数はそのアーティストを最後に確認したときのものです。 sheyeye リストのアーティストの、リストにないタイトルの出品。初めて見つかった日の新しい順（今日の新着 22点）。
 
 [新着の履歴](latest.md) ・ [一致の一覧](matches.md) ・ [同じアーティストの別タイトル](same_artist.md) ・ [CSV](matches.csv)
 
-## 2026-12-30（162点）
+## 2026-12-31（22点）
 
-- **Tim Berne** — [■即決 FREE/SPIRITUAL LP Tim Berne / The Five Year Plan EPC24K fj11734 米オリジナル ホベルト・ミランダ、ジョン・カーター等参加](https://auctions.yahoo.co.jp/jp/auction/x1168315832) ¥9,800（定額） 終了12/30 21:59 目立った傷や汚れなし・個人
+- **Renaldo & The Loaf** — [LP★Renaldo And The Loaf / Arabic Yodelling 美盤 1983年USオリジナル盤 Experimental New Wave Ralph Records RL 8308](https://auctions.yahoo.co.jp/jp/auction/c1253062779) ¥5,500（入札0） 終了01/03 22:40 目立った傷や汚れなし・個人
+- **Moondog** — [Moondog - Moondog ( jazz soul funk ジャズ )](https://auctions.yahoo.co.jp/jp/auction/s1257952162) ¥5,800（入札0） 終了12/31 22:59 やや傷や汚れあり・個人
+- **Moondog** — [The Band-Moondog Matinee★日Orig.プロモ白ラベ盤/Bob Dylan](https://auctions.yahoo.co.jp/jp/auction/n1246524471) ¥3,800（入札0） 終了01/01 23:39 やや傷や汚れあり・個人
+- **Moondog** — [ザ・バンド◆THE BAND - MOONDOG MATINEE ポスター付US盤](https://auctions.yahoo.co.jp/jp/auction/c1145624191) ¥3,800（入札0） 終了01/04 19:39 やや傷や汚れあり・個人
+- **Moondog** — [The Band-Moondog Matinee★英Orig.グリーン・ラベ美盤/マト1](https://auctions.yahoo.co.jp/jp/auction/n314907120) ¥3,800（入札0） 終了01/01 23:47 目立った傷や汚れなし・個人
+- **Minimal Man** — [Minimal Man / Make A Move](https://auctions.yahoo.co.jp/jp/auction/t1257728288) ¥5,000（入札0） 終了12/31 21:27 中古・個人
+- **Lol Coxhill** — [LOL COXHILL/STEVE MILLER / COXHILL/MILLER/MILLER/COXHILL (UK-ORIGINAL)](https://auctions.yahoo.co.jp/jp/auction/u1258035992) ¥5,555（定額） 終了01/04 10:38 やや傷や汚れあり・ストア
+- **Lol Coxhill** — [Lol Coxhill-Ear Of The Beholder★米Ampex Orig.プロモ白ラベ2LP](https://auctions.yahoo.co.jp/jp/auction/d1080752125) ¥7,800（入札0） 終了01/02 00:10 目立った傷や汚れなし・個人
+- **Lister** — [LP / Lister Carol / Just Like A Friend / フランス盤 [2239KE]](https://auctions.yahoo.co.jp/jp/auction/k1257657113) ¥385（入札0） 終了12/31 21:25 目立った傷や汚れなし・ストア
+- **Libido** — [LIBIDO リビドー 低く飛んでゆく 道 7インチ シングル レコード 成田弥宇 1986年 LLE-3007 インディーズ](https://auctions.yahoo.co.jp/jp/auction/h1081656635) ¥5,150（入札0） 即決¥5,910 終了01/03 21:36 未使用に近い・個人
+- **John Lurie** — [US/CUT盤◆THE LOUNGE LIZARDS_THE LOUNGE LIZARDS◆John Lurie、Arto Lindsay、Anton Fier](https://auctions.yahoo.co.jp/jp/auction/p1258264193) ¥3,000（入札0） 終了01/03 22:18 目立った傷や汚れなし・個人
+- **Jarrell** — [Benny Jarrell Lady Of The Lake ブルーグラス オールドタイム LP HERITAGE 8 海外 即決](https://auctions.yahoo.co.jp/jp/auction/1258073170) ¥18,177（定額） 終了01/04 01:36 やや傷や汚れあり・ストア
+- **Ganelin Trio** — [◇英盤 ガネリン・トリオ Ganelin Trio/Con Fuoco/LP、LR106 #U20YK2](https://auctions.yahoo.co.jp/jp/auction/k1257901531) ¥1,500（入札0） 終了01/03 21:04 中古・個人
+- **David Oliver** — [David Oliver - Ms / Friends & Strangers (A) SF-BC595](https://auctions.yahoo.co.jp/jp/auction/o1258196685) ¥550（入札0） 終了01/05 21:11 やや傷や汚れあり・個人
+- **Butch Morris** — [仏 Vendmiaire 、Butch Morris、 J.L. Chautemps、 F. Jeanneau、J. Gilson、 他／ Europamerica VDE / PAL 080](https://auctions.yahoo.co.jp/jp/auction/c1183916224) ¥5,800（定額） 終了12/31 20:53 やや傷や汚れあり・個人
+- **Butch Morris** — [RARE ORIGNAL L. Butch Morris Jef Gilson Europamerica Palm PALM 28 France1977 Hard Bop jazz modal Spiritual 寺島](https://auctions.yahoo.co.jp/jp/auction/o1229432673) ¥35,000（入札0） 終了12/31 22:39 目立った傷や汚れなし・個人
+- **Billy Bang** — [LP/BILLY BANG SEXTET/The Fire From Within/SN 1086/レコード/record](https://auctions.yahoo.co.jp/jp/auction/w1257861698) ¥2,580（入札0） 即決¥6,080 終了01/02 21:29 やや傷や汚れあり・ストア
+- **Andrea Centazzo** — [Steve Lacy,Andrea Centazzo,Kent CarterTrio Live Ictus Records ICTUS 0005](https://auctions.yahoo.co.jp/jp/auction/b1154153778) ¥6,000（入札0） 終了12/31 20:58 目立った傷や汚れなし・個人
+- **Alvin Curran** — [Alvin Curran The Works](https://auctions.yahoo.co.jp/jp/auction/s1173616443) ¥30,000（入札0） 終了01/01 12:51 やや傷や汚れあり・個人
+- **Alan Silva** — [LP Burton Greene / Alan Silva The Ongoing Y2612271525399903](https://auctions.yahoo.co.jp/jp/auction/s1257914301) ¥1,680（入札6） 終了12/31 22:40 目立った傷や汚れなし・個人
+- **Alan Silva** — [LP Burton Greene， Alan Silva， Sunny Murray Y261214170053890C](https://auctions.yahoo.co.jp/jp/auction/l1258391313) ¥980（入札0） 終了01/03 22:09 目立った傷や汚れなし・個人
+- **Akio Suzuki** — [New Sense of Hearing TAKEHISA KOSUGI ＋ AKIO SUZUKI.DUO](https://auctions.yahoo.co.jp/jp/auction/e1245429964) ¥30,000（入札0） 終了01/01 12:54 傷や汚れあり・個人
+
+## 2026-12-30（118点）
+
 - **Szentendre** — [SZENTENDRE/SZENTENDRE●LP 片面録音](https://auctions.yahoo.co.jp/jp/auction/j1230304824) ¥9,800（定額） 終了12/31 21:27 目立った傷や汚れなし・個人
 - **Syntoma** — [LP Syntoma Syntoma EM1134 EM Records /00250](https://auctions.yahoo.co.jp/jp/auction/r1176237744) ¥3,025（定額） 終了01/02 18:38 未使用・ストア
 - **Steve Beresford** — [LP★Vic Reeves / I Will Cure You / UK盤 “Dizzy” The Wonder Stuff, Steve Beresford,Han Bennink SIGH 1-11](https://auctions.yahoo.co.jp/jp/auction/u1249966851) ¥2,500（入札0） 終了01/03 22:41 目立った傷や汚れなし・個人
 - **Steve Beresford** — [英LP Steve Beresford, Tristan Honsi Double Indemnity Y9 Y /00260](https://auctions.yahoo.co.jp/jp/auction/u1211338442) ¥4,382（定額） 終了12/31 14:01 やや傷や汚れあり・ストア
 - **Steve Beresford** — [[ 10 / レコード ] Steve Beresford His Piano & Orchestra - Eleven Songs For Doris Day ( Contemporary Jazz ) Chabada - 0H7](https://auctions.yahoo.co.jp/jp/auction/g1255813279) ¥6,800（入札0） 終了01/03 23:20 やや傷や汚れあり・個人
-- **Steve Beresford** — [■即決 FREE/SPIRITUAL Steve Beresford / Pentimento Zog3 st0163 仏オリジナル スティーブ・ベレスフォード](https://auctions.yahoo.co.jp/jp/auction/h1100905711) ¥3,300（定額） 終了12/30 21:31 目立った傷や汚れなし・個人
-- **Steve Beresford** — [89年 フランス盤LP！Steve Beresford / O.S.T. / Pentimento【Cinenato / ZOG 3】スティーヴ・ベレスフォード ペンティメント サントラ](https://auctions.yahoo.co.jp/jp/auction/e1133279011) ¥3,980（入札0） 終了12/30 22:44 目立った傷や汚れなし・個人
 - **Steve Beresford** — [仏LP Steve Beresford & Anne Marie B Dancing The Line WWSLP97 Wewantsounds 未開封 /00400](https://auctions.yahoo.co.jp/jp/auction/x1187360318) ¥6,568（定額） 終了01/01 07:03 やや傷や汚れあり・ストア
-- **S.Y.P.H.** — [DIE KRUPPS / TO THE HILT ドイツ盤12” German post punk Phillip Boa & The Voodooclub Male Die Blutgruppe S.Y.P.H.](https://auctions.yahoo.co.jp/jp/auction/m1257744231) ¥3,800（入札0） 終了12/30 21:43 目立った傷や汚れなし・個人
-- **Richard Teitelbaum** — [★即決 Richard Teitelbaum With Anthony Braxton / Time Zones AL1037 FREEJAZZ/電子音楽 250822fj1 米オリジナル](https://auctions.yahoo.co.jp/jp/auction/u1197104208) ¥3,800（定額） 終了12/30 21:37 目立った傷や汚れなし・個人
 - **Richard Teitelbaum** — [Richard Teitelbaum Hiuchi-Ishi](https://auctions.yahoo.co.jp/jp/auction/x1173608523) ¥12,000（入札0） 終了01/01 12:55 やや傷や汚れあり・個人
 - **Rascal Reporters** — [新津章雄 - PETSTEP LPレコード 美品 インサート付き 細野晴臣 Rascal Reporters b](https://auctions.yahoo.co.jp/jp/auction/j1207993739) ¥8,600（定額） 終了01/05 10:34 目立った傷や汚れなし・個人
 - **Ragnar Grippe** — [◆RAGNAR GRIPPE/TEN TEMPERAMENTS (GER LP) -BIS](https://auctions.yahoo.co.jp/jp/auction/l420934153) ¥4,880（定額） 終了01/01 02:09 中古・個人
@@ -31,26 +51,16 @@
 - **Philip Glass** — [帯付LP/PHILIP GLASS/NORTH STAR/VIP-4174/レコード/record](https://auctions.yahoo.co.jp/jp/auction/v1258018705) ¥2,000（入札0） 即決¥5,500 終了12/31 21:57 やや傷や汚れあり・ストア
 - **Philip Glass** — [【LP】Philip Glass Dance Nos. 1 And 3](https://auctions.yahoo.co.jp/jp/auction/w1254226838) ¥2,200（定額） 終了01/04 00:50 目立った傷や汚れなし・個人
 - **Philip Glass** — [フィリップ・グラス Philip Glass - Facades/A Gentleman's Honour'83年UK製EP盤](https://auctions.yahoo.co.jp/jp/auction/t1222794513) ¥1,000（入札0） 終了01/01 21:21 やや傷や汚れあり・個人
-- **Philip Glass** — [PHILIP GLASS/GLASSWORKS●LP](https://auctions.yahoo.co.jp/jp/auction/w1238626568) ¥3,600（定額） 終了12/31 00:44 目立った傷や汚れなし・個人
-- **Philip Glass** — [◎激レア！極美PROMOのみQUIEX II高音質Paul Simon / Hearts And Bones◎Philip Glass Al Di Meola Nile Rodgers Steve Gadd Garfunkel](https://auctions.yahoo.co.jp/jp/auction/r1240071706) ¥7,800（入札0） 即決¥10,000 終了12/30 23:31 未使用に近い・個人
 - **Philip Glass** — [[LP] ヨーロッパ盤 Philip Glass フィリップ・グラス Dancepieces ミニマル Minimal Modern Classical](https://auctions.yahoo.co.jp/jp/auction/m1247019675) ¥3,650（入札0） 即決¥4,750 終了01/01 21:34 未使用に近い・個人
 - **Philip Glass** — [美盤/美品 80年 US ORIGINAL Philip Glass Dance Nos 1 And 3 TOM-8029 MASTERDISK RL刻印 スリーブ付 Minimal Music Avant-Garde LP](https://auctions.yahoo.co.jp/jp/auction/b1227456048) ¥3,480（入札0） 終了01/02 22:38 目立った傷や汚れなし・個人
-- **Philip Glass** — [EU盤リイシュー3LP！Philip Glass / Dance Nos. 1-5【Music On Vinyl / MOVCL057】フィリップ・グラス Lucinda Childs Minimal](https://auctions.yahoo.co.jp/jp/auction/d1250371856) ¥5,980（入札0） 終了12/30 22:35 やや傷や汚れあり・個人
 - **Philip Glass** — [Philip Glass // フィリップ・グラス Songs From Liquid Days LP](https://auctions.yahoo.co.jp/jp/auction/m1200179525) ¥1,000（入札0） 終了01/02 22:58 やや傷や汚れあり・個人
 - **Philip Glass** — [2discs LP Philip Glass Music With Changing Parts SV211 SUPERIOR VIADUCT 未開封 /00660](https://auctions.yahoo.co.jp/jp/auction/f1241567563) ¥9,332（定額） 終了01/02 05:57 未使用・ストア
 - **Philip Glass** — [◇米盤 ランサム・ウィルソン Ransom Wilson - Steve Reich/Philip Glass/Frank Becker/Debussy/Jolivet/LP、S-1-37340 #A09YK2](https://auctions.yahoo.co.jp/jp/auction/q1180827285) ¥1,100（定額） 終了01/04 09:15 中古・個人
 - **Philip Glass** — [LP Philip Glass Dance Nos. 1 And 3 202834 TOMATO /00260](https://auctions.yahoo.co.jp/jp/auction/o1230478116) ¥2,508（定額） 終了01/06 07:14 目立った傷や汚れなし・ストア
-- **Philip Glass** — [2638●Philip Glass - Songs From Liquid Days / FM 39564 / フィリップ・グラス ソングス・フロム・リキッド・デイズ / 12inch LP](https://auctions.yahoo.co.jp/jp/auction/e1224711485) ¥780（入札0） 終了12/30 21:53 やや傷や汚れあり・個人
 - **Philip Glass** — [レコード LP フィリップ・グラス PHILIP GLASS MUSIC IN TWELVE PARTS １＆２（6294）](https://auctions.yahoo.co.jp/jp/auction/o1255038640) ¥3,300（入札0） 終了01/02 20:59 目立った傷や汚れなし・ストア
 - **Philip Glass** — [Philip Glass / Glassworks / US盤 LP シュリンク](https://auctions.yahoo.co.jp/jp/auction/t1227878254) ¥3,800（入札0） 終了01/04 21:39 目立った傷や汚れなし・個人
-- **Philip Glass** — [■即決 Philip Glass / North Star VI2085 av1891 米オリジナル。](https://auctions.yahoo.co.jp/jp/auction/u1244529469) ¥3,800（定額） 終了12/30 21:31 目立った傷や汚れなし・個人
-- **Philip Glass** — [輸入LP盤 ポール・ズーコフスキー/マイケル・リースマン Philip Glass The Photographer](https://auctions.yahoo.co.jp/jp/auction/u1098179925) ¥2,000（入札0） 即決¥2,100 終了12/30 21:25 目立った傷や汚れなし・個人
-- **Philip Glass** — [[LP] V.A.(JOHN WILLIAMS、QUINCY JONES、PHILIP GLASS他) / L.A.オリンピック公式アルバム 国内帯付 CBS・ソニー 28AP 2900 ◇r80126](https://auctions.yahoo.co.jp/jp/auction/f1217348685) ¥490（入札0） 即決¥690 終了12/30 23:31 やや傷や汚れあり・ストア
-- **Philip Glass** — [フィリップ・グラス PHILIP GLASS/ノース・スターNORTH STAR●帯付LP](https://auctions.yahoo.co.jp/jp/auction/p1228937898) ¥4,200（定額） 終了12/30 23:44 目立った傷や汚れなし・個人
 - **Philip Glass** — [Philip Glass★中古LP/USオリジナル盤シュリンク付「フィリップ・グラス〜Songs From Liquid Days」](https://auctions.yahoo.co.jp/jp/auction/s1232566361) ¥1,500（定額） 終了01/05 20:21 やや傷や汚れあり・個人
 - **Philip Glass** — [◆PHILIP GLASS/THE PHOTOGRAPHER (JPN LP)](https://auctions.yahoo.co.jp/jp/auction/o220574623) ¥2,880（定額） 終了01/06 01:35 やや傷や汚れあり・個人
-- **Philip Glass** — [S'Xpress / Hey Music Lover (The Glass Cut & Red Giant Mix) なんと！Philip Glass & Daniel Millerによる豪華AcidHouse REMIX!!](https://auctions.yahoo.co.jp/jp/auction/c1135196571) ¥1,300（入札0） 即決¥1,500 終了12/31 03:00 やや傷や汚れあり・個人
-- **Philip Glass** — [★即決 VA / For Taylor Storer TS001 251104av1 米オリジ ltd200限定盤 Carla Bley Dewey Redman Steve Reich Philip Glass](https://auctions.yahoo.co.jp/jp/auction/e1206378283) ¥4,800（定額） 終了12/30 22:37 目立った傷や汚れなし・個人
 - **Philip Glass** — [【LP】Philip Glass Songs from Liquid Days ミニマルミュージック、フィリップ・グラス★david byrne,paul simon,suzanne vega 現代音楽](https://auctions.yahoo.co.jp/jp/auction/e1207281177) ¥2,800（入札0） 終了01/04 21:46 やや傷や汚れあり・個人
 - **Philip Glass** — [◆PHILIP GLASS/SONGS FROM LIQUID DAYS (HOL LP)](https://auctions.yahoo.co.jp/jp/auction/f186216932) ¥2,280（定額） 終了01/01 02:10 中古・個人
 - **Philip Glass** — [2discs LP Philip Glass - Atlanta Symphon Itaipu / The Canyon MOVCL058 Music On Vinyl 未開封 /00520](https://auctions.yahoo.co.jp/jp/auction/j1230844676) ¥8,265（定額） 終了01/01 10:01 未使用・ストア
@@ -62,7 +72,6 @@
 - **Nini Raviolette** — [So Young But So Cold / Richard Pinhas Volga Select The (Hypothetical) Prophets Avril Nini Raviolette Sir Alice](https://auctions.yahoo.co.jp/jp/auction/w407958375) ¥800（入札0） 終了01/01 21:38 やや傷や汚れあり・個人
 - **New Hippies** — [帯付/LP/SHEENA & THE ROKKETS/NEW HIPPIES/VIH-28196/レコード/record](https://auctions.yahoo.co.jp/jp/auction/u1254102163) ¥880（入札0） 即決¥2,580 終了12/31 21:06 やや傷や汚れあり・ストア
 - **New Hippies** — [LP/ シーナ&ザ・ロケッツ / NEW HIPPIES / 国内盤 帯・ライナー付き VICTOR VIH-28196 5C03N-1542](https://auctions.yahoo.co.jp/jp/auction/f1175620448) ¥367（入札0） 終了01/01 21:06 やや傷や汚れあり・ストア
-- **New Hippies** — [LP シーナ＆ロケット ニュー・ヒッピーズ SHEENA & THE ROKKETS / NEW HIPPIES](https://auctions.yahoo.co.jp/jp/auction/f1211546747) ¥2,600（定額） 終了12/31 00:45 目立った傷や汚れなし・個人
 - **New Hippies** — [シーナ＆ザ・ロケッツ / New Hippies LP 鮎川誠 ロック 帯付き](https://auctions.yahoo.co.jp/jp/auction/b1166709140) ¥1,000（定額） 終了01/01 22:46 目立った傷や汚れなし・個人
 - **New Hippies** — [傷無美盤 美ジャケ 美品 両面マト111 1984年 初年盤 シーナ＆ロケッツ LPレコード New Hippies: 帯付 鮎川誠 向井滋春 ASTROTUNES a021621](https://auctions.yahoo.co.jp/jp/auction/e1258025122) ¥3,280（定額） 終了01/04 04:20 目立った傷や汚れなし・ストア
 - **New Hippies** — [良盤 レア盤 両面マト111 1984年 シーナ＆ロケッツ Sheena The Rokkets LPレコード New Hippies: 帯付 鮎川誠 浅田孟: ASTROTUNES a016712](https://auctions.yahoo.co.jp/jp/auction/n1236975804) ¥2,980（定額） 終了01/05 01:47 目立った傷や汚れなし・ストア
@@ -74,25 +83,15 @@
 - **Michel Deneuve** — [◇伊盤 ミシェル・ドヌーヴ Michel Deneuve/L'Art Du Cristal/LP、ARN36749 #U22YK1](https://auctions.yahoo.co.jp/jp/auction/s1257916213) ¥1,500（入札0） 終了01/03 21:09 中古・個人
 - **Meredith Monk** — [◇独盤 メレディス・モンク Meredith Monk/Do You Be/LP、ECM1336 #U22YK2](https://auctions.yahoo.co.jp/jp/auction/c1257897449) ¥1,500（入札0） 終了01/03 21:10 中古・個人
 - **Meredith Monk** — [LP Meredith Monk Turtle Dreams ECM1240 ECM](https://auctions.yahoo.co.jp/jp/auction/f1257657888) ¥5,478（定額） 終了01/01 10:58 やや傷や汚れあり・ストア
-- **Mekanik Kommando** — [★即決 Mekanik Kommando Bay The Moon 蘭オリジナル](https://auctions.yahoo.co.jp/jp/auction/n1244509454) ¥7,800（定額） 終了12/30 21:34 目立った傷や汚れなし・個人
 - **Mauro Pagani** — [MAURO PAGANI MAURO PAGANI](https://auctions.yahoo.co.jp/jp/auction/b1223210179) ¥2,500（定額） 終了01/04 16:53 やや傷や汚れあり・個人
 - **Mauro Pagani** — [Mauro paganiマウロパガーニ★PFM★イタリアIta盤伊ascolto★ポスター付★premiata](https://auctions.yahoo.co.jp/jp/auction/f1224103558) ¥9,999（入札0） 終了12/31 23:27 やや傷や汚れあり・個人
 - **Mauro Pagani** — [LP Mauro Pagani Mauro Pagani GXF2041 SEVEN SEAS /00260](https://auctions.yahoo.co.jp/jp/auction/h1219197071) ¥1,628（定額） 終了01/05 16:41 やや傷や汚れあり・ストア
 - **Mauro Pagani** — [Mauro Pagani マウロ・パガーニ - Mauro Pagani 300枚限定再発ターコイズ・カラー・アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/l1231072481) ¥11,980（定額） 終了01/01 00:28 未使用・個人
 - **Mama Bea Tekielski** — [(LP) MAMA BEA TEKIELSKI POUR UN BEBE ROBOT](https://auctions.yahoo.co.jp/jp/auction/c1246797318) ¥980（入札0） 終了01/05 05:43 全体的に状態が悪い・個人
 - **Liliput** — [LiLiPUT★中古7’シングルUK盤「リリプット～Eisiger Wind」](https://auctions.yahoo.co.jp/jp/auction/x1257675705) ¥3,000（入札0） 終了01/01 20:22 やや傷や汚れあり・個人
-- **L'empire des Sons** — [新品 L'Empire Des Sons - L'Empire Des Sons (LP)(ChamberRock,NewWave)](https://auctions.yahoo.co.jp/jp/auction/f1205301343) ¥6,200（入札0） 即決¥7,200 終了12/30 21:55 未使用・個人
-- **Karin Krog & John Surman** — [■即決 John Surman Karin Krog Pierre Favre / Such Winters Of Memory ECM1254 260901ecm1 独オリジナル。](https://auctions.yahoo.co.jp/jp/auction/c1242032454) ¥11,900（定額） 終了12/30 21:46 目立った傷や汚れなし・個人
 - **Jiri Stivin** — [Tony Scott, Jiri Stivin, Rudolf Dasek / Rozhovory Club Edition](https://auctions.yahoo.co.jp/jp/auction/d1258109156) ¥1,500（入札0） 終了01/02 22:02 やや傷や汚れあり・個人
-- **Jacques Thollot** — [◆白プロモ◆MPS/欧ジャズ◆Joachim Kuhn◆Jean-Francois Jenny-Clark◆Stu Martin◆Jacques Thollot](https://auctions.yahoo.co.jp/jp/auction/k1227482456) ¥2,980（入札0） 終了12/30 21:13 やや傷や汚れあり・個人
 - **Jacques Thollot** — [Jacques Thollot ジャック・トロ - Intramusique / More Intramusique 350枚限定アナログ・レコード二枚セット](https://auctions.yahoo.co.jp/jp/auction/q1110704029) ¥10,980（定額） 終了01/04 00:27 未使用・個人
-- **Intercommunal Free Dance Music Orchestra** — [新品 Intercommunal Free Dance Music Orchestra - Vol. 4 Jo Maka (LP)(Avant-Garde,FreeJazz)](https://auctions.yahoo.co.jp/jp/auction/u1181258404) ¥7,100（入札0） 即決¥8,100 終了12/30 21:23 未使用・個人
-- **Intercommunal Free Dance Music Orchestra** — [新品 Intercommunal Free Dance Music Orchestra - Vol. 1 - Concert A Prades Le Lez (LP)(Avant-Jazz)](https://auctions.yahoo.co.jp/jp/auction/1233427471) ¥7,900（入札0） 即決¥8,900 終了12/30 21:22 未使用・個人
-- **Intercommunal Free Dance Music Orchestra** — [新品 Intercommunal Free Dance Music Orchestra - Vol. 2 - Concert A Prades Le Lez (LP)(Avant-Jazz)](https://auctions.yahoo.co.jp/jp/auction/d1233434127) ¥7,900（入札0） 即決¥8,900 終了12/30 21:43 未使用・個人
-- **Hermine** — [Hermine / The World On My Plates / '82 Belgium Crammed Discs / 12" 45rpm / 6-tracks Mini-Album / 初盤オリジナル](https://auctions.yahoo.co.jp/jp/auction/l1248552847) ¥8,900（入札0） 終了12/30 21:43 目立った傷や汚れなし・個人
 - **Hermine** — [EP HERMINE / TORTURE Veiled Woman レコード](https://auctions.yahoo.co.jp/jp/auction/w1238160745) ¥1,792（定額） 終了01/01 20:12 傷や汚れあり・個人
-- **Hermine** — [EP レコード 見本盤 SERI Hermine 7PL-95 C023](https://auctions.yahoo.co.jp/jp/auction/l1245023968) ¥700（入札0） 終了12/30 21:45 やや傷や汚れあり・個人
-- **Hermine** — [EP レコード クリア盤 Seri 石川セリ - Hermine](https://auctions.yahoo.co.jp/jp/auction/k1257656893) ¥500（入札0） 終了12/30 21:32 やや傷や汚れあり・個人
 - **Hermine** — [Hermine★中古7’EP/UK盤「ハーマイン～Torture」](https://auctions.yahoo.co.jp/jp/auction/b1257286171) ¥2,000（入札0） 終了01/05 20:29 やや傷や汚れあり・個人
 - **Hermine** — [EP 0729 見本クリヤー盤 石川セリ HERMINE 新品同様！](https://auctions.yahoo.co.jp/jp/auction/d1238663363) ¥1,200（入札0） 即決¥1,500 終了01/01 21:52 未使用に近い・個人
 - **Hermine** — [◇新品 NEW LP◇青葉市子 Ichiko Aoba / Luminescent Creatures HERMLP-003/レコード アナログ盤 2025年 通常盤 黒盤 Hermine](https://auctions.yahoo.co.jp/jp/auction/x1247435240) ¥4,000（入札0） 終了01/01 23:47 未使用・個人
@@ -102,26 +101,18 @@
 - **Hermine** — [LP Hermine Kittel Hermine Kittel 1876-1948 CO319 Court Opera Classics /00260](https://auctions.yahoo.co.jp/jp/auction/r1220245739) ¥1,628（定額） 終了12/31 16:00 やや傷や汚れあり・ストア
 - **Henri Texier** — [◆澤野工房 美品 高音質 フィル・ウッズ爆発！PHIL WOODS EUROPEAN RHYTHM MACHINE『ALIVE AND WELL IN PARIS』HENRI TEXIER DANIEL HUMAIR](https://auctions.yahoo.co.jp/jp/auction/x1258046090) ¥5,800（入札0） 即決¥6,780 終了01/02 21:47 未使用に近い・個人
 - **Henri Texier** — [国内 帯付 Toho 、Konitz、Solal／ European Episode YX-7007、Lee Konitz、Martial Solal、Henri Texier、Daniel Humair](https://auctions.yahoo.co.jp/jp/auction/w1242277744) ¥3,300（定額） 終了01/01 20:56 やや傷や汚れあり・個人
-- **Henri Texier** — [■即決 FUSION Henri Texier / Izlaz lbl6515 esj3250 仏オリジナル アンリ・テキシェ](https://auctions.yahoo.co.jp/jp/auction/k1089533700) ¥5,800（定額） 終了12/30 21:50 目立った傷や汚れなし・個人
 - **Henri Texier** — [傷無美盤 美ジャケ 1975年 国内盤 Art Farmer Phil Woods LPレWhat Happens ? 帯付 Henri Texier, Daniel Humair,ASTROTUNES a019481](https://auctions.yahoo.co.jp/jp/auction/g1237069676) ¥5,980（定額） 終了01/06 06:22 目立った傷や汚れなし・ストア
 - **Heldon** — [David Bowie-Heldon/Heroes Live★独 Rolling Stones 独占 7”/新品/Liam Gallagher/Oasis](https://auctions.yahoo.co.jp/jp/auction/k1127236353) ¥3,990（入札0） 終了12/31 23:38 未使用・個人
-- **Heldon** — [★即決 Ose / Adonia 90277 251001pr3 仏オリジナル HELDON](https://auctions.yahoo.co.jp/jp/auction/t1202035697) ¥14,800（入札0） 即決¥14,801 終了12/30 21:23 目立った傷や汚れなし・個人
-- **Gruppo Folk Internazionale** — [伊盤！GRUPPO FOLK INTERNAZIONALE『FESTA POPOLARE』(イタリア,AVANT)](https://auctions.yahoo.co.jp/jp/auction/g1244822223) ¥2,000（入札0） 終了12/30 22:07 やや傷や汚れあり・個人
 - **Gianni Marchetti** — [US盤 GIANNI MARCHETTI WILD EYE RCA VICTOR LSP4003 1LP](https://auctions.yahoo.co.jp/jp/auction/u1256220621) ¥548（入札0） 即決¥550 終了01/04 22:57 やや傷や汚れあり・ストア
 - **Gianni Marchetti** — [激レア ITALY オリジナル ■ GIANNI MARCHETTI ■ Vita Segreta Di Una Diciottenne / Il Diario Segreto Di Una Minorenne ■](https://auctions.yahoo.co.jp/jp/auction/c1240298386) ¥29,800（定額） 終了01/02 23:11 目立った傷や汚れなし・個人
 - **Gianni Marchetti** — [【中古・アナログレコード】Gianni Marchetti, I Cantori Moderni di Alessandroni / L'Occhio Selvaggio / 7インチ / HIT-1494](https://auctions.yahoo.co.jp/jp/auction/j1109325449) ¥486（入札0） 終了01/03 21:38 やや傷や汚れあり・個人
 - **Gianni Marchetti** — [0( =^・_・^)=〇☆IT.Original:LP★クーデタ★ジャンニ・マルケッティ★Colpo di Stato★Gianni Marchetti★CAM SAG 9019☆](https://auctions.yahoo.co.jp/jp/auction/n1248463380) ¥3,500（入札0） 終了01/04 21:54 目立った傷や汚れなし・個人
-- **Gianni Marchetti** — [■即決 Gianni Marchetti / OST The Wild Eye LSP-4003 260502st1 米オリジナル、Dg Srereo 「野生の眼」サントラ、ワルツ/スキャット作](https://auctions.yahoo.co.jp/jp/auction/f1228397154) ¥2,400（定額） 終了12/30 22:09 目立った傷や汚れなし・個人
-- **Gianni Marchetti** — [7” Gianni Marchetti Milano: Il Clan Dei Calabresi FLIES4550 Four Flies Records /00080](https://auctions.yahoo.co.jp/jp/auction/x1237326653) ¥3,817（定額） 終了12/31 07:13 未使用・ストア
-- **Gianni Marchetti** — [7 Gianni Marchetti Locchio Selvaggio HIT1494 SEVEN SEAS Japan Vinyl /00080](https://auctions.yahoo.co.jp/jp/auction/v1163017516) ¥1,742（定額） 終了12/31 02:25 やや傷や汚れあり・ストア
 - **Gianni Marchetti** — [仏LP Gianni Marchetti Il Magnifico Tony Carrera (Colonna Sonora Originale TRS11 Transversales Disque 未開封 /00260](https://auctions.yahoo.co.jp/jp/auction/1206488446) ¥4,258（定額） 終了01/05 03:25 やや傷や汚れあり・ストア
 - **Gianni Marchetti** — [弘田三枝子「可愛いマリア／君に涙とほほえみを」Peter De Angelis／Jean Sawyer／Gianni Marchetti／Roberto Satti ＜EP＞](https://auctions.yahoo.co.jp/jp/auction/g1180781519) ¥1,200（入札0） 終了01/04 19:22 やや傷や汚れあり・個人
 - **General Strike** — [S.P.K./HULA/GENERAL STRIKE/MYTHS 2/SYSTEM OF FLUX & ENERGIES●LP](https://auctions.yahoo.co.jp/jp/auction/o1240411555) ¥3,000（定額） 終了01/01 01:09 目立った傷や汚れなし・個人
 - **General Strike** — [System Of Flux＆Energies. / S.P.K./Hula/General Strike / オリジナル盤 Industrial Experimental](https://auctions.yahoo.co.jp/jp/auction/c1216520460) ¥2,800（入札0） 終了01/04 21:50 目立った傷や汚れなし・個人
-- **General Strike** — [D.O.A.-General Strike (Canada 1,000枚限定 7](https://auctions.yahoo.co.jp/jp/auction/n1204120694) ¥9,800（定額） 終了12/31 11:26 目立った傷や汚れなし・ストア
 - **Frank Wright Quartet** — [LP 国内 見本盤 Orig The Frank Wright Quartet / Church Number Nine フランク・ライト プロモ](https://auctions.yahoo.co.jp/jp/auction/d1224864109) ¥25,000（入札0） 終了01/05 21:20 目立った傷や汚れなし・個人
 - **Francois Rabbath** — [Francois Rabbath / Les Uns Par Les Autres / 国内盤 LP ベースの哲人](https://auctions.yahoo.co.jp/jp/auction/p1222565555) ¥3,500（入札0） 終了01/04 21:52 やや傷や汚れあり・個人
-- **Francois Rabbath** — [■即決 FREE/SPIRITUAL Francois Rabbath / Toulai Et Francois Rabbath ARN33557 esj3322](https://auctions.yahoo.co.jp/jp/auction/m1124375447) ¥15,800（定額） 終了12/30 21:37 目立った傷や汚れなし・個人
 - **Francois de Roubaix** — [FRANCOIS DE ROUBAIX/L HOMME ORCHESTRE/未開封新品](https://auctions.yahoo.co.jp/jp/auction/x1256042802) ¥6,300（入札0） 終了01/03 20:56 目立った傷や汚れなし・個人
 - **Francois de Roubaix** — [FRANCOIS DE ROUBAIX / TEVA (6450200)](https://auctions.yahoo.co.jp/jp/auction/p1254486602) ¥39,435（定額） 終了01/06 05:38 やや傷や汚れあり・ストア
 - **Francois de Roubaix** — [LES SESTERAIN OU LE MIROIR 2000 (1970・TV)／フランソワ・ドルーベ Francois de Roubaix、歌：ジル・ドリュ／仏７インチ](https://auctions.yahoo.co.jp/jp/auction/b1190654023) ¥1,500（入札0） 終了01/03 21:01 やや傷や汚れあり・個人
@@ -132,17 +123,14 @@
 - **Elisabeth Welch** — [elisabeth welch the irving berlin songbook lp](https://auctions.yahoo.co.jp/jp/auction/p1171034886) ¥2,000（入札0） 終了01/01 12:53 やや傷や汚れあり・個人
 - **Elisabeth Welch** — [LP Cleo Laine , Elisabeth Welch , Cindy-Ella (Or I Gotta Shoe) LK4559 Decca](https://auctions.yahoo.co.jp/jp/auction/e1253862245) ¥1,078（定額） 終了12/31 13:34 やや傷や汚れあり・ストア
 - **Elisabeth Welch** — [LP Elisabeth Welch Soft Lights & Sweet Music SH238 World Records](https://auctions.yahoo.co.jp/jp/auction/m1244248614) ¥308（定額） 終了01/02 02:17 やや傷や汚れあり・ストア
-- **Elisabeth Welch** — [◆ ELISABETH WELCH / Irving Berlin Songbook ◆ Verve 835491-1 ◆ V](https://auctions.yahoo.co.jp/jp/auction/e318964969) ¥1,480（定額） 終了12/30 22:08 未使用に近い・個人
 - **Elisabeth Welch** — [LP Elisabeth Welch Irving Berling songbook 8354911 Verve Digital 未開封 /00260](https://auctions.yahoo.co.jp/jp/auction/t1230844584) ¥1,078（定額） 終了01/01 11:27 未使用に近い・ストア
 - **Elisabeth Welch** — [英LP Elisabeth Welch Miss Elisabeth Welch 1933-1940 SH328 World Records /00260](https://auctions.yahoo.co.jp/jp/auction/q1213878468) ¥638（定額） 終了01/02 05:10 やや傷や汚れあり・ストア
 - **Elisabeth Welch** — [米LP Elisabeth Welch Where Have You Been SL5202 DRG Records /00260](https://auctions.yahoo.co.jp/jp/auction/m1205102661) ¥1,078（定額） 終了01/01 06:19 やや傷や汚れあり・ストア
 - **Elisabeth Welch** — [米LP Elisabeth Welch Irving Berling songbook 8354911 Verve Digital /00260](https://auctions.yahoo.co.jp/jp/auction/m1176981750) ¥2,398（定額） 終了01/01 08:15 未使用・ストア
-- **Eliete Negreiros** — [■即決 BRAZIL Eliete Negreiros / Eliete Negreiros 101404374 br11839 ブラジル・オリジナル エリエッチ・ネグレイロス](https://auctions.yahoo.co.jp/jp/auction/p1130338552) ¥4,800（定額） 終了12/30 22:07 目立った傷や汚れなし・個人
 - **Dinka** — [ジャズ 45 The Happy / Trumpets - Inka Dinka Doo / Happiness Is On Space Records 海外 即決](https://auctions.yahoo.co.jp/jp/auction/c1257948744) ¥8,418（定額） 終了01/03 01:02 やや傷や汚れあり・ストア
 - **Delired Cameleon Family** — [DELIRED CAMELEON FAMILY / MUSIQUE DU FILM VISA DE CENSURE N X DE PIERRE CLEMENTI FRANCE ORIGINAL LP](https://auctions.yahoo.co.jp/jp/auction/t1103892228) ¥4,980（定額） 終了12/31 21:14 やや傷や汚れあり・個人
 - **Delired Cameleon Family** — [Franceプログレ Org LP ▼ Delired Cameleon Family‘75フランス原盤 ▼* フレンチProg * デライアド・カメレオン・ファミリー * 仏初版 *](https://auctions.yahoo.co.jp/jp/auction/o1253285029) ¥16,480（入札0） 即決¥16,500 終了01/04 08:49 未使用に近い・個人
 - **Delired Cameleon Family** — [Delired Cameleon Family - Musique Du Film Visa De Censure NX De Pierre Clementi (LP/アルバム)](https://auctions.yahoo.co.jp/jp/auction/q1191315872) ¥18,800（定額） 終了01/01 12:57 目立った傷や汚れなし・個人
-- **Current 93** — [シュリンク付き！ベルギー盤オリジLP！93 Current 93 / Dogs Blood Rising【L.A.Y.L.A.H. Antirecords / LAY 8】カレント93 Industrial](https://auctions.yahoo.co.jp/jp/auction/w1255969060) ¥7,980（入札0） 終了12/30 22:10 目立った傷や汚れなし・個人
 - **Craig Leon** — [ARTHUR BROWN AND CRAIG LEON/THE COMPLETE TAPES OF ATOYA](https://auctions.yahoo.co.jp/jp/auction/g1229821523) ¥5,500（定額） 終了01/01 17:09 やや傷や汚れあり・個人
 - **Colette Magny** — [【HMV渋谷】COLETTE MAGNY /FREE JAZZ WORKSHOP/TRANSIT(LDX74570)](https://auctions.yahoo.co.jp/jp/auction/g1229546550) ¥12,100（定額） 終了01/04 11:51 やや傷や汚れあり・ストア
 - **Catherine Ribeiro + Alpes** — [フランス盤 Catherine Ribeiro + Alpes / (Liberts ?) アヴァン・プログレ1975年作](https://auctions.yahoo.co.jp/jp/auction/s1254765360) ¥3,500（定額） 終了01/02 00:05 目立った傷や汚れなし・個人
@@ -150,8 +138,6 @@
 - **Carnascialia** — [伊LP●CARNASCIALIA Mirto盤 地中海風土の深淵が垣間見えるカルナシャリア唯一作 M-パガーニ＆D-ストラトス参加 全曲試聴済](https://auctions.yahoo.co.jp/jp/auction/b1244895818) ¥31,500（入札0） 終了01/03 22:36 やや傷や汚れあり・個人
 - **Bjorn J:Son Lindh** — [[LP] '78米Orig / Bjorn J:Son Lindh / A Day At The Surface / Vanguard Freestyle / VSD 79434 / Fusion](https://auctions.yahoo.co.jp/jp/auction/v1258038798) ¥4,544（定額） 終了12/31 21:35 やや傷や汚れあり・個人
 - **Bjorn J:Son Lindh** — [Bjorn J:son Lindh/Cous Cous●LP](https://auctions.yahoo.co.jp/jp/auction/h1199044821) ¥2,480（定額） 終了01/01 23:27 やや傷や汚れあり・個人
-- **Bjorn J:Son Lindh** — [【レア・グルーヴ SWEDENオリジナル盤】LP / Bjorn J:Son Lindh Musik / Sonet SLP-2699](https://auctions.yahoo.co.jp/jp/auction/n1238951705) ¥3,490（定額） 終了12/30 23:42 やや傷や汚れあり・個人
-- **Bjorn J:Son Lindh** — [◆北欧◆Bjorn J:Son Lindh◆Lasse Aberg◆Rune Gustafsson◆Hawkey Franzen](https://auctions.yahoo.co.jp/jp/auction/f1247954089) ¥7,980（入札0） 終了12/30 21:52 やや傷や汚れあり・個人
 - **Bjorn J:Son Lindh** — [TRIANGULUS and BJORN J.SON LINDH●未開封LP](https://auctions.yahoo.co.jp/jp/auction/k1053313028) ¥2,800（定額） 終了12/31 21:30 未使用・個人
 - **Bjorn J:Son Lindh** — [英7” Bjorn J:Son Lindh Love Machine / Aria K10882 Atlantic /00080](https://auctions.yahoo.co.jp/jp/auction/q1199416180) ¥1,628（定額） 終了01/04 13:38 やや傷や汚れあり・ストア
 - **Bjorn J:Son Lindh** — [ISLANDS MIKE OLDFIELD v2466 KEVIN AYERS BONNIE TYLER SIMON PHILLIPS BJORN J:SON LINDH Pierre Moerlen マイク・オールドフィールド](https://auctions.yahoo.co.jp/jp/auction/f1142990662) ¥1,800（入札0） 終了01/03 21:46 傷や汚れあり・個人
@@ -159,25 +145,18 @@
 - **Arrabal** — [試聴 カナダ 7inch. ディスコ・ファンク ARRABAL ORCHESTRA / PARFUM DE GORGE □エレクトロ disco funk45 fusion house danny krivit](https://auctions.yahoo.co.jp/jp/auction/x1195030632) ¥2,500（定額） 終了01/05 21:28 やや傷や汚れあり・個人
 - **Arrabal** — [LP Hugo Del Carril Melodia De Arrabal ウーゴ・デル・カリル TANGO タンゴ](https://auctions.yahoo.co.jp/jp/auction/g1148709669) ¥2,159（入札0） 終了01/05 21:45 やや傷や汚れあり・個人
 - **Archimedes Badkar** — [[LP] スウェーデン プログレ アフロ 民族音楽 Music In Sweden 7 ボ・ハンソン Bo Hansson prog folk world afro Archimedes Badkar](https://auctions.yahoo.co.jp/jp/auction/w1258041218) ¥1,850（入札0） 即決¥2,850 終了01/04 21:34 やや傷や汚れあり・個人
-- **Archimedes Badkar** — [■即決 Archimedes Badkar / Bado Kidogo MNW91P 261110pr1 ウェーデン・オリジナル。](https://auctions.yahoo.co.jp/jp/auction/o1251491342) ¥3,900（定額） 終了12/30 22:08 目立った傷や汚れなし・個人
 - **Archimedes Badkar** — [Per Tjernberg ペール・チェーンベリ & Archimedes Badkar アルキメデス・バッカー Refill - Perfect Time 限定二枚組アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/1246690955) ¥10,980（定額） 終了01/01 00:20 未使用・個人
-- **Archimedes Badkar** — [Archimedes Badkar & Afro 70 Band スリリングなモダン・アフロ・グルーヴBado Kidogo LPアフリカン・ジャズフュージョン レアグルーヴ](https://auctions.yahoo.co.jp/jp/auction/q1023753464) ¥4,800（入札0） 終了12/30 22:41 傷や汚れあり・個人
 - **Andrew Cyrille + Milford Graves** — [【伊オリジナル】Andrew Cyrille / The Navigator /Soul Note Ted Daniel Afro Jazz スピリチュアルジャズ pharoah Sanders milford graves](https://auctions.yahoo.co.jp/jp/auction/t1241212201) ¥4,000（入札0） 即決¥6,000 終了01/02 18:18 目立った傷や汚れなし・個人
-- **Andreas Willers** — [85年 ドイツ盤LP！Andreas Willers / Gebhard Ullmann / Playful【Biber Records Bi 6250】アンドレアス・ウィラーズ ゲプハルト・ウルマン](https://auctions.yahoo.co.jp/jp/auction/q1229896321) ¥4,980（入札0） 終了12/30 22:57 やや傷や汚れあり・個人
-- **Aksak Maboul** — [[ 2LP / レコード ] Veronique Vincent & Aksak Maboul - 16 Visions Of Ex-Futur ( Avantgarde / Experimental ) Crammed Discs](https://auctions.yahoo.co.jp/jp/auction/t1244245846) ¥3,527（入札0） 終了12/30 23:21 やや傷や汚れあり・個人
 - **Aksak Maboul** — [COS (Featuring Daniel Schell, Marc Hollander= Aksak Maboul) - Babel 500枚限定リマスター再発アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/f1081318286) ¥7,980（定額） 終了01/06 00:53 未使用・個人
 - **Aksak Maboul** — [レコメン系アヴァンギャルド・ロック[Band Of Nowhere/Counting The Beats]Thinking Plague/Aksak Maboul/Etron Fou/Zamla/The Work](https://auctions.yahoo.co.jp/jp/auction/s1240188702) ¥3,600（入札0） 終了01/01 22:24 未使用に近い・個人
-- **Aksak Maboul** — [新品 AKSAK MABOUL / UNE AVENTURE DE VV (SONGSPIEL) - LIMITED VINYL (2LP)](https://auctions.yahoo.co.jp/jp/auction/q1158457058) ¥5,400（入札0） 即決¥6,400 終了12/30 21:56 未使用・個人
 
-## 2026-12-29（319点）
+## 2026-12-29（270点）
 
 - **Vienna Art Orchestra** — [Hat Hut【希少2LP】Vienna Art Orchestra The Minimalism Of Erik Satie ＊ エリック・サティのミニマリズム hat ART 2005](https://auctions.yahoo.co.jp/jp/auction/w1256090473) ¥5,000（入札0） 終了01/03 22:22 目立った傷や汚れなし・個人
 - **Vienna Art Orchestra** — [Vienna Art Orchestra - Suite For The Green Eighties Hat Hut AVANT](https://auctions.yahoo.co.jp/jp/auction/w1208930682) ¥4,800（入札0） 終了01/02 19:32 目立った傷や汚れなし・個人
-- **Video-Aventures** — [Video-Aventures Musiques Pour Garons Et Filles + Indits / Camizole Urban Sax Souffle Continu Records シュリンク付](https://auctions.yahoo.co.jp/jp/auction/e1166111290) ¥7,800（入札0） 終了12/30 21:40 未使用に近い・個人
 - **Tri-O** — [〇CD アメリカ盤 コロンビア音楽／ボレロ ロス・トリオ／ロス・パンチョス Los Tri-o/Los Panchos「Romanticos Por Siempre」(BMG) 2000](https://auctions.yahoo.co.jp/jp/auction/d1257119794) ¥1,200（入札0） 終了01/02 20:01 やや傷や汚れあり・個人
 - **Tri-O** — [〇CD アメリカ盤 コロンビア音楽／ボレロ ロス・トリオ Los Tri-o「Mi Gloria, Eres T」(BMG) 1999](https://auctions.yahoo.co.jp/jp/auction/v1257115864) ¥1,400（入札0） 終了01/02 20:57 やや傷や汚れあり・個人
 - **Total Issue** — [●GEORGES LOCATELLI /Electic Guitar (80年作/仏産Prog/Guitar/Experimental/Total Issue) ※仏盤LP【MUSICA RECORDS MUS. 3015】1980発売](https://auctions.yahoo.co.jp/jp/auction/n1189161940) ¥2,350（入札0） 終了01/02 19:14 目立った傷や汚れなし・個人
-- **Tony Hymas** — [オリジナル / Jeff Beck ジェフベック With Terry Bozzio And Tony Hymas / Jeff Beck's Guitar Shop / Epic / E 44313](https://auctions.yahoo.co.jp/jp/auction/g1211963473) ¥8,000（定額） 終了12/30 22:07 目立った傷や汚れなし・個人
 - **Tony Hymas** — [Ph.D. TONY HYMAS JIM DIAMOND SIMON PHILLIPS I WONT LET YOU DOWN IS IT SAFE トニー・ハイマス ジェフ・ベック サイモン・フィリップス](https://auctions.yahoo.co.jp/jp/auction/q1248711507) ¥5,000（入札0） 終了01/02 19:20 傷や汚れあり・個人
 - **Tony Hymas** — [STAN SULZMANN AND TONY HYMAS/KRARK●LP](https://auctions.yahoo.co.jp/jp/auction/1240400253) ¥5,500（定額） 終了01/01 01:09 目立った傷や汚れなし・個人
 - **Tony Hymas** — [■中本マリ(Mari Nakamoto)｜アフロディーテの祈り(APHRODITE) ＜LP 1979年 日本盤＞Tony Hymas, Joe Beck, Bingo Miki](https://auctions.yahoo.co.jp/jp/auction/r1107497439) ¥500（入札0） 終了01/01 22:03 やや傷や汚れあり・個人
@@ -188,8 +167,6 @@
 - **Toni Esposito** — [Toni Esposito Incontro Con](https://auctions.yahoo.co.jp/jp/auction/o1185369518) ¥2,000（定額） 終了01/02 16:42 やや傷や汚れあり・個人
 - **Thomas Almqvist** — [即決 THOMAS ALMQVIST & STEFAN BLOMQUIST Silent Travellers トーマス・アルムクヴィスト ニューエイジ フュージョン クロスオーバー](https://auctions.yahoo.co.jp/jp/auction/p1156528645) ¥8,000（定額） 終了01/01 15:22 やや傷や汚れあり・個人
 - **The Pockets** — [国内盤 STEPH POCKETS CAN'T GIVE UP FACE THE FMR063 1x12](https://auctions.yahoo.co.jp/jp/auction/e1253184540) ¥224（入札0） 終了01/02 22:10 やや傷や汚れあり・ストア
-- **The Pockets** — [Freestyle Professors / Your Pockets Been Picked / Down With The Freestyle Professors 12インチ LP レコード 5点以上落札で送料無料Z,](https://auctions.yahoo.co.jp/jp/auction/f1119268232) ¥1,200（定額） 終了12/30 21:34 やや傷や汚れあり・個人
-- **The Pockets** — [Lord Finesse / Return Of The Funky Man Remix 12EP 激渋 HIPHOP CLASSIC Showbiz & A.G. / Fat Pockets 収録 試聴](https://auctions.yahoo.co.jp/jp/auction/d1255371215) ¥380（入札0） 即決¥400 終了12/30 21:08 傷や汚れあり・個人
 - **The Pockets** — [Steph Pockets / Can't Give Up [Face The Music Records - FMR-063]](https://auctions.yahoo.co.jp/jp/auction/g1058740079) ¥799（定額） 終了01/02 00:48 やや傷や汚れあり・個人
 - **Suso Saiz** — [Ildefonso Aguilar Erosion 2017年 LP2枚組 スペイン領ランサローテ島産アンビエント JA-JA-6 Steve Roach Brian Eno Suso Saiz](https://auctions.yahoo.co.jp/jp/auction/p1182737500) ¥5,480（定額） 終了01/01 13:25 目立った傷や汚れなし・個人
 - **Super Boiro Band** — [Super Boiro Band En Super Forme Original LP Guinea Afro-funk](https://auctions.yahoo.co.jp/jp/auction/k1247159874) ¥15,000（定額） 終了01/04 00:14 目立った傷や汚れなし・個人
@@ -213,27 +190,20 @@
 - **Second Nature** — [英12” Dan Hartman Second Nature MCAT957 MCA Records /00250](https://auctions.yahoo.co.jp/jp/auction/d1199443560) ¥1,078（定額） 終了01/04 18:04 やや傷や汚れあり・ストア
 - **Second Nature** — [Dan Hartman Second Nature / I Can't Get Enough MCA US MCA 52519 201856 ROCK POP ロック ポップ レコード 7インチ 45](https://auctions.yahoo.co.jp/jp/auction/r1084182393) ¥680（定額） 終了01/01 05:52 やや傷や汚れあり・個人
 - **Second Nature** — [Utopia ： Adventures In Utopia LP // You Make Me Crazy / Second Nature / Todd Rundgren / 落札5点で送料無料](https://auctions.yahoo.co.jp/jp/auction/s762001693) ¥780（入札0） 終了01/02 22:20 傷や汚れあり・個人
-- **Savant** — [即買 ７インチアナログ盤 Vaudeville：ヴォードヴィル Mona Lisa Overdrive／Bleak Little Savant](https://auctions.yahoo.co.jp/jp/auction/g1250373210) ¥250（定額） 終了12/31 12:01 やや傷や汚れあり・個人
 - **Savant** — [レコード LP盤 12インチ THE DICKIES IDJIT SAVANT](https://auctions.yahoo.co.jp/jp/auction/w1230092255) ¥2,000（入札0） 終了01/02 22:33 やや傷や汚れあり・個人
-- **Savant** — [▲ 輸入FRANCE盤 12インチ PINK SKULL / DRUGS WILL KEEP US TOGETHER ピンクスカル 2008年 THE SAVANT GUARD SVG001 ◇r80705](https://auctions.yahoo.co.jp/jp/auction/e1236014477) ¥979（入札0） 終了12/30 23:30 目立った傷や汚れなし・ストア
 - **Savant** — [欧12” Pink Skull Drugs Will Keep Us Together SVG001 The Savant Guard /00250](https://auctions.yahoo.co.jp/jp/auction/n1182542042) ¥1,419（定額） 終了01/02 06:48 やや傷や汚れあり・ストア
 - **Sauveur Mallia** — [Sauveur Mallia Spatial Disco 2](https://auctions.yahoo.co.jp/jp/auction/x1180246636) ¥1,500（入札0） 終了01/05 19:00 やや傷や汚れあり・個人
 - **Ron Geesin** — [Ron Geesin & Roger Waters ロジャー・ウォータース Music From The Body EMS-40143 LP 帯付 レコード 国内盤 VINYL プログレ](https://auctions.yahoo.co.jp/jp/auction/r1257626904) ¥5,100（定額） 終了01/01 23:29 やや傷や汚れあり・個人
 - **Ron Geesin** — [○RON GEESIN & ROGER WATERS/MUSIC FROM THE BODY UK輸入再発盤LPレコード SHSP 4008](https://auctions.yahoo.co.jp/jp/auction/b1180608630) ¥1,800（入札0） 終了01/01 23:14 目立った傷や汚れなし・個人
-- **Ron Geesin** — [極美盤 PINK FLOYDの別の世界 ボディー Ron Geesin & Roger Waters Music From The Body OP-80214 ロジャー ウォーターズ ピンクフロイド](https://auctions.yahoo.co.jp/jp/auction/1255414679) ¥9,800（入札0） 終了12/30 22:51 やや傷や汚れあり・個人
-- **Ron Geesin** — [★即決 電子音楽 Ron Geesin / As He Stand Ron23 av1844 英オリジナル ロン・ギーシン](https://auctions.yahoo.co.jp/jp/auction/l1159958290) ¥5,800（定額） 終了12/30 22:35 目立った傷や汚れなし・個人
 - **Ron Geesin** — [Ron Geesin / Right Through UKオリジナル](https://auctions.yahoo.co.jp/jp/auction/1242602971) ¥2,500（入札0） 終了01/02 21:12 やや傷や汚れあり・個人
 - **Ron Geesin** — [【SALE】年末特別5%OFF!! RON GEESIN / RAISE OF EYEBROWS (UK-ORIGINAL)](https://auctions.yahoo.co.jp/jp/auction/p1257543788) ¥15,518（定額） 終了12/31 15:35 やや傷や汚れあり・ストア
 - **Ron Geesin** — [LP Ron Geesin, Roger Waters Music From The Body OP80214 ODEON /00260](https://auctions.yahoo.co.jp/jp/auction/g1230015746) ¥16,478（定額） 終了01/01 04:29 やや傷や汚れあり・ストア
 - **Ron Geesin** — [激レア 180g重量盤 ロン・ギーシン Ron Geesin 2008年 LPレコード A Raise Of Eyebrows 国内盤 実験音楽 Pink Floyd: ASTROTUNES a005160](https://auctions.yahoo.co.jp/jp/auction/b1236811400) ¥4,580（定額） 終了01/03 18:12 やや傷や汚れあり・ストア
 - **Ron Geesin** — [LP Ron Geesin, Roger Waters Music From The Body SHSP4008 HARVEST /00260](https://auctions.yahoo.co.jp/jp/auction/b1241054628) ¥3,828（定額） 終了01/04 06:32 やや傷や汚れあり・ストア
-- **Ron Geesin** — [■英国盤! PROG PSYCH!★RON GEESIN/RIGHT THROUGH★送料無料(条件有り)多数出品中!★オリジ名盤■](https://auctions.yahoo.co.jp/jp/auction/s1043816337) ¥6,380（入札0） 終了12/30 22:13 目立った傷や汚れなし・ストア
 - **Ron Geesin** — [Ron Geesin ロン・ギーシン - Sunday Bloody Sunday 750枚限定アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/f1081418312) ¥7,480（定額） 終了01/02 00:29 未使用・個人
 - **Ron Geesin** — [Ron Geesin ロン・ギーシン - Pot-Boilers Ron Geesin Soundtracks To Stephen Dwoskin Films 1966-1970 限定アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/u1225426252) ¥7,980（定額） 終了01/02 00:42 未使用・個人
 - **Ron Geesin** — [Ron Geesin ロン・ギーシン - Basic Maths (TV Soundtrack) 限定アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/m1139905843) ¥6,980（定額） 終了01/02 00:43 未使用・個人
-- **Ron Geesin** — [Ron Geesin ロン・ギーシン - Electrosound 限定再発スカイ・ブルー・カラー・アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/m1081416600) ¥9,880（定額） 終了12/31 00:11 未使用・個人
 - **Ron Geesin** — [Ron Geesin ロン・ギーシン - RonCycle1 The Journey Of A Melody 300枚限定CD付アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/t1083301688) ¥8,980（定額） 終了01/02 00:42 未使用・個人
-- **Roberto Musci** — [Roberto Musci ロベルト・ムッシ - Dusty Colors 限定クリアー・カラー・アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/1257387683) ¥9,880（定額） 終了12/31 00:20 未使用・個人
 - **Roberto Musci** — [Roberto Musci / Tower Of Silence 2LP Music From Memory MFM014 2016 Netherlands Experimental Ambient Tribal](https://auctions.yahoo.co.jp/jp/auction/r1252908502) ¥9,800（定額） 終了01/04 21:21 目立った傷や汚れなし・個人
 - **Piirpauke** — [Piirpauke - Zerenade レコード LP Jazz-Rock Folk Rock](https://auctions.yahoo.co.jp/jp/auction/x1121626286) ¥2,100（入札0） 終了01/01 22:46 やや傷や汚れあり・個人
 - **Piirpauke** — [◆PIIRPAUKE/LIVE IN EUROPE (GER 2LP) -Sakari Kukko](https://auctions.yahoo.co.jp/jp/auction/d355401790) ¥2,880（定額） 終了01/01 00:40 やや傷や汚れあり・個人
@@ -242,7 +212,6 @@
 - **Paulinho Nogueira** — [PAULINHO NOGUEIRA SAMBAS DE ONTEM E DE HOJE 良好](https://auctions.yahoo.co.jp/jp/auction/v457540994) ¥17,820（入札0） 終了01/04 20:33 中古・個人
 - **Pauline Oliveros** — [LP/John Cage, Pauline Oliveros, Ben Johnston / Bertram Turetzky/The Contemporary Contrabass/H-71237/レコード/record](https://auctions.yahoo.co.jp/jp/auction/u1258032705) ¥880（入札0） 即決¥3,080 終了12/31 21:30 やや傷や汚れあり・ストア
 - **Osterdalsmusikk** — [TORGRIM SOLLID オリジナル ノルウェーMAI OSTERDALSMUSIKK](https://auctions.yahoo.co.jp/jp/auction/t1204602430) ¥3,850（入札0） 終了01/03 21:11 やや傷や汚れあり・ストア
-- **Occident** — [美盤LP帯付！米川敏子 山屋清 箏 里を詩う Denon FUNK TOSHIKO YONEKAWA KIYOSHI YAMAYA TAPESTRY KOTO & THE OCCIDENT COUNTRY 1976 JAPAN](https://auctions.yahoo.co.jp/jp/auction/p1234538265) ¥25,000（入札0） 終了12/30 21:21 目立った傷や汚れなし・個人
 - **Occident** — [【国内盤 / LP】 米川敏子 & 山屋清 / Tapestry Koto & The Occident Country / 琴 里を詩う 【クロスオーバーの世界/杉本喜代志/WP-7012】](https://auctions.yahoo.co.jp/jp/auction/c1258111827) ¥22,500（入札0） 終了01/03 22:47 目立った傷や汚れなし・個人
 - **Occident** — [Orig 美盤 箏 里を詩う / 山屋清 Kiyoshi Yamaya Tapestry : Koto & The occident COUNTRY '76 WP-7012 withOBI 和ジャズ japanesejazz](https://auctions.yahoo.co.jp/jp/auction/t1205196645) ¥32,800（入札0） 終了01/03 23:54 やや傷や汚れあり・個人
 - **Occident** — [Orig 美盤 箏 海を詩う / 山屋清 Kiyoshi Yamaya Tapestry : Koto & The occident SEA '76 WP-7010 with OBI 和ジャズ japanesejazz](https://auctions.yahoo.co.jp/jp/auction/m1205201429) ¥42,800（入札0） 終了01/03 23:54 やや傷や汚れあり・個人
@@ -255,23 +224,16 @@
 - **Nurse With Wound** — [UK盤 1989年 限定1000枚 LP 初期3枚からの編集コンピ Nurse With Wound Present The Sisters Of Pataphysics Idle Hole Records Mirror Two](https://auctions.yahoo.co.jp/jp/auction/j1256237967) ¥5,800（入札0） 終了01/03 21:40 目立った傷や汚れなし・個人
 - **Nurse With Wound** — [Nurse With Wound / Who Can I Turn To Stereo / 2LP+CD Box / Nordung / NOR VI 限定盤 ナース・ウィズ・ウーンド エクスペリメンタル](https://auctions.yahoo.co.jp/jp/auction/j1230514559) ¥15,000（入札0） 終了01/02 21:08 未使用に近い・個人
 - **Nurse With Wound** — [Gyllenskld, Geijerstam And Friends / Live At Bar Maldoror U.K.LP Nurse With Wound](https://auctions.yahoo.co.jp/jp/auction/r1222936200) ¥7,800（入札0） 終了01/01 21:34 目立った傷や汚れなし・個人
-- **Nurse With Wound** — [■即決 Iskra / Allemansratt eefj0579 スウェーデン・オリジ NURSE WITH WOUNDリスト掲載 Archimedes Badkar](https://auctions.yahoo.co.jp/jp/auction/m1072591042) ¥8,800（定額） 終了12/30 22:16 目立った傷や汚れなし・個人
-- **Nurse With Wound** — [★即決 150 Murderous Passions / The 150 Murderous Passions UD09 260524nw1 英盤、80年歳の再発盤 Nurse with Wound](https://auctions.yahoo.co.jp/jp/auction/t1230752997) ¥19,800（定額） 終了12/30 22:35 目立った傷や汚れなし・個人
 - **Nurse With Wound** — [1996年 UK オリジナル Nurse With Wound & Stereolab Crumb Duck 10インチ レコード アナログ](https://auctions.yahoo.co.jp/jp/auction/v1223550287) ¥35,000（定額） 終了01/02 21:29 やや傷や汚れあり・個人
-- **Nurse With Wound** — [【ハーシュノイズ】THE NEW BLOCKADERS/CHANGEZ LES BLOCKEURS/廃盤Ltd.99 BOX/TNB/MERZBOW/MASONNA/NURSE WITH WOUND/GEROGERIGEGEGE](https://auctions.yahoo.co.jp/jp/auction/p1195792627) ¥35,000（入札0） 即決¥39,800 終了12/30 21:08 未使用に近い・個人
 - **Nurse With Wound** — [NURSE WITH WOUND / STEREOLAB☆Crumb Duck☆貴重96年UK限定50枚再発ピンクLP☆](https://auctions.yahoo.co.jp/jp/auction/q1077360730) ¥19,800（定額） 終了01/04 05:19 やや傷や汚れあり・ストア
-- **Nurse With Wound** — [★即決 Iskra / Allemansratt 0465 Nurse with Wound リスト掲載 FREE JAZZ Swedenオリジナル](https://auctions.yahoo.co.jp/jp/auction/r1047788965) ¥12,800（定額） 終了12/30 22:38 目立った傷や汚れなし・個人
 - **Nurse With Wound** — [Nurse With Wound - Who Can I Turn To Stereo (Box) [Limited Edition] (Can) 海外 即決](https://auctions.yahoo.co.jp/jp/auction/b1257806016) ¥102,077（定額） 終了01/02 01:47 未使用・ストア
-- **Mkwaju Ensemble** — [Mkwaju Ensemble (Featuring Joe Hisaishi 久石 譲, Midori Takada 高田みどり 他) - Mkwaju 限定リマスター再発アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/b1145346396) ¥9,880（定額） 終了12/31 00:12 未使用・個人
 - **Michael Ranta** — [一柳彗, Michael Ranta, 小杉武久(=The Taj-Mahal Travellers)Improvisation Sep.1975 2002年再発 現代音楽](https://auctions.yahoo.co.jp/jp/auction/t1255164082) ¥3,800（入札0） 終了01/03 19:12 目立った傷や汚れなし・個人
 - **Michael Ranta** — [Toshi Ichiyanagi,Michael Ranta,Takehisa Kosugi (=The Taj-Mahal Travellers)Improvisation Sep.1975 500枚限定再発アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/h1187112962) ¥8,980（定額） 終了01/03 00:23 未使用・個人
 - **Michael Nyman** — [LP 美品 MICHAEL NYMAN マイケル・ナイマン/THE KISS AND OTHER MOVEMENTS[国内初版1985年盤(英origと同年):帯:解説付き:Polydor 28MM0460]](https://auctions.yahoo.co.jp/jp/auction/l1237927078) ¥3,000（定額） 終了01/05 07:10 目立った傷や汚れなし・個人
-- **Michael Nyman** — [Michael Nyman / マイケル・ナイマン LP 日本盤](https://auctions.yahoo.co.jp/jp/auction/j1252447235) ¥3,480（入札0） 終了12/30 22:01 やや傷や汚れあり・個人
 - **Michael Nyman** — [LP Michael Nyman Draughtsmans Contract CAS1158 CHARISMA](https://auctions.yahoo.co.jp/jp/auction/f1253452525) ¥2,508（定額） 終了01/05 06:03 やや傷や汚れあり・ストア
 - **Michael Nyman** — [【HMV渋谷】MICHAEL NYMAN/キス・アンド・アザー・ムーヴメンツ(28MM0460)](https://auctions.yahoo.co.jp/jp/auction/v1254739804) ¥3,520（定額） 終了12/31 13:22 やや傷や汚れあり・ストア
 - **Michael Nyman** — [英LP Michael Nyman Michael Nyman SHEET1 PIANO /00260](https://auctions.yahoo.co.jp/jp/auction/r1177023170) ¥7,678（定額） 終了01/02 03:16 やや傷や汚れあり・ストア
 - **Michael Naura** — [Michael Naura / Vanessa](https://auctions.yahoo.co.jp/jp/auction/t1107212912) ¥18,000（定額） 終了01/04 21:30 やや傷や汚れあり・個人
-- **Michael Naura** — [251236 MICHAEL NAURA QUINTET / European Jazz Sounds(LP)](https://auctions.yahoo.co.jp/jp/auction/d1193717938) ¥16,498（入札0） 終了12/30 22:59 未使用・ストア
 - **Metabolist** — [７EP/米シアトルのエクスペリメンタル/ノイズ[Climax Golden Twins/same]アヴァンギャルド・ロック/This Heat/Faust/Metabolist](https://auctions.yahoo.co.jp/jp/auction/c1253915941) ¥2,700（入札0） 終了01/01 23:08 未使用に近い・個人
 - **Mauro Pagani** — [☆未開封シールド☆5205 901【Italy盤】Demetrio Stratos, Mauro Pagani, Paolo Tofani / Rock And Roll Exibition](https://auctions.yahoo.co.jp/jp/auction/u1162272186) ¥6,000（入札0） 終了12/31 20:56 未使用・個人
 - **Mauro Pagani** — [Demetrio Stratos デメトリオ・ストラトス / Mauro Pagani / Paolo Tofani 他 - Rock And Roll Exibition 限定再発アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/f1119435845) ¥5,980（定額） 終了01/06 00:41 やや傷や汚れあり・個人
@@ -281,14 +243,10 @@
 - **Mary Lou Williams** — [米atlantic【黒銀mono / USオリジナル溝】★ Mary Lou Williams, Barbara Carroll Ladies of Jazz ★ ピアノ・トリオ名演](https://auctions.yahoo.co.jp/jp/auction/t1153869635) ¥3,410（入札0） 終了01/03 22:09 やや傷や汚れあり・個人
 - **Mary Lou Williams** — [Messin' 'Round In Montmartre / Mary Lou Williams, Buck Clayton Storyville LP 906 original盤 美盤](https://auctions.yahoo.co.jp/jp/auction/x1229536553) ¥7,800（入札0） 終了01/03 21:39 目立った傷や汚れなし・個人
 - **Mary Lou Williams** — [英7 Mary Lou Williams Chuck-a-lunk Jug WI311 SUE /00080](https://auctions.yahoo.co.jp/jp/auction/q1171829541) ¥7,678（定額） 終了01/03 18:23 やや傷や汚れあり・ストア
-- **Mary Lou Williams** — [O149 美盤 LP Count Basie & Joe Williams/Dizzy Gillespie & Mary Lou Williams カウント・ベイシー At Newport Verve Records MV 2620](https://auctions.yahoo.co.jp/jp/auction/w1246401204) ¥2,500（入札0） 終了12/30 21:19 目立った傷や汚れなし・個人
 - **Mary Lou Williams** — [米10 Mary Lou Williams Rehearsal - One FP32 FOLKWAYS /00200](https://auctions.yahoo.co.jp/jp/auction/e1146130725) ¥4,294（定額） 終了12/31 15:50 やや傷や汚れあり・ストア
 - **Mary Lou Williams** — [LP J.C. Heard / Mary Lou Williams Cafe Society ORI210 Onyx Records](https://auctions.yahoo.co.jp/jp/auction/g1249821826) ¥858（定額） 終了01/04 13:02 目立った傷や汚れなし・ストア
 - **Mary Lou Williams** — [◎希少10インチ DG / Mary Lou Williams, Al Haig / Piano Moderns / Prestige 1953年USオリジナル ピアノ Roy Haynes レア](https://auctions.yahoo.co.jp/jp/auction/l1151905831) ¥25,000（入札0） 終了01/02 22:49 傷や汚れあり・個人
-- **Mary Lou Williams** — [★☆★VA:♪JAZZ Vol.9:PIANO★Earl Hines/Lennie Tristano/Mary Lou Williams/Fats Waller/etc★Folkways FJ 2809★US盤★LP★☆★](https://auctions.yahoo.co.jp/jp/auction/r1117393433) ¥2,800（入札0） 終了12/30 22:09 目立った傷や汚れなし・個人
 - **Mary Lou Williams** — [Piano Portraits, Vol 3 - Swingin' For Joy - LP/ Mary Lou Williams,Johnny Guarnieri,Art Tatum,Earl Hines,James P,Affinity,UK,1986年](https://auctions.yahoo.co.jp/jp/auction/f1248021595) ¥2,400（入札0） 終了01/01 22:39 やや傷や汚れあり・個人
-- **Mary Lou Williams** — [A LIVE JAZZ FESTIVAL RECORDING / DUKE ELLINGTON , EARL HINES , BILLY TAYLOR , MARY LOU WILLIAMS , CHARLES BELL 他](https://auctions.yahoo.co.jp/jp/auction/u1091641152) ¥900（入札0） 終了12/30 21:26 目立った傷や汚れなし・個人
-- **Mary Lou Williams** — [231158 MARY LOU WILLIAMS... / Jazz Variations Vol. 2(LP)](https://auctions.yahoo.co.jp/jp/auction/b1128238440) ¥2,736（入札0） 終了12/30 22:15 目立った傷や汚れなし・ストア
 - **Mary Lou Williams** — [英LP Mary Lou Williams Roll Em Mary Lou: The Pioneering Mary Lou Williams CRSLP1613 Acrobat /00260](https://auctions.yahoo.co.jp/jp/auction/s1180009834) ¥5,112（定額） 終了01/05 19:15 未使用・ストア
 - **Mary Lou Williams** — [KANSAS CITY PIANO / count basie pete johnson jay Mcshann mary lou williams LP DECCA](https://auctions.yahoo.co.jp/jp/auction/v1053158235) ¥3,190（定額） 終了01/05 13:46 目立った傷や汚れなし・ストア
 - **Lost Gringos** — [★超音波洗浄済み★ LOST GRINGOS 独オリジ troca troca 美品 atatak WR24 エクスペリメンタル 検 じゃがたら](https://auctions.yahoo.co.jp/jp/auction/o1254363454) ¥3,000（定額） 終了01/02 19:27 目立った傷や汚れなし・個人
@@ -296,7 +254,6 @@
 - **Lino Capra Vaccina** — [Keith & Julie Tippett/Lino Capra Vaccina/Paolo Tofani-A Mid Autumn's Night Dream 限定ダーク・ブルー・カラー・アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/l1167659920) ¥9,880（定額） 終了01/04 00:24 未使用・個人
 - **Lindsay Cooper** — [３枚で送料無料【英Re】News From Babel/Letters Home (Chris Cutler, Lindsay Cooper, Robert Wyatt, etc)](https://auctions.yahoo.co.jp/jp/auction/f1228363726) ¥6,498（入札0） 終了01/02 22:56 目立った傷や汚れなし・個人
 - **Lindsay Cooper** — [Henry Cow Unrest 81年 日本VIRGIN LP ヘンリーカウ アンレスト Fred Frith Chris Cutler Tim Hodgkinson John Greaves Lindsay Cooper](https://auctions.yahoo.co.jp/jp/auction/1225974657) ¥6,000（入札0） 終了01/03 21:29 やや傷や汚れあり・個人
-- **Limpe Fuchs** — [ジャンク PL-161 LIMPE FUCHS AMOR ジャズ](https://auctions.yahoo.co.jp/jp/auction/t1247683973) ¥2,495（入札0） 終了12/30 22:27 全体的に状態が悪い・ストア
 - **Leonie** — [MONDO GROSSO FIRE & ICE ep 12インチ 2枚組 45RPM AIJL 5232-3 モンド・グロッソ 大沢伸一 Leonie Laws Switch a476](https://auctions.yahoo.co.jp/jp/auction/d1255966750) ¥1,000（定額） 終了12/31 20:01 目立った傷や汚れなし・個人
 - **Leonie** — [独2discs LP Leonie Rysanek Das Leonie Rysanek Album 1C14729115051M DACAPO /00660](https://auctions.yahoo.co.jp/jp/auction/h1212376800) ¥966（定額） 終了01/03 03:54 やや傷や汚れあり・ストア
 - **Leonie** — [英LP Wagner, George London, Leonie Flying Dutchman Highlights SDD439 ACE OF DIAMONDS /00260](https://auctions.yahoo.co.jp/jp/auction/h1175537024) ¥528（定額） 終了01/04 08:23 目立った傷や汚れなし・ストア
@@ -315,40 +272,27 @@
 - **Juan Hidalgo** — [Juan Hidalgo / Una Voz (Un Etcetera) / LP / Alga Marghen / H 13VocSon040 限定盤 エクスペリメンタル 音声詩 サウンド・ポエトリー](https://auctions.yahoo.co.jp/jp/auction/n1224499735) ¥3,000（入札0） 終了01/02 21:09 目立った傷や汚れなし・個人
 - **Juan Hidalgo** — [LP Juan Hidalgo Rrose Selavy TRANS5 Discos Transgenero 未開封 /00260](https://auctions.yahoo.co.jp/jp/auction/x1224696964) ¥5,544（定額） 終了01/04 16:49 未使用・ストア
 - **Jon Hassell** — [LP/Jon Hassell/Brian Eno/Fourth World Vol. 1/Possible Musics/美盤/D-00539](https://auctions.yahoo.co.jp/jp/auction/p1253320404) ¥5,000（定額） 終了01/02 00:15 やや傷や汚れあり・個人
-- **Jon Hassell** — [★即決 アンビエント Jon Hassell Brian Eno / Fourth World Vol1 Possible Musics EGS107 nw3382 米オリジナル、Sterling刻印](https://auctions.yahoo.co.jp/jp/auction/o1142644930) ¥7,800（定額） 終了12/30 22:33 目立った傷や汚れなし・個人
 - **Jon Hassell** — [2discs LP Jon Hassell, Farafina Flash Of The Spirit (2lp+cd) GBLP087 TAK:TIL 未開封](https://auctions.yahoo.co.jp/jp/auction/v1256231588) ¥6,927（定額） 終了01/05 06:18 未使用・ストア
 - **Jon Hassell** — [3discs CD Jon Hassell Pentimento Trilogy (国内流通仕様盤 解説書封入) BRNDEYA13CD NDEYA 紙ジャケ 未開封](https://auctions.yahoo.co.jp/jp/auction/x1257665847) ¥6,050（定額） 終了01/01 07:48 未使用・ストア
-- **Jon Hassell** — [CD Jon Hassell Listening To Pictures (Pentimento Volume One) NDEYA1CDR NDEYA 紙ジャケ 未開封](https://auctions.yahoo.co.jp/jp/auction/1248321625) ¥3,069（定額） 終了12/31 01:16 未使用・ストア
-- **Jon Hassell** — [Jon Hassell, 808 State / Voiceprint 前衛トランペッターJon Hassellの楽曲を808 STATEがリミックスした1990年リリースの12インチ!!!](https://auctions.yahoo.co.jp/jp/auction/e1140796339) ¥4,800（入札0） 即決¥5,000 終了12/31 03:58 やや傷や汚れあり・個人
-- **Jon Hassell** — [CD Jon Hassell Seeing Through Sound (Pentimento Volume Two) NDEYA7CDR NDEYA 紙ジャケ 未開封](https://auctions.yahoo.co.jp/jp/auction/b1248325822) ¥3,069（定額） 終了12/31 01:03 未使用・ストア
 - **Jon Hassell** — [欧2LP Jon Hassell Psychogeography NDEYA9LP Ndeya /00520](https://auctions.yahoo.co.jp/jp/auction/n1178933480) ¥7,118（定額） 終了01/01 14:39 未使用・ストア
 - **Jon Hassell** — [◆DAVID SYLVIAN/BRILLIANT TREES (JPN LP) -坂本龍一, Holger Czukay/CAN, Jon Hassell, Mark Isham, Kenny Wheeler, Japan](https://auctions.yahoo.co.jp/jp/auction/t1068601546) ¥2,380（入札0） 終了01/01 01:59 やや傷や汚れあり・個人
-- **Jon Appleton** — [★即決 Jon Appleton / The World Music Theatre Of Jon Appleton FTS33437 251110av1 米オリジナル](https://auctions.yahoo.co.jp/jp/auction/n1206949309) ¥28,000（定額） 終了12/30 22:43 目立った傷や汚れなし・個人
 - **Jon Appleton** — [【国内盤LP】 JON APPLETON & DON CHERRY / HUMAN MUSIC / SR 3174 /ジョン・アップルトン / ドン・チェリー](https://auctions.yahoo.co.jp/jp/auction/u1217453102) ¥6,500（入札0） 終了12/31 22:22 目立った傷や汚れなし・個人
 - **Jean-Pierre Bottura** — [■フレンチ LIBRARY!★JEAN PIERRE BOTTURA/DANCE JAZZ MODERNE★送料無料(条件有り)多数出品中!★オリジナル名盤■](https://auctions.yahoo.co.jp/jp/auction/h1039951050) ¥13,200（入札0） 終了01/01 22:15 目立った傷や汚れなし・ストア
 - **Iskra** — [ISKRA / ISKRA U.S.Original LP Canadian thrash black metal](https://auctions.yahoo.co.jp/jp/auction/e1136932202) ¥4,800（入札0） 終了01/03 21:17 目立った傷や汚れなし・個人
 - **Iskra** — [LP Olga Anna Markowska Iskra MIALP060 MIASMAH 未開封 /00080](https://auctions.yahoo.co.jp/jp/auction/f1240528636) ¥7,008（定額） 終了01/01 11:30 未使用・ストア
-- **Iskra** — [ORDER OF THE VULTURE / Death Disciple LP ISKRA DETERRORFORMED DARKTHRONE BLACK THRASH DEATH METAL ブラックデススラッシュメタル](https://auctions.yahoo.co.jp/jp/auction/c1017085830) ¥2,500（入札0） 終了12/30 22:48 未使用・個人
 - **Hydravion** — [LP Hydravion Hydravion COB37012 COBRA](https://auctions.yahoo.co.jp/jp/auction/s1246387303) ¥3,828（定額） 終了01/05 05:21 やや傷や汚れあり・ストア
 - **Human Arts Ensemble** — [【稀少2枚セット】The Human Arts Ensemble Live Vol.１&Ⅱ/ Charles Bobo Shaw Jr. / 独 Circle盤 / フリージャズ LP レコード](https://auctions.yahoo.co.jp/jp/auction/j1254227011) ¥6,000（入札0） 即決¥7,000 終了01/05 10:51 目立った傷や汚れなし・個人
-- **Human Arts Ensemble** — [Charles Bobo Shaw / Human Arts Ensemble - Concere Ntasiah - Universal Justice ■](https://auctions.yahoo.co.jp/jp/auction/1136523224) ¥15,000（定額） 終了12/31 10:26 中古・個人
 - **Human Arts Ensemble** — [LP イタリア輸入盤 美品美盤 チャールス・ボボ・ショウ Charles Bobo Shaw Human Arts Ensemble 「Junk Trap」78年 伊 Black SaintBSR 0021](https://auctions.yahoo.co.jp/jp/auction/l1187354309) ¥1,800（入札0） 終了01/04 21:24 目立った傷や汚れなし・個人
 - **Human Arts Ensemble** — [仏LP Human Arts Ensemble Directs Sa Funky Donkey Vol. 1 WWSLP085 Wewantsounds 未開封 /00260](https://auctions.yahoo.co.jp/jp/auction/e1187354453) ¥6,121（定額） 終了01/01 06:19 やや傷や汚れあり・ストア
-- **Human Arts Ensemble** — [【ハイブリッド洗浄】3点以上で送料無料 HUMAN ARTS ENSEMBLE ヒューマンアーツアンサンブル AF1039 US盤 LPレコード s0a3608](https://auctions.yahoo.co.jp/jp/auction/b1227888029) ¥8,500（入札0） 終了12/30 22:06 傷や汚れあり・ストア
-- **Human Arts Ensemble** — [【ハイブリッド洗浄】3点以上で送料無料 ヒューマンアーツアンサンブル Human Arts Ensemble 米盤LP 希少フリージャズ s0a3609](https://auctions.yahoo.co.jp/jp/auction/n1227896473) ¥7,000（入札0） 終了12/30 22:20 傷や汚れあり・ストア
-- **H.N.A.S.** — [86年 ドイツ盤LP！H.N.A.S. / Kuttel Im Frost【Dom / DOM V 77-04】Hirsche Nicht Aufs Sofa Christoph Heemann アヴァンギャルド](https://auctions.yahoo.co.jp/jp/auction/h1243669626) ¥19,800（入札0） 終了12/30 22:13 やや傷や汚れあり・個人
 - **Guy Pedersen** — [UK盤 GUY PEDERSEN INDIAN POP BASS BLOW UP BU020 1x7 □](https://auctions.yahoo.co.jp/jp/auction/w1255000065) ¥281（入札0） 終了01/02 22:56 やや傷や汚れあり・ストア
 - **Guy Pedersen** — [UK盤 GUY PEDERSEN INDIAN POP BASS BLOW UP BU020 1x7 □](https://auctions.yahoo.co.jp/jp/auction/s1255004838) ¥281（入札0） 終了01/02 22:43 やや傷や汚れあり・ストア
 - **Guy Pedersen** — [即決！Guy Pedersen / Indian Pop Bass [7”] 再発盤 rare groove free soul](https://auctions.yahoo.co.jp/jp/auction/v1247833055) ¥1,100（定額） 終了12/31 23:21 傷や汚れあり・個人
 - **Guy Pedersen** — [LP Jean-Pierre Rampal / Alexandre Lagoya / Claude Bolling, Guy Pedersen, Daniel Humair Picnic Suite 28AC1423 CBS SONY /00260](https://auctions.yahoo.co.jp/jp/auction/g1162347642) ¥1,078（定額） 終了12/31 15:56 目立った傷や汚れなし・ストア
 - **Gavin Bryars** — [Gavin Bryars/Brian Eno/David Toop/Michael Nyman/Harold Budd他 - The Complete Obscure Records Collection 限定再発十枚組レコード](https://auctions.yahoo.co.jp/jp/auction/e1119664358) ¥89,880（定額） 終了01/02 00:43 未使用・個人
-- **Gavin Bryars** — [241941 Tom Phillips / Gavin Bryars / Fred Orton / Irma(LP)](https://auctions.yahoo.co.jp/jp/auction/u1048566126) ¥10,876（入札0） 終了12/30 22:25 目立った傷や汚れなし・ストア
 - **Francesco Messina** — [Raul Lovisoni / Francesco Messina Prati Bagnati Del Monte Analogo](https://auctions.yahoo.co.jp/jp/auction/o1246798657) ¥5,400（定額） 終了01/04 17:14 やや傷や汚れあり・個人
-- **Forkladd Gud** — [LP Lars-Erik Larsson, Elisabeth S Forkladd Gud SLT33146 Swedish Society Disc /00260](https://auctions.yahoo.co.jp/jp/auction/c1227479311) ¥1,408（定額） 終了12/31 01:03 目立った傷や汚れなし・ストア
 - **Finis Africae** — [Javier Bergia Eclipse 2014年 LPレコード Emotional Rescue ERC020 スペイン産フォーク/ニューエイジ/バレアリック Finis Africae](https://auctions.yahoo.co.jp/jp/auction/u1183181377) ¥4,380（定額） 終了01/01 13:24 未使用・個人
 - **Fast Forward** — [US盤 Fast Forward S/T KING OF THE MONSTERS KOTM18 1LP](https://auctions.yahoo.co.jp/jp/auction/f1248454286) ¥878（入札0） 即決¥880 終了12/31 22:47 目立った傷や汚れなし・ストア
 - **Fast Forward** — [LP・US☆ファスト・フォワード / FAST FORWARD / サントラ](https://auctions.yahoo.co.jp/jp/auction/s1121154021) ¥590（定額） 終了01/04 22:32 目立った傷や汚れなし・個人
-- **Fast Forward** — [Quazar / (Fast Forward) Into The Future アッパー ハードコア・サウンド 12 試聴](https://auctions.yahoo.co.jp/jp/auction/b1154857467) ¥50（入札0） 即決¥70 終了12/30 21:14 傷や汚れあり・個人
 - **Fast Forward** — [FAST FORWARD - never felt this way 12inch](https://auctions.yahoo.co.jp/jp/auction/f1216888182) ¥935（定額） 終了01/02 21:22 目立った傷や汚れなし・個人
 - **Fast Forward** — [Fast Forward / V.A. SOUNDTRACK (LP) クインシー・ジョーンズ 国内盤 P-13102](https://auctions.yahoo.co.jp/jp/auction/u1149807503) ¥2,000（入札0） 終了01/02 22:52 やや傷や汚れあり・個人
 - **Fast Forward** — [FAST FORWARD MUSIC FROM THE MOTION PICTURE SOUNDTRACK /LP/FREEEZ ,I.O.U. にそっくり PLUS,SHOWDOWN/JELLYBEAN/Palms Tracks](https://auctions.yahoo.co.jp/jp/auction/s1177277392) ¥1,400（定額） 終了01/01 23:10 やや傷や汚れあり・個人
@@ -363,13 +307,9 @@
 - **Fast Forward** — [7インチ Teacha Dee / Mr. Glamarus Smoke And Fly / The System NONE Fast Forward](https://auctions.yahoo.co.jp/jp/auction/m1244254913) ¥858（定額） 終了01/02 01:14 目立った傷や汚れなし・ストア
 - **Fast Forward** — [ベルギー12 Michel De Hey, Literon Keep On Movin (Fast Forward Dance Parade Anthem) 541416501061 541 /00250](https://auctions.yahoo.co.jp/jp/auction/u1165634871) ¥603（定額） 終了01/04 12:57 やや傷や汚れあり・ストア
 - **Fast Forward** — [Efrat Alony エフラット・アロニー - Handel Fast Forward 限定アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/u1147403594) ¥9,880（定額） 終了01/05 00:07 未使用・個人
-- **Fast Forward** — [欧7” Joey Fever Black With A Blast FFS001 Fast Forward Sound /00047](https://auctions.yahoo.co.jp/jp/auction/x1177707165) ¥658（定額） 終了12/31 01:02 未使用・ストア
 - **E-Guijecri** — [E.Guijecri - S/T AVANT](https://auctions.yahoo.co.jp/jp/auction/v731835468) ¥3,000（入札0） 終了01/02 19:32 目立った傷や汚れなし・個人
 - **Dog Faced Hermans** — [LP Dog Faced Hermans Everyday Timebomb MEG038 MEGAPHONE 未開封 /00260](https://auctions.yahoo.co.jp/jp/auction/k1236377423) ¥6,761（定額） 終了01/01 15:23 未使用・ストア
 - **Derek Bailey & Han Bennink** — [Derek Bailey & Han Bennink - Derek Bailey & Han Bennink 限定リマスター再発二枚組アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/m1122035817) ¥8,980（定額） 終了01/04 00:10 未使用・個人
-- **Denny Zeitlin** — [LP/SYZYGY (Denny Zeitlin, George Marsh, Ratzo B. Harris)/SYZYGY/1759-A/レコード/record](https://auctions.yahoo.co.jp/jp/auction/w1252771298) ¥1,500（入札0） 終了12/30 21:08 やや傷や汚れあり・ストア
-- **Denny Zeitlin** — [US盤LP！Denny Zeitlin / Homecoming 1986年作【Living Music / LM0011】ジャズ・ピアノ Post Bop, Bossa Nova ポスト・バップ ボサノヴァ](https://auctions.yahoo.co.jp/jp/auction/1239264709) ¥1,880（入札0） 終了12/30 22:09 やや傷や汚れあり・個人
-- **Denny Zeitlin** — [LP Denny Zeitlin Home Coming C28Y5057PROMO LIVING MUSIC プロモ /00260](https://auctions.yahoo.co.jp/jp/auction/b1086878284) ¥1,628（定額） 終了12/31 02:46 目立った傷や汚れなし・ストア
 - **Denny Zeitlin** — [Denny Zeitlin / Shining Hour Live At The Trident LP CBS/SONY](https://auctions.yahoo.co.jp/jp/auction/s1053900688) ¥3,190（定額） 終了01/05 19:20 やや傷や汚れあり・ストア
 - **Denny Zeitlin** — [DENNY ZEITLIN / Live at the Trident STEREO original盤 美盤](https://auctions.yahoo.co.jp/jp/auction/h1184520150) ¥6,500（入札0） 終了01/03 21:41 目立った傷や汚れなし・個人
 - **Denny Zeitlin** — [Denny Zeitlin/Herbie Hancock他 - Conrad Silvert Presents Jazz At The Opera House スペイン・オリジナル二枚組中古アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/f1133820650) ¥4,980（定額） 終了01/04 00:12 傷や汚れあり・個人
@@ -388,20 +328,17 @@
 - **David Cunningham** — [Peter Gordon ピーター・ゴードン/David Cunningham デヴィッド・カニンガム The Yellow Box 限定リマスター再発アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/l1225412319) ¥12,980（定額） 終了01/03 00:11 未使用・個人
 - **Danielle Dax** — [LP/Danielle Dax/Inky Bloaters/35182-25/レコード/record](https://auctions.yahoo.co.jp/jp/auction/k1256482520) ¥1,380（入札0） 終了12/31 21:41 やや傷や汚れあり・ストア
 - **Danielle Dax** — [◇英盤 ダニエル・ダックス Danielle Dax/Jesus Egg That Wept/LP、AOR1 #U10YK4](https://auctions.yahoo.co.jp/jp/auction/g1256086768) ¥1,600（定額） 終了01/04 09:18 中古・個人
-- **Danielle Dax** — [LP Danielle Dax White Knuckle Ride AOR23T Awesome /00260](https://auctions.yahoo.co.jp/jp/auction/l1234030605) ¥1,078（定額） 終了12/31 05:22 目立った傷や汚れなし・ストア
 - **Danielle Dax** — [12インチUS盤 ダニエル・ダックス / Tomorrow Never Knows マキシシングル Danielle Dax ビートルズカバー 1990年 Sire 中古盤](https://auctions.yahoo.co.jp/jp/auction/n1244076302) ¥2,200（入札0） 終了01/04 04:08 目立った傷や汚れなし・個人
 - **Danielle Dax** — [LP DANIELLE DAX / YUMMER YUMMER MAN 12INCH SINGLE](https://auctions.yahoo.co.jp/jp/auction/g1156447077) ¥900（定額） 終了01/04 08:44 目立った傷や汚れなし・個人
 - **Danielle Dax** — [12” Danielle Dax Cat-House / Big Hollow Man PROA3330 Sire /00250](https://auctions.yahoo.co.jp/jp/auction/f1228769641) ¥1,078（定額） 終了01/04 09:42 やや傷や汚れあり・ストア
 - **Danielle Dax** — [【セ世千】Danielle Dax INKY BLOATERS レコード](https://auctions.yahoo.co.jp/jp/auction/u1256284022) ¥2,800（入札0） 終了01/04 21:56 目立った傷や汚れなし・個人
 - **Danielle Dax** — [傷無美盤 激レア 1986年 英国 本国オリジ盤 ダニエル・ダックス Danielle Dax 12''EPレコード Where The Flies Are: ASTROTUNES a012375](https://auctions.yahoo.co.jp/jp/auction/x1236959088) ¥2,980（定額） 終了01/04 14:55 目立った傷や汚れなし・ストア
 - **Danielle Dax** — [良盤 激レア 1984年 英国 本国オリジ盤 ダニエル・ダックス Danielle Dax LPレコード Jesus Egg That Wept: Post Punk: ASTROTUNES a017175](https://auctions.yahoo.co.jp/jp/auction/b1236963389) ¥2,780（定額） 終了01/04 19:30 やや傷や汚れあり・ストア
-- **Danielle Dax** — [▲ 輸入UK盤 12インチ DANIELLE DAX / WHERE THE FLIES ARE UP IN ARMS WHEN I WAS YOUNG ダニエル・ダックス AOR 6T ◇r70603](https://auctions.yahoo.co.jp/jp/auction/p1187367405) ¥924（入札0） 終了12/30 23:15 目立った傷や汚れなし・ストア
 - **Danielle Dax** — [12インチ Danielle Dax Cat-House 021128 Sire](https://auctions.yahoo.co.jp/jp/auction/b1257660789) ¥636（定額） 終了01/01 17:09 やや傷や汚れあり・ストア
 - **Danielle Dax** — [Danielle Dax / Jesus Egg that Wept UKオリジナル](https://auctions.yahoo.co.jp/jp/auction/o1173677298) ¥1,280（入札0） 終了12/31 21:52 やや傷や汚れあり・個人
 - **Danielle Dax** — [12インチ Danielle Dax Cat-house / Touch Piggys Eyes / House-Cat AOR12T AWESOME](https://auctions.yahoo.co.jp/jp/auction/g1244223689) ¥638（定額） 終了01/02 04:23 目立った傷や汚れなし・ストア
 - **Danielle Dax** — [DANIELLE DAX/POP-EYED●LP](https://auctions.yahoo.co.jp/jp/auction/m1121082284) ¥1,800（定額） 終了01/01 23:26 やや傷や汚れあり・個人
 - **Danielle Dax** — [傷無美盤 レア盤 全面マトA1 1986年 ダニエル・ダックス Danielle Dax 2枚組LPレコード Up Amongst The Golden Spires: ASTROTUNES a017059](https://auctions.yahoo.co.jp/jp/auction/l1236979974) ¥2,980（定額） 終了01/05 06:50 目立った傷や汚れなし・ストア
-- **Danielle Dax** — [◆DANIELLE DAX/YUMMER YUMMER MAN (UK 12)](https://auctions.yahoo.co.jp/jp/auction/f145923536) ¥1,500（定額） 終了12/31 01:30 中古・個人
 - **Danielle Dax** — [LP Danielle Dax Jesus Egg That Wept AOR1 AWESOME](https://auctions.yahoo.co.jp/jp/auction/g1244073817) ¥2,178（定額） 終了12/31 15:03 やや傷や汚れあり・ストア
 - **Danielle Dax** — [12インチ Danielle Dax Big Hollow Man AOR10T Awesome Records](https://auctions.yahoo.co.jp/jp/auction/m1243177997) ¥638（定額） 終了01/01 04:53 やや傷や汚れあり・ストア
 - **Danielle Dax** — [12インチ Danielle Dax Where The Flies Are AOR6T AWESOME RECORDS](https://auctions.yahoo.co.jp/jp/auction/n1244227184) ¥1,188（定額） 終了01/02 01:50 やや傷や汚れあり・ストア
@@ -414,7 +351,6 @@
 - **C. Newman** — [米LP Jimmy C. Newman Folk Songs Of The Bayou Country DL4398 Decca /00260](https://auctions.yahoo.co.jp/jp/auction/b1216093063) ¥1,078（定額） 終了01/01 03:36 やや傷や汚れあり・ストア
 - **C. Newman** — [米7 Jimmy C. Newman A Lovely Work Of Art / What About Me K12894 MGM Records /00080](https://auctions.yahoo.co.jp/jp/auction/v1199607703) ¥493（定額） 終了01/05 17:34 やや傷や汚れあり・ストア
 - **C. Newman** — [米7” Jimmy C. Newman A Sweet Kind Of Love / Need Me 4515627 Dot Records /00080](https://auctions.yahoo.co.jp/jp/auction/c1208335272) ¥638（定額） 終了01/05 11:23 やや傷や汚れあり・ストア
-- **C. Newman** — [英LP Jimmy C. Newman The Happy Cajun CR30177 Charly Records /00260](https://auctions.yahoo.co.jp/jp/auction/x1165085722) ¥724（定額） 終了12/31 02:38 やや傷や汚れあり・ストア
 - **C. Newman** — [米LP Jimmy C. Newman The Jimmy Newman Style Featuring Boo Dan DL75136 Decca /00260](https://auctions.yahoo.co.jp/jp/auction/n1165596245) ¥638（定額） 終了01/04 12:08 やや傷や汚れあり・ストア
 - **C. Newman** — [LP Jimmy ”c” Newman Alligator Man JS6171 HILLTOP](https://auctions.yahoo.co.jp/jp/auction/j1252718829) ¥858（定額） 終了01/05 09:47 やや傷や汚れあり・ストア
 - **C. Newman** — [独LP Jimmy C. Newman And Cajun Country Wild N Cajun PL70437 RCA /00260](https://auctions.yahoo.co.jp/jp/auction/h1165646780) ¥603（定額） 終了01/04 19:33 やや傷や汚れあり・ストア
@@ -441,7 +377,6 @@
 - **Benjamin Lew / Steven Brown** — [Benjamin Lew / Steven Brown / A Propos D'Un Paysage LP Crammed Discs CRAM 038 1985 Belgium Original Ambient Experimental](https://auctions.yahoo.co.jp/jp/auction/v1247609401) ¥4,400（定額） 終了01/04 22:26 目立った傷や汚れなし・個人
 - **Behzad** — [Daxyl - Early Works / 中古レコード,12インチ/ Behzad Et Amarou Records BEAR001](https://auctions.yahoo.co.jp/jp/auction/u1240535051) ¥2,000（定額） 終了01/02 23:07 目立った傷や汚れなし・個人
 - **Barre Phillips** — [BARRE PHILLIPS★★Ger独ドイツECM★THREE DAY MOON★terje rypdal](https://auctions.yahoo.co.jp/jp/auction/r1256650503) ¥8,999（入札0） 終了12/31 23:10 やや傷や汚れあり・個人
-- **Barre Phillips** — [３枚で送料無料【独ECM】Barre Phillips/Mountainscapes (John Surman, Stu Martin, John Abercrombie, etc)](https://auctions.yahoo.co.jp/jp/auction/l1251808231) ¥6,498（入札0） 終了12/30 22:56 目立った傷や汚れなし・個人
 - **Barre Phillips** — [AVERIL WILLIAMS-ALEXANDER KOK-BARRE PHILLIPS/SON OF QUASHED CULCH●LP COMPOSED BY MAXIMILIAN SCHUBEL](https://auctions.yahoo.co.jp/jp/auction/d1158560884) ¥7,800（定額） 終了01/02 22:03 やや傷や汚れあり・個人
 - **Barre Phillips** — [◎Barre Phillips参加 UKオリジナル Mal Waldron Trio / Set Me Free / Affinity 未発表](https://auctions.yahoo.co.jp/jp/auction/p1231764409) ¥7,300（入札0） 終了01/02 22:51 傷や汚れあり・個人
 - **Barre Phillips** — [米 Labor オリジナル Heiner Stadler ／Brains On Fire Vol. 1 LRS 7001、Tyrone Washington、Barre Phillips、Joe Chambers、](https://auctions.yahoo.co.jp/jp/auction/t1193375757) ¥3,300（定額） 終了01/03 20:39 傷や汚れあり・個人
@@ -464,7 +399,6 @@
 - **Anthony Moore** — [Anthony Moore /// Flying Doesn't Help 1979](https://auctions.yahoo.co.jp/jp/auction/g1209672235) ¥4,000（入札0） 終了01/03 22:54 やや傷や汚れあり・個人
 - **Anthony Moore** — [Anthony Moore アンソニー・ムーア (=Slapp Happy) - Reed Whistle And Sticks 限定リマスター再発アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/h1222188759) ¥8,480（定額） 終了01/01 00:27 未使用・個人
 - **Anthony Moore** — [英LP Anthony Moore World Service RIDE7 DO IT /00260](https://auctions.yahoo.co.jp/jp/auction/k1212932376) ¥2,508（定額） 終了01/01 08:38 やや傷や汚れあり・ストア
-- **Anthony Moore** — [Anthony Moore アンソニー・ムーア - Monkey's Birthday 500枚限定アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/m1252809874) ¥8,980（定額） 終了12/31 00:47 未使用・個人
 - **Anthony Moore** — [ドイツ盤LP！Anthony Moore / Flying Doesn't Help 1979年作【Metronome / 0060.287】SLAPP HAPPY アンソニー・ムーア Judy Get Down](https://auctions.yahoo.co.jp/jp/auction/k1254219532) ¥2,480（入札0） 終了12/31 22:25 やや傷や汚れあり・個人
 - **Anthony Moore** — [Anthony Moore アンソニー・ムーア (=Slapp Happy) - OUT 限定再発アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/f1225388976) ¥9,480（定額） 終了01/03 00:11 未使用・個人
 - **Anthony Moore** — [Anthony Moore アンソニー・ムーア (=Slapp Happy)/Tobias Grewenig/Dirk Specht - The April Sessions 限定アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/t1242536893) ¥7,480（定額） 終了01/03 00:39 未使用・個人
@@ -478,12 +412,10 @@
 - **Anthony Moore** — [Anthony Moore アンソニー・ムーア (=Slapp Happy) - Home Of The Demo 限定リマスター・アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/f1225353395) ¥9,480（定額） 終了01/03 00:12 未使用・個人
 - **Anthony Moore** — [米LP Anthony Moore Home Of The Demo DC916 Drag City /00260](https://auctions.yahoo.co.jp/jp/auction/s1178949353) ¥6,000（定額） 終了01/01 12:48 未使用・ストア
 - **Amaia Zubiria + Pascal Gaigne** — [Spain バスク music Org LP ▼ Amaia Zubiria,Pascal Gaigne - Kolorez Eta Ametsez ▼ Basque prog * プログレ * スビリア & ゲーニュ *](https://auctions.yahoo.co.jp/jp/auction/r1253162912) ¥17,980（入札0） 即決¥18,000 終了01/03 05:11 未使用に近い・個人
-- **Alterations** — [George Clinton Nubian Nut / Free Alterations Capitol US B-5296 219349 SOUL FUNK ソウル ファンク レコード 7インチ 45](https://auctions.yahoo.co.jp/jp/auction/v1251949069) ¥680（定額） 終了12/31 00:21 傷や汚れあり・個人
 - **Alterations** — [FELICITY BUIRSKI REPAIRS & ALTERATIONS LP](https://auctions.yahoo.co.jp/jp/auction/f1129013035) ¥1,800（定額） 終了01/04 21:10 やや傷や汚れあり・個人
 - **Alterations** — [英LP Felicity Buirski Repairs & Alterations RRA004 Run River Records /00260](https://auctions.yahoo.co.jp/jp/auction/r1165598412) ¥636（定額） 終了01/05 02:24 やや傷や汚れあり・ストア
 - **Alpha Beta** — [即決！AIR / ALPHA BETA GAGA [12”] ブレイクビーツ エレクトロ ダウンテンポ MARK RONSON](https://auctions.yahoo.co.jp/jp/auction/c1081563922) ¥1,020（定額） 終了12/31 23:12 やや傷や汚れあり・個人
 - **Alpha Beta** — [完売入手困難 超希少特別カラー盤 Minecraft - Volume alpha+ Beta vinyl レコード](https://auctions.yahoo.co.jp/jp/auction/l1187285883) ¥29,999（定額） 終了01/02 04:37 未使用・個人
-- **Alpha Beta** — [仏7” Izhar Cohen And The Alpha-Beta A-Ba-Ni-Bi 2056727 Polydor /00080](https://auctions.yahoo.co.jp/jp/auction/x1195490392) ¥858（定額） 終了12/31 12:32 やや傷や汚れあり・ストア
 - **Alpha Beta** — [COMMON SERIES - CS 03 (ΟΛΥΜΠΙΑ) / Alpha / Beta / House, Techno, Ambient](https://auctions.yahoo.co.jp/jp/auction/248737362) ¥900（入札0） 即決¥1,100 終了01/03 22:43 やや傷や汚れあり・個人
 - **Alpha Beta** — [【廃盤12inch】AIR / Alpha Beta Gaga](https://auctions.yahoo.co.jp/jp/auction/f415851368) ¥1,000（定額） 終了12/31 22:26 目立った傷や汚れなし・個人
 - **Alpha Beta** — [ベルギー7” Izhar Cohen & The Alpha-Beta A-Ba-Ni-Bi 2056727 Polydor /00080](https://auctions.yahoo.co.jp/jp/auction/w1198079277) ¥858（定額） 終了01/01 10:01 やや傷や汚れあり・ストア
@@ -491,7 +423,7 @@
 - **Alpha Beta** — [アイルランド7” Izhar Cohen & The Alpha-Beta A-Ba-Ni-Bi 2001781 Polydor /00080](https://auctions.yahoo.co.jp/jp/auction/u1190020160) ¥713（定額） 終了01/05 05:14 やや傷や汚れあり・ストア
 - **0.720 Aleacion** — [0.720 ALEACION/LEYENDA●LP](https://auctions.yahoo.co.jp/jp/auction/h1241864366) ¥11,000（定額） 終了01/02 01:27 やや傷や汚れあり・個人
 
-## 2026-12-28（167点）
+## 2026-12-28（145点）
 
 - **藤田陽介** — [LP 藤田陽介 Live At Epsilon Spires 0769791987982 FEEDING 未開封 /00260](https://auctions.yahoo.co.jp/jp/auction/j1227468643) ¥5,561（定額） 終了01/02 01:48 未使用・ストア
 - **坪能克裕 + 岡田知之打楽器合奏団** — [2LP 坪能克裕と岡田知之打楽器合奏団の世界 打楽器合奏五部作 天地馨聞 昭和55年度 文化庁芸術祭参加 KING RECORDS K25C-23~24](https://auctions.yahoo.co.jp/jp/auction/w1105797197) ¥4,000（入札0） 終了01/03 19:23 目立った傷や汚れなし・個人
@@ -509,24 +441,19 @@
 - **Rolf Liebermann** — [LP Rolf Liebermann / Richard Stra Concerto For Jazz Band And Symphony Orchestra / Don LM1888 RCA Victor Red Seal](https://auctions.yahoo.co.jp/jp/auction/m1253861425) ¥1,078（定額） 終了01/01 01:33 やや傷や汚れあり・ストア
 - **Robert Haigh** — [Sema/Robert Haigh雑誌マーキームーンMarquee Moon10号の付録ソノシートS. Minor Ghosts[検]7吋アンビエント・ミュージック環境音楽NEW AGE](https://auctions.yahoo.co.jp/jp/auction/m1106674467) ¥4,980（入札0） 終了01/02 21:22 傷や汚れあり・個人
 - **Rene Lussier** — [Fred Frith - Rene Lussier /// Nous Autres LP Jazz Rock レア盤](https://auctions.yahoo.co.jp/jp/auction/u1238406526) ¥3,000（入札0） 終了01/02 22:57 やや傷や汚れあり・個人
-- **Quintet Moderne** — [QUINTET MODERNE/THE STRANGE AND THE COMMONPLACE●12inch Single Sided](https://auctions.yahoo.co.jp/jp/auction/m1102584329) ¥6,800（定額） 終了12/30 23:30 目立った傷や汚れなし・個人
 - **Pierre Marietan** — [Pierre Marietan Rose Des Vents LP2枚組 500ltd 冊子付き MANA 1 サウンドスケープ サウンドアート 音の風景 R. Murray Schafer](https://auctions.yahoo.co.jp/jp/auction/t1182776583) ¥7,680（定額） 終了01/01 13:24 目立った傷や汚れなし・個人
 - **Pierre Barbaud** — [LP★Pierre Barbaud / 丹波明 Akira Tamba French Gagaku / Mu-Joken / Tathata / Complexe Simple (現代音楽/前衛/雅楽/仏盤)](https://auctions.yahoo.co.jp/jp/auction/d1161191927) ¥2,300（入札0） 終了12/31 22:28 目立った傷や汚れなし・個人
 - **Pauline Oliveros** — [David Tudor - A Second Wind For Organ Mauricio Kagel Christian Wolff Gordon Mumma 電子音楽 現代音楽 検) John Cage Pauline Oliveros](https://auctions.yahoo.co.jp/jp/auction/1245303149) ¥5,000（入札0） 終了01/03 22:31 傷や汚れあり・個人
 - **Paul Lytton** — [英LP Evan Parker & Paul Lytton Collective Calls (Urban) (Two Microphones) ROKURE007 Otoroku /00260](https://auctions.yahoo.co.jp/jp/auction/x1181885960) ¥5,831（定額） 終了01/01 18:30 未使用・ストア
 - **Paul Lytton** — [Evan Parker Paul Lytton Duo / Ra 1+2 LP Ring Records 1976 Germany Original Free Jazz Improvisation](https://auctions.yahoo.co.jp/jp/auction/k1247594574) ¥9,500（定額） 終了01/04 22:26 やや傷や汚れあり・個人
-- **Paul Lytton** — [３枚で送料無料【独Ring】Evan Parker -Paul Lytton/Duo Ra 1+2](https://auctions.yahoo.co.jp/jp/auction/h274819755) ¥7,498（入札0） 終了12/30 22:56 目立った傷や汚れなし・個人
 - **Paul Lytton** — [３枚で送料無料【英Incus】Evan Parker & Paul Lytton/At The Unity Theatre](https://auctions.yahoo.co.jp/jp/auction/o360312852) ¥14,998（入札0） 終了01/02 22:56 目立った傷や汚れなし・個人
 - **Paul Lytton** — [希少 free jazz HOHE UFER KONZERTE - Evan Parker Paul Lytton 菅原幸子 他](https://auctions.yahoo.co.jp/jp/auction/h509811739) ¥15,000（定額） 終了01/01 21:58 やや傷や汚れあり・個人
-- **O Yuki Conjugate** — [新品 O Yuki Conjugate & Philipp Otterbach - Sleep Machines (LP)(Ambient))](https://auctions.yahoo.co.jp/jp/auction/t1256866179) ¥6,200（入札0） 即決¥7,200 終了12/30 21:33 未使用・個人
 - **Naif** — [7インチ Plastic Bertrand Sha La La La Lee / Naif Song 6059209 Vertigo](https://auctions.yahoo.co.jp/jp/auction/c1248944680) ¥713（定額） 終了01/04 09:37 目立った傷や汚れなし・ストア
 - **Naif** — [NEURONIUM / CHROMIUM ECHOES スペイン盤LP Macromassa Naif Programa Vangelis Cybernium Gabriel Guitarras Mestizas](https://auctions.yahoo.co.jp/jp/auction/l1223395609) ¥4,800（入札0） 終了01/03 21:59 目立った傷や汚れなし・個人
 - **Naif** — [7” Anan Naif SE708 SPACE ECHO RECORDS /00080](https://auctions.yahoo.co.jp/jp/auction/j1232365390) ¥1,936（定額） 終了01/01 05:06 未使用・ストア
 - **Naif** — [7” Anan Naif SE708 SPACE ECHO RECORDS /00080](https://auctions.yahoo.co.jp/jp/auction/v1230851363) ¥2,046（定額） 終了01/01 15:31 未使用・ストア
 - **Naif** — [NEURONIUM / INVISIBLE VIEWS オランダ盤LP Macromassa Naif Programa Vangelis Cybernium Gabriel Guitarras Mestizas](https://auctions.yahoo.co.jp/jp/auction/l1223391919) ¥3,800（入札0） 終了01/03 21:45 目立った傷や汚れなし・個人
 - **Naif** — [NEURONIUM / Heritage U.K.LP Macromassa Naif Programa Vangelis Cybernium Gabriel Guitarras Mestizas](https://auctions.yahoo.co.jp/jp/auction/n1223391224) ¥3,800（入札0） 終了01/03 21:59 目立った傷や汚れなし・個人
-- **Module** — [EP│ΦPhase│Module Overload](https://auctions.yahoo.co.jp/jp/auction/w1205109997) ¥2,950（入札0） 終了12/30 21:57 目立った傷や汚れなし・個人
-- **Module** — [ビニ焼き有 /LP/Repent Supreme/The Narc Module EP/DANCECOP 001/レコード/record](https://auctions.yahoo.co.jp/jp/auction/u1254336995) ¥880（入札0） 即決¥4,081 終了12/30 21:11 傷や汚れあり・ストア
 - **Module** — [即決(12)DISCO LUNAR MODULE RMX/ALDEN TYRELL *PRINS THOMAS](https://auctions.yahoo.co.jp/jp/auction/n184959402) ¥1,000（定額） 終了01/02 01:18 中古・個人
 - **Melchior** — [[12] Deep88 & Melchior Sultana / Nightwave , Yo House (Remixes)](https://auctions.yahoo.co.jp/jp/auction/e1166441127) ¥1,199（入札0） 即決¥1,200 終了01/01 12:01 やや傷や汚れあり・個人
 - **Melchior** — [Melchior Sultana Self Reflection Oath OATH004 12インチレコード ×2](https://auctions.yahoo.co.jp/jp/auction/m1232090236) ¥5,000（定額） 終了01/04 18:52 目立った傷や汚れなし・個人
@@ -542,7 +469,6 @@
 - **Mauricio Kagel** — [[ LP / レコード ] Mauricio Kagel - Heterophonie (1959/1961) ( Post Modern ) WERGO - WER 60043 現代音楽](https://auctions.yahoo.co.jp/jp/auction/r1251160975) ¥3,013（入札0） 終了01/01 23:43 やや傷や汚れあり・個人
 - **Mauricio Kagel** — [Zeitgenossische Musik 3 Karlheinz Stockhausen Mauricio Kagel Josef Anton Riedl Herbert Eimert Gottfried Michael Koenig 電子音楽](https://auctions.yahoo.co.jp/jp/auction/l1245325631) ¥4,000（入札0） 終了01/03 22:31 やや傷や汚れあり・個人
 - **Mauricio Kagel** — [【LP】マウリツィオカーゲル(DGG2543 007独グラモフォン1973年1898MAURICIO KAGEL)](https://auctions.yahoo.co.jp/jp/auction/m205008695) ¥4,800（入札0） 終了01/04 07:10 目立った傷や汚れなし・個人
-- **Martin Kolbe + Ralf Illenberger** — [MARTIN KOLBE + RALF ILLENBERGER/WAES●LP](https://auctions.yahoo.co.jp/jp/auction/r1198478156) ¥3,800（定額） 終了12/30 23:31 やや傷や汚れあり・個人
 - **Marinho Castellar** — [BRA盤90オリジ！Romeu Lepiani/Marinho Castellar絡み！ミナス産オブスキュアSSW美しくドラマティックな好盤！Miguezinho Gabriel/Gabriel](https://auctions.yahoo.co.jp/jp/auction/n1095928773) ¥2,660（入札0） 終了01/01 21:01 やや傷や汚れあり・個人
 - **Maad** — [■レア■WC And The Maad Circle / Curb Servin' (Payday 422-828 650-1) 2LP 1995 US VG+ Hip Hop](https://auctions.yahoo.co.jp/jp/auction/r1255161597) ¥7,800（入札0） 終了01/03 23:48 やや傷や汚れあり・個人
 - **Maad** — [Maad★伊Orig.盤](https://auctions.yahoo.co.jp/jp/auction/o1196021737) ¥18,000（入札0） 終了01/02 00:26 目立った傷や汚れなし・個人
@@ -551,11 +477,9 @@
 - **Maad** — [[LP] W.C. & THE MAAD CIRCLE- WEST UP!/レコード Promo, US, Hip Hop,](https://auctions.yahoo.co.jp/jp/auction/q1174056905) ¥2,000（定額） 終了01/01 08:56 目立った傷や汚れなし・個人
 - **Maad** — [W.C. & Maad Circle - Dress Code (Remix) (USオリジナル/Gangsta/ギャングスタ)](https://auctions.yahoo.co.jp/jp/auction/p1080820259) ¥2,000（定額） 終了01/04 12:23 未使用に近い・個人
 - **Maad** — [【12】WC AND THE MAAD CIRCLE(422-850 259-1米国LONDON1995年SEALED未開封WEST UP!/ICE CUBE/MACK 10)](https://auctions.yahoo.co.jp/jp/auction/529748507) ¥5,000（入札0） 終了01/04 07:03 未使用・個人
-- **Maad** — [英7” Joseph Cotton, Julia Iasiah / My Big Woman; Version / Bazz Whit; Maad Ting MBX114 Room In The Sky /00048](https://auctions.yahoo.co.jp/jp/auction/t1177728651) ¥2,398（定額） 終了12/31 04:01 未使用・ストア
 - **Luli & Lucinha** — [BRA盤86年3RD！美しいハーモニー女性SSWデュオ！フォーキーエクスペリメンタル～アシッド好盤！Luli E Lucinha/Timbres/Temperos](https://auctions.yahoo.co.jp/jp/auction/v1257158458) ¥8,800（入札0） 終了01/01 21:43 やや傷や汚れあり・個人
 - **Luli & Lucinha** — [BRA盤92年自主盤！Luli E Lucinha参加！ブラジリアン インディーフォーク〜スピリチュアル系MPB秀作！Luanda & Cao Alves /Agua Na Palha](https://auctions.yahoo.co.jp/jp/auction/g1247012583) ¥18,000（入札0） 終了01/01 22:58 やや傷や汚れあり・個人
 - **Luis Bacalov** — [ルイス・バカロフ Luis Bacalov In Lounge 17cmEPレコード 2001 Giaguaro Records GRC 005](https://auctions.yahoo.co.jp/jp/auction/l1204674979) ¥1,800（定額） 終了01/01 08:45 未使用・個人
-- **Luis Bacalov** — [エンニオ・モリコーネ LUIS BACALOV etc LE CANZONI DEGLI ANNI'60 vol.2,4.6,7,8,10 30cmLPレコード6枚 1984 RCA CL70326~70334](https://auctions.yahoo.co.jp/jp/auction/p1214500271) ¥4,400（定額） 終了12/31 08:28 未使用・個人
 - **Luis Bacalov** — [エンニオ・モリコーネ7曲 LUIS BACALOV3曲 30cmLPレコード Un'Orchestra Per Tanti Successi 1965 RCA Vik KLVP 139](https://auctions.yahoo.co.jp/jp/auction/h1215990822) ¥7,500（定額） 終了01/02 08:48 未使用・個人
 - **Luis Bacalov** — [仏LP Ost, Luis Bacalov Le Jeune Marie 803045 GENERAL MUSIC FRANCE /00400](https://auctions.yahoo.co.jp/jp/auction/1163307333) ¥636（定額） 終了01/02 03:54 やや傷や汚れあり・ストア
 - **Luis Bacalov** — [サマータイム・キラー／ルイス・エンリケス・バカロフ（オリジナル・サウンドトラック） (LPレコード) The Summertime Killer/Luis Bacalov](https://auctions.yahoo.co.jp/jp/auction/e1232123958) ¥2,800（入札0） 終了12/31 16:44 やや傷や汚れあり・個人
@@ -567,12 +491,10 @@
 - **Loren Mazzacane** — [LP Loren Mazzacane Connors, Davis Somewhere In The Wind RM4273 ROOM40 未開封](https://auctions.yahoo.co.jp/jp/auction/l1247450706) ¥6,615（定額） 終了01/01 17:50 未使用・ストア
 - **Kwartet Jorgi** — [Kwartet Jorgi Kwartet Jorgi (Pronil)](https://auctions.yahoo.co.jp/jp/auction/m1171455179) ¥3,888（定額） 終了01/03 15:23 やや傷や汚れあり・個人
 - **Keshavan Maslak** — [国内盤 KESHAVAN MASLAK QUARTET BIG TIME P-VINE PLP6504 1LP](https://auctions.yahoo.co.jp/jp/auction/v1257659473) ¥1,498（入札0） 即決¥1,500 終了01/01 22:23 目立った傷や汚れなし・ストア
-- **Karelia** — [国内盤 スプートニクス 霧のカレリア = KARELIA POLYDOR SLKP1100 1x7 □](https://auctions.yahoo.co.jp/jp/auction/j1253713894) ¥280（入札0） 即決¥550 終了12/30 22:59 傷や汚れあり・ストア
 - **Karelia** — [A00601648/LP/ザ・スプートニクス「霧のカレリア Karelia / The Best Of The Spotnicks (1968年・SLPM-1292・サーフ・SURF・ロックンロー](https://auctions.yahoo.co.jp/jp/auction/f1258032654) ¥495（入札0） 終了01/03 22:07 やや傷や汚れあり・個人
 - **Karelia** — [ハンガリーLP Sibelius / Grieg - Laszlo Szab Finlandia, Karelia Suite, Peer Gynt - Suite No.1 SLPX12037 HUNGAROTON /00260](https://auctions.yahoo.co.jp/jp/auction/e1182551189) ¥1,155（定額） 終了01/03 04:13 目立った傷や汚れなし・ストア
 - **Karelia** — [The Spotnicks - Karelia](https://auctions.yahoo.co.jp/jp/auction/f365824126) ¥100（入札0） 終了01/01 22:18 やや傷や汚れあり・個人
 - **Karelia** — [レコード The Spotnicks Karelia 霧のカレリア Havah Nagila ハバ・ナギラ HF7771](https://auctions.yahoo.co.jp/jp/auction/l1174428852) ¥350（入札0） 即決¥30,000 終了01/03 20:18 目立った傷や汚れなし・個人
-- **Karelia** — [◇◇ザ・スプートニクス The Spotnicks - Karelia/The Spotnicks 16 Hits 霧のカレリア 懐しのスプートニクス１６ヒッツ◇帯付](https://auctions.yahoo.co.jp/jp/auction/t1150084593) ¥1,200（定額） 終了12/30 22:59 やや傷や汚れあり・個人
 - **Karelia** — [ドイツ盤☆バルビローリ/シベリウス/フィンランディア/Karelia Suite（輸入盤）/29 0273 1](https://auctions.yahoo.co.jp/jp/auction/v1070034774) ¥1,000（入札0） 終了01/03 23:30 未使用に近い・個人
 - **Karelia** — [Epレコード THE SPOTNICKS (ザ・スプートニクス) / KARELIA (霧のカレリヤ)](https://auctions.yahoo.co.jp/jp/auction/u1062030911) ¥110（定額） 終了01/04 19:31 傷や汚れあり・ストア
 - **Karelia** — [◆ザ・スプートニクス - 霧のカレリア◆The Spotnicks - KARELIA◆DP-1449 60s INST. GARAGE](https://auctions.yahoo.co.jp/jp/auction/b1240421246) ¥1,250（入札0） 終了01/01 22:06 目立った傷や汚れなし・個人
@@ -585,7 +507,6 @@
 - **Karelia** — [英LP Jean Sibelius, Royal Scottish Karelia Overture / King Christian II - Suite / The HQS1070 His Masters Voice /00260](https://auctions.yahoo.co.jp/jp/auction/u1182569988) ¥1,188（定額） 終了01/02 11:30 やや傷や汚れあり・ストア
 - **Karelia** — [欧LP Sir Colin Davis, Boston Sympho Sibelius, Finlandia, Karelia, The Swan Of Tuonela, 4120141 PHILIPS /00260](https://auctions.yahoo.co.jp/jp/auction/x1198959111) ¥858（定額） 終了12/31 17:52 やや傷や汚れあり・ストア
 - **Karelia** — [The Spotnicks ? Karelia / The Best Of The Spotnicks](https://auctions.yahoo.co.jp/jp/auction/e1219602377) ¥3,201（入札0） 即決¥3,300 終了12/31 22:04 やや傷や汚れあり・ストア
-- **Karelia** — [M0619 JOHN BARBIROLLI / Sibelius Finlandia Op. 26, Karelia Suite Op. 11, Valse triste Op.44, etc(LP)](https://auctions.yahoo.co.jp/jp/auction/k1048573313) ¥3,176（入札0） 終了12/30 22:00 目立った傷や汚れなし・ストア
 - **Karelia** — [米LP Jean Sibelius Tapiola / The Swan of Tuonela / Karelia Suite / Bolero DL9938 DECCA /00260](https://auctions.yahoo.co.jp/jp/auction/j1162346242) ¥1,408（定額） 終了01/02 11:13 やや傷や汚れあり・ストア
 - **Jone Takamaki** — [LP Jone Takamaki, Umut Caglar, Fa Myth Of The Drum (180g) ZEHRA005 ZEHRA](https://auctions.yahoo.co.jp/jp/auction/l1257672084) ¥3,278（定額） 終了01/02 04:27 目立った傷や汚れなし・ストア
 - **Jada** — [Ultra Nat & Dj Spen Present Jada Love Is (Love Breeze) [12”] Garage House ELECTRONIC](https://auctions.yahoo.co.jp/jp/auction/g1127019448) ¥729（入札0） 終了12/31 23:05 やや傷や汚れあり・個人
@@ -597,7 +518,6 @@
 - **Helene Martin** — [仏LP【Helene Martin chante Helene Martin 1】エレーヌ・マルタン（シャンソンボサジャズフォークサイケ）](https://auctions.yahoo.co.jp/jp/auction/b1050371918) ¥5,800（入札0） 終了01/02 12:27 傷や汚れあり・個人
 - **Helene Martin** — [箱LP 仏盤【Helene Martin & Les Poetes】エレーヌ・マルタン（アコースティック Jazzy フォーク ボサノバ フレンチ シャンソン）](https://auctions.yahoo.co.jp/jp/auction/t1136296800) ¥12,000（定額） 終了01/02 12:20 傷や汚れあり・個人
 - **Heiner Goebbels** — [Cassiber Beauty & the Beast LP レコード カシーバー レコメン ReR Heiner Goebbels Alfred Harth Chris Cutler Avant Rock Free Jazz](https://auctions.yahoo.co.jp/jp/auction/e1240268938) ¥4,500（入札0） 終了01/03 21:29 やや傷や汚れあり・個人
-- **Heiner Goebbels** — [■即決 Heiner Goebbels Alfred Harth / Hommage Saj-08 efj0720 独オリジナル、Fmp社内袋 FREE JAZZ](https://auctions.yahoo.co.jp/jp/auction/r1112632681) ¥4,800（定額） 終了12/30 22:16 目立った傷や汚れなし・個人
 - **Heiner Goebbels** — [３枚で送料無料【独Riskant】Cassiber (Christoph Anders, Chris Cutler, Heiner Goebbels, Alfred Harth)/Man Or Monkey (2LP](https://auctions.yahoo.co.jp/jp/auction/o243986340) ¥8,498（入札0） 終了01/01 22:48 目立った傷や汚れなし・個人
 - **Heiner Goebbels** — [３枚で送料無料【英Re】Cassiber (Chris Cutler, Heiner Goebbels, Alfred Harth, etc)/Beauty & The Beast (レアなSample 7inch EP付き)](https://auctions.yahoo.co.jp/jp/auction/w281493434) ¥12,498（入札0） 終了01/01 22:51 目立った傷や汚れなし・個人
 - **Heiner Goebbels** — [３枚で送料無料【独SAJ/FMP】Heiner Goebbels, Alfred Harth/Hommage / Vier Fauste Fur Hanns Eisler](https://auctions.yahoo.co.jp/jp/auction/q345469458) ¥6,498（入札0） 終了01/01 22:53 目立った傷や汚れなし・個人
@@ -615,41 +535,31 @@
 - **Evan Parker** — [３枚で送料無料【英Ogun】Chris McGregor's Brotherhood of Breath/Live at Willisau (Mark Charig, Harry Beckett, Evan Parker, etc)](https://auctions.yahoo.co.jp/jp/auction/f467444145) ¥15,498（入札0） 終了01/01 22:58 目立った傷や汚れなし・個人
 - **Eskimos** — [UK盤 ESKIMOS & EGYPT DON'T U DO IT! ONE LITTLE INDIAN EEF92T 1x12](https://auctions.yahoo.co.jp/jp/auction/p1252302909) ¥179（入札0） 終了01/02 22:26 目立った傷や汚れなし・ストア
 - **Eskimos** — [UK盤 ESKIMOS & EGYPT WELCOME TO THE FUTURE PART 1 ONE LITTLE INDIAN EEF94T 1x12](https://auctions.yahoo.co.jp/jp/auction/d1248430475) ¥878（入札0） 即決¥880 終了12/31 22:00 傷や汚れあり・ストア
-- **Eskimos** — [ESKIMOS & EGYPT/DON'T U DO IT!/UK盤/中古12インチ!! 商品管理番号：32591](https://auctions.yahoo.co.jp/jp/auction/s1004374615) ¥300（入札0） 終了12/31 02:05 傷や汚れあり・個人
-- **Eskimos** — [【クリア盤12inch】エスキモーズ&エジプト ESKIMOS & EGYPT/WELCOME TO THE FUTURE PART2/ONE LITTLE INDIAN RECORDS EEF94X/1992年](https://auctions.yahoo.co.jp/jp/auction/p1225355723) ¥300（入札0） 終了12/30 22:32 やや傷や汚れあり・個人
 - **Eskimos** — [Eskimos&Egypt★中古2LP/EU盤「エスキモー＆エジプト～Perfect Disease」](https://auctions.yahoo.co.jp/jp/auction/o1113959417) ¥1,000（入札0） 終了01/02 20:15 やや傷や汚れあり・個人
-- **Eskimos** — [ハウス Eskimos & Egypt / Fall From Grace 12インチです。](https://auctions.yahoo.co.jp/jp/auction/g329391177) ¥540（定額） 終了12/30 23:38 目立った傷や汚れなし・個人
 - **Eskimos** — [12×2★ESKIMOS&EGYPT「UK-USA/Fall From Grace」House/Techno](https://auctions.yahoo.co.jp/jp/auction/k172549082) ¥800（入札0） 終了12/31 22:39 中古・個人
 - **Eskimos** — [独2x12” Eskimos & Egypt Home HOME1 Motor Music, Polydor /00250](https://auctions.yahoo.co.jp/jp/auction/s1180994057) ¥713（定額） 終了01/04 11:21 目立った傷や汚れなし・ストア
 - **Enny Kusrini** — [LP Indonesia「 Enny Kusrini 」インドネシア Tropical Jazzy Krontjong 南洋 Pop 60's 幻稀少盤 Vintage クロンチョン](https://auctions.yahoo.co.jp/jp/auction/j1201303553) ¥2,800（入札0） 終了12/31 22:25 やや傷や汚れあり・個人
 - **Enny Kusrini** — [LP Indonesia「 OM Bunga Nirwana + Enny Kusrini 」Tropical Funky Psych Dangdut Dope 80's インドネシア ダンドゥット プロモ盤](https://auctions.yahoo.co.jp/jp/auction/1192454291) ¥1,800（入札0） 終了12/31 22:34 やや傷や汚れあり・個人
-- **Derek Bailey & Han Bennink** — [Evan Parker - Derek Bailey - Han Bennink / The Topography of The Lungs (Incus)](https://auctions.yahoo.co.jp/jp/auction/h1176166457) ¥18,000（定額） 終了12/30 22:19 目立った傷や汚れなし・個人
 - **Dave Smith** — [英LP Dave Smith & The Pylots, Errol Man Its Reggae SAGA8149 Saga Eros /00260](https://auctions.yahoo.co.jp/jp/auction/l1198228007) ¥3,278（定額） 終了01/02 04:24 やや傷や汚れあり・ストア
 - **Dave Smith** — [英7” Dave Smith & The Astronauts Lover Like You / Cup Of Love DB104 Columbia /00080](https://auctions.yahoo.co.jp/jp/auction/v1205215056) ¥7,018（定額） 終了01/01 14:17 やや傷や汚れあり・ストア
 - **Dave Smith** — [英7” Dave Smith, The Astronauts Lover Like You / Cup Of Love DB104 COLUMBIA /00080](https://auctions.yahoo.co.jp/jp/auction/s1202581719) ¥7,458（定額） 終了01/01 19:10 やや傷や汚れあり・ストア
-- **Dague** — [仏7” Jean-Claude Dague Crazy Love N1016 Astroson /00080](https://auctions.yahoo.co.jp/jp/auction/b1195473777) ¥603（定額） 終了12/31 08:15 やや傷や汚れあり・ストア
 - **Conveniens** — [Conveniens - Conveniens 973110 US 84年USオリジナル](https://auctions.yahoo.co.jp/jp/auction/l1232684438) ¥1,500（入札0） 終了01/02 21:08 やや傷や汚れあり・個人
 - **Confluence** — [ビル・パーキンス（ts）/CONFLUENCE コンフルエンス ペッパー・アダムス 輸入盤 美品 シュリンク開封のみ レア盤入手困難](https://auctions.yahoo.co.jp/jp/auction/c1068289730) ¥1,999（入札0） 終了01/01 21:01 未使用に近い・個人
 - **Clemencic Consort** — [中世の舞曲 Danses du Moyen-Age Clemencic Consort 古楽器 仏harmonia mundi HM2472 LP2枚組](https://auctions.yahoo.co.jp/jp/auction/w1255924239) ¥2,500（入札0） 終了01/04 18:41 やや傷や汚れあり・個人
 - **Clemencic Consort** — [LP Clemencic Consort Troubadours Vol. 3 HM398 HARMONIA MUNDI FRANC /00260](https://auctions.yahoo.co.jp/jp/auction/r1239161016) ¥2,178（定額） 終了01/01 14:30 やや傷や汚れあり・ストア
 - **Carl Stone** — [3discs LP Carl Stone Electronic Music From The Seventies And Eighties UW15 UNSEEN WORLDS 未開封](https://auctions.yahoo.co.jp/jp/auction/s1244296793) ¥6,578（定額） 終了01/02 03:47 未使用に近い・ストア
-- **Camera Obscura** — [UK盤 7インチ！Camera Obscura / Park And Ride【Andmoresound / and 09 45】ネオアコ インディ ポップ ロック Indie デビュー・シングル](https://auctions.yahoo.co.jp/jp/auction/n1244075991) ¥3,980（入札0） 終了12/30 22:35 目立った傷や汚れなし・個人
-- **Camera Obscura** — [【アナログ盤】激レア/US盤/オリジナル/ホワイト盤/Camera Obscura/カメラオブスキュラ/To Change The Shape Of An Envelope/レコード](https://auctions.yahoo.co.jp/jp/auction/k1199506318) ¥2,500（入札0） 終了12/30 23:27 目立った傷や汚れなし・個人
 - **Camera Obscura** — [F6｜【12'inchレコード, BEGA63, UK-ORIGINAL, DAMONT刻印】NICO - CAMERA OBSCURA](https://auctions.yahoo.co.jp/jp/auction/b1256088730) ¥2,980（入札0） 終了01/03 22:03 目立った傷や汚れなし・個人
 - **Camera Obscura** — [【新宿】CAMERA OBSCURA/PARK AND RIDE(AND0945)](https://auctions.yahoo.co.jp/jp/auction/r1247599858) ¥4,180（定額） 終了01/04 19:46 やや傷や汚れあり・ストア
 - **Camera Obscura** — [【新品/新宿】Camera Obscura/Underachievers Please Try Harder (オレンジヴァイナル仕様/アナログレコード)(ER1104LP)](https://auctions.yahoo.co.jp/jp/auction/t1177278160) ¥5,049（定額） 終了01/03 06:15 未使用・ストア
-- **Camera Obscura** — [LP ニコ NICO / THE FACTION / CAMERA OBSCURA](https://auctions.yahoo.co.jp/jp/auction/n1246793711) ¥3,400（定額） 終了12/31 00:48 目立った傷や汚れなし・個人
 - **Camera Obscura** — [The Just Joans - No Longer Young Enough 7inchレコード クボタタケシ Camera Obscura RONETTES be my baby スペクターサウンド](https://auctions.yahoo.co.jp/jp/auction/1179790509) ¥1,000（定額） 終了01/04 12:35 目立った傷や汚れなし・個人
 - **Camera Obscura** — [LP Camera Obscura Look To The East, Look To The West MRG839 Merge Records /00260](https://auctions.yahoo.co.jp/jp/auction/b1230842777) ¥6,350（定額） 終了01/01 14:44 未使用・ストア
 - **Camera Obscura** — [【新品/新宿】Nico/Camera Obscura【2022 RECORD STORE DAY 限定盤】（アナログレコード）(BBL63LPE)](https://auctions.yahoo.co.jp/jp/auction/m1198797312) ¥5,498（定額） 終了01/03 15:58 未使用・ストア
-- **Camera Obscura** — [Ketters Van Het Vlaamse Platteland / struggler suspects camera obscura enterprise incorporated de brassers Mauerstadtmusik](https://auctions.yahoo.co.jp/jp/auction/f1128119298) ¥2,480（入札0） 終了12/30 21:38 やや傷や汚れあり・個人
 - **Camera Obscura** — [＜送料650円＞オリジナル日本盤 Nico ニコ (=The Velvet Underground) + The Faction - Camera Obscura](https://auctions.yahoo.co.jp/jp/auction/b1167029365) ¥4,444（入札0） 終了01/04 00:44 やや傷や汚れあり・個人
 - **Camera Obscura** — [Nico ニコ (=The Velvet Underground) + The Faction - Camera Obscura 1,500枚限定リマスター再発ブルー・カラー・アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/x1090029720) ¥7,980（定額） 終了01/03 00:33 未使用・個人
 - **Camera Obscura** — [英2LP Camera Obscura Look To The East, Look To The West MRG839 Merge Records 未開封 /00460](https://auctions.yahoo.co.jp/jp/auction/l1187372788) ¥6,461（定額） 終了01/01 11:20 やや傷や汚れあり・ストア
 - **Camera Obscura** — [【発売当時物●アナログＬＰ●英国盤】ニコ／カメラ・オブスキュラ NICO CAMERA OBSCURA](https://auctions.yahoo.co.jp/jp/auction/j1129424384) ¥17,800（入札0） 終了12/31 13:54 やや傷や汚れあり・個人
 - **Bob Stewart** — [美品 LP / BOB STEWART/HANK JONES / IN A SENTIMENTAL MOOD / US盤/未開封 [3612RA]](https://auctions.yahoo.co.jp/jp/auction/w1257266320) ¥385（入札0） 終了01/01 21:35 未使用に近い・ストア
 - **Bob Stewart** — [LP1295／【MONO/150g重量盤】BOB STEWART ボブスチュワート：LET'S TALK ABOUT LOVE レッツトークアバウトラヴ.](https://auctions.yahoo.co.jp/jp/auction/p1258002353) ¥880（入札0） 終了12/31 23:42 やや傷や汚れあり・ストア
-- **Bob Stewart** — [帯LP★BILL FRISELL / RAMBLER (Paul Motian,Jerome Harris,Kenny Wheeler,Bob Stewart (ECM/PROMO 見本盤/w Obi/良品)](https://auctions.yahoo.co.jp/jp/auction/n1157643747) ¥9,000（入札0） 終了12/30 22:07 中古・個人
 - **Bob Stewart** — [♪LP♪Bob Stewart / In A Sentimental Mood](https://auctions.yahoo.co.jp/jp/auction/v707206661) ¥1,900（定額） 終了01/03 19:17 未使用・個人
 - **Bob Stewart** — [米LP Bob Stewart How About Me BS101 VWC Records /00260](https://auctions.yahoo.co.jp/jp/auction/k1176245360) ¥2,398（定額） 終了01/03 01:27 未使用・ストア
 - **Blacklight Braille** — [Blacklight Braille Margie Ate Some Marmelade US](https://auctions.yahoo.co.jp/jp/auction/f1160018758) ¥1,000（定額） 終了01/02 12:55 やや傷や汚れあり・個人
@@ -661,7 +571,7 @@
 - **Alia Musica** — [【新宿】ALIA MUSICA/ALIA MUSICA(5500231)](https://auctions.yahoo.co.jp/jp/auction/v1248908926) ¥17,600（定額） 終了01/04 12:24 やや傷や汚れあり・ストア
 - **After Dinner** — [mK2｜【LPレコード, RRC20, UK-ORIGINAL, w/BOOKLET, w/OUTER】AFTER DINNER - AFTER DINNER｜プログレ、RIO](https://auctions.yahoo.co.jp/jp/auction/r1257943653) ¥1,980（入札0） 終了01/03 22:03 中古・個人
 
-## 2026-12-27（116点）
+## 2026-12-27（93点）
 
 - **Zoviet France** — [:SOVIET:FRANCE:(ZOVIET:FRANCE:)/:SOVIET:FRANCE:●LP](https://auctions.yahoo.co.jp/jp/auction/b1237299888) ¥9,800（定額） 終了12/31 23:35 目立った傷や汚れなし・個人
 - **Zoviet France** — [SOVIET FRANCE(:ZOVIET-FRANCE:)/MISFITS, LOONY TUNES AND SQUALID CRIMINALS●LP](https://auctions.yahoo.co.jp/jp/auction/m1237058337) ¥12,000（定額） 終了12/31 22:57 目立った傷や汚れなし・個人
@@ -674,10 +584,8 @@
 - **Servi** — [英7” Ernest Wilson Ernest Wilson Plays For Dancing LLP336 NORTHERN DANCE SERVI /00080](https://auctions.yahoo.co.jp/jp/auction/k1216077140) ¥713（定額） 終了01/01 03:34 やや傷や汚れあり・ストア
 - **Servi** — [英7” Harry Engleman Rambling Rose - Harry Engleman Plays Nat King Cole HH753 Northern Dance Servi /00080](https://auctions.yahoo.co.jp/jp/auction/m1182589259) ¥638（定額） 終了01/03 04:41 やや傷や汚れあり・ストア
 - **Roberto Cacciapaglia** — [Roberto Cacciapaglia Sonanze LP ロベルト・カッチャパーリア コズミック 電子音楽 Rolf-Ulrich Kaiser 再発 Mirumir](https://auctions.yahoo.co.jp/jp/auction/p1254191461) ¥2,200（入札0） 終了12/31 22:55 やや傷や汚れあり・個人
-- **Roberto Cacciapaglia** — [ROBERTO CACCIAPAGLIA/GENERAZIONI DEL CIELO●2LP](https://auctions.yahoo.co.jp/jp/auction/b1237177173) ¥4,800（定額） 終了12/30 23:19 目立った傷や汚れなし・個人
 - **Ritmia** — [米LP Ritmia Perhaps The Sea 64007 Shanachie /00260](https://auctions.yahoo.co.jp/jp/auction/1178929439) ¥2,508（定額） 終了01/03 01:59 未使用・ストア
 - **Rhythm & Noise** — [【米Verve オリジナル盤】 ELLA FITZGERALD ; RHYTHM IS MY BUSINESS / V-4056 / 黒・銀 T / 初回モノラルLP / ノイズレス](https://auctions.yahoo.co.jp/jp/auction/e1226387105) ¥1,290（入札0） 終了01/02 21:34 やや傷や汚れあり・個人
-- **Rava** — [Enrico Rava - Katcharpari - MPS ■ Promo 帯](https://auctions.yahoo.co.jp/jp/auction/n1197322658) ¥7,800（定額） 終了12/31 10:24 中古・個人
 - **Rava** — [◆SWISS RADIO JAZZ LIVE CONCERT SERIES Vol.3 (SWI LP/Sealed) -Karin Krog, Zbigniew Seifert, Francois Janneau, Enrico Rava](https://auctions.yahoo.co.jp/jp/auction/b1074657731) ¥6,980（入札0） 終了01/01 00:42 やや傷や汚れあり・個人
 - **Ramuntcho Matta** — [■1989年 オリジナル France盤 Elli Medeiros - Elli 12”LP 839 423-1 Barclay / Don Cherry / Ramuntcho Matta](https://auctions.yahoo.co.jp/jp/auction/r1151223235) ¥2,000（入札0） 即決¥3,800 終了01/03 19:13 未使用に近い・個人
 - **Ramuntcho Matta** — [欧LP Ramuntcho Matta Ramuntcho Matta WWSLP77 Wewantsounds 未開封 /00260](https://auctions.yahoo.co.jp/jp/auction/h1187369174) ¥6,211（定額） 終了01/01 14:44 やや傷や汚れあり・ストア
@@ -691,21 +599,16 @@
 - **Miguel Herrero** — [メキシコLP Miguel Herrero, Federico Garcia Lorca Interpreta Poesias De Federico Garcia Lorca FM169 MONTILLA /00260](https://auctions.yahoo.co.jp/jp/auction/g1163281345) ¥636（定額） 終了01/01 01:49 傷や汚れあり・ストア
 - **Mick Ness** — [●MICK NESS /De Ark (2nd/83年作/蘭産Avant Rock/Experimental)※蘭盤LP/特製Felt地ジャケ/厚紙Insert/白Sleeve(White印字)【EKSAKT 005】](https://auctions.yahoo.co.jp/jp/auction/q1249969765) ¥4,980（入札0） 終了01/02 19:10 目立った傷や汚れなし・個人
 - **Matthew Young** — [LP Matthew Young Undercurrents DC947 DRAG CITY 未開封 /00250](https://auctions.yahoo.co.jp/jp/auction/g1233880738) ¥7,084（定額） 終了01/01 19:46 未使用・ストア
-- **Marcello Giombini** — [国内盤 MARCELLO GIOMBINI セクシー・トランペット RCA SS2023 1x7 □](https://auctions.yahoo.co.jp/jp/auction/b1255489888) ¥352（入札0） 終了12/30 22:07 全体的に状態が悪い・ストア
 - **Marcello Giombini** — [国内盤 MARCELLO GIOMBINI 西部悪人伝 = EHI AMIGO, C'E SABATA / AUIRA BANJO (ORIGINAL SOUNDTRACK RECORDING) UNITED HIT1802 1x7 □](https://auctions.yahoo.co.jp/jp/auction/h1254879708) ¥1,498（入札0） 即決¥1,500 終了01/01 22:59 傷や汚れあり・ストア
-- **Marcello Giombini** — [イタロ Org LP ▼ Marcello Giombini - Transvitaexpress’74イタリアPCC原盤 ▼ * Italian Prog * マルチェッロ・ジョンビーニ * 伊初版 *](https://auctions.yahoo.co.jp/jp/auction/1253597382) ¥19,800（入札0） 即決¥20,000 終了12/31 07:28 未使用に近い・個人
 - **Lubomyr Melnyk** — [英LP Lubomyr Melnyk Fallen Trees ERATP116LP Erased Tapes Records /00260](https://auctions.yahoo.co.jp/jp/auction/h1176862361) ¥7,866（定額） 終了01/01 18:34 未使用・ストア
 - **Louis Sclavis** — [【新品/新宿】Louis Sclavis/Rouge (カセットテープ)(5119294)](https://auctions.yahoo.co.jp/jp/auction/r1177267540) ¥2,750（定額） 終了01/03 03:00 未使用・ストア
 - **Lagrima** — [アマリア・ロドリゲス AMALIA RODRIGUES / 涙 LAGRIMA /LP/FAD MUSIC,ファド](https://auctions.yahoo.co.jp/jp/auction/1154253835) ¥1,500（定額） 終了01/01 20:20 やや傷や汚れあり・個人
 - **Lagrima** — [7インチ Peret Una Lagrima / Lo Mato / Gato / Siempre 10027C VERGARA](https://auctions.yahoo.co.jp/jp/auction/w1244205627) ¥603（定額） 終了01/02 08:29 やや傷や汚れあり・ストア
-- **Lagrima** — [LP Narciso Yepes Recuerdos De La Alhambra, Lagrima SLA1019 LONDON Japan /00400](https://auctions.yahoo.co.jp/jp/auction/l1177397978) ¥510（定額） 終了12/31 10:39 目立った傷や汚れなし・ストア
 - **Lagrima** — [米7 Estela Nu?ez Monsieur Dupont / Una Lagrima 763000 RCA Victor /00080](https://auctions.yahoo.co.jp/jp/auction/c1172776593) ¥638（定額） 終了01/03 19:25 やや傷や汚れあり・ストア
 - **Lagrima** — [LP Narciso Yepes Recuerdos De La Alhambra, Lagrima SLA1019 LONDON Japan /00400](https://auctions.yahoo.co.jp/jp/auction/t1146896440) ¥862（定額） 終了12/31 13:58 目立った傷や汚れなし・ストア
-- **Lagrima** — [TRIO LOS CONDES la ultima lagrima LPG-1187](https://auctions.yahoo.co.jp/jp/auction/k1232312183) ¥1,430（入札0） 終了12/31 12:49 傷や汚れあり・ストア
 - **Kent Carter** — [STEVE LACY&Kent carterサイン入り★仏フランスサラバ盤★DREAMS★Derek bailey](https://auctions.yahoo.co.jp/jp/auction/b1234217871) ¥19,999（入札0） 終了01/02 18:27 目立った傷や汚れなし・個人
 - **Kenneth Knudsen** — [ニールス ヘニング ペデルセン Niels-Henning Orsted Pedersen/ケニース クヌードセン Kenneth Knudsen/Picturesピクチャーズ/SteepleChase](https://auctions.yahoo.co.jp/jp/auction/x1217949398) ¥3,000（入札0） 終了01/02 21:34 やや傷や汚れあり・個人
 - **Ken Hyder's Talisker** — [Ken Hyder's Talisker /// Land Of Stone LP 名作！ レア盤 スピリチュアル Germany](https://auctions.yahoo.co.jp/jp/auction/m1247715387) ¥3,000（入札0） 終了12/31 22:54 やや傷や汚れあり・個人
-- **Karuna** — [Karuna Khyal (Yoshihiro Takahashi 高橋義弘= Brast Burn) - Alomoni 1985 限定再発アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/l1244858897) ¥7,480（定額） 終了12/31 00:37 未使用・個人
 - **Karuna** — [811★80917-⑤ LP レコード いのちの底を掘ると海が見える KARUNA 慈悲 永江雅俊 Press1988 LIVE IN ASAHIKAWA 1987](https://auctions.yahoo.co.jp/jp/auction/t1244880557) ¥2,000（入札0） 終了01/03 20:47 やや傷や汚れあり・個人
 - **Jorge Lopez Ruiz** — [★新品！Jorge Lopez Ruiz / El Grito - Suite Para Orquesta de Jazz アナログ再発盤LP Pleasantville 26 rue Pville アルゼンチンジャズ](https://auctions.yahoo.co.jp/jp/auction/e1256517560) ¥4,280（定額） 終了01/03 16:43 未使用・個人
 - **Jorge Lopez Ruiz** — [LP Jorge Lopez Ruiz Coraje ALT027 Altercat Records 未開封 /00260](https://auctions.yahoo.co.jp/jp/auction/p1227458395) ¥5,677（定額） 終了01/01 02:58 未使用・ストア
@@ -715,23 +618,16 @@
 - **Il Guardiano Del Faro** — [イタリア 美品 IL GUARDIANO DEL FARO (灯台守) 82年作 甘美なメロディRCA 伊 イタリアン ロック イタロ 送料無料](https://auctions.yahoo.co.jp/jp/auction/v1256382644) ¥3,600（入札0） 終了01/02 21:16 目立った傷や汚れなし・個人
 - **George Gruntz** — [国内盤 THE GEORGE GRUNTZ CONCERT JAZZ BAND THEATRE ECM 25MJ 3379 1LP](https://auctions.yahoo.co.jp/jp/auction/w1257663616) ¥1,498（入札0） 即決¥1,500 終了01/01 22:03 やや傷や汚れあり・ストア
 - **George Gruntz** — [独LP George Gruntz First Prize ENJA60041 ENJA /00260](https://auctions.yahoo.co.jp/jp/auction/j1213882921) ¥2,728（定額） 終了01/02 13:40 やや傷や汚れあり・ストア
-- **George Gruntz** — [LP George Gruntz George Gruntz Concert Jazz BAND PAP25046 KENWOOD Japan Vinyl /00260](https://auctions.yahoo.co.jp/jp/auction/u1162954611) ¥1,302（定額） 終了12/31 03:42 目立った傷や汚れなし・ストア
 - **George Gruntz** — [LP/The George Gruntz Concert Jazz Band '83/Theatre/25MJ 3379](https://auctions.yahoo.co.jp/jp/auction/p506925945) ¥1,600（入札0） 即決¥1,760 終了01/01 23:12 中古・個人
 - **G.I. Gurdjieff** — [EXPERIMENTAL LP/国内/ライナー付き美盤/G. I. Gurdjieff - Keith Jarrett - Sacred Hymns/C-00236](https://auctions.yahoo.co.jp/jp/auction/g1174528634) ¥1,000（入札0） 終了01/01 21:23 目立った傷や汚れなし・個人
-- **G.I. Gurdjieff** — [G. I. Gurdjieff Keith Jarrett / Sacred Hymns LP CM Records ・TRIO RECORDS](https://auctions.yahoo.co.jp/jp/auction/s1207681800) ¥2,640（定額） 終了12/31 01:19 やや傷や汚れあり・ストア
 - **G.I. Gurdjieff** — [US盤LP●現代曲ソロピアノ●Keith Jarrett/キース・ジャレット「G.I.Gurdjieff/Sacred Hymns」(ECM/Warner Bros.)](https://auctions.yahoo.co.jp/jp/auction/x1173056199) ¥1,800（入札0） 終了01/01 21:32 未使用に近い・個人
-- **Francois Jeanneau** — [♪LPレコード Francois Jeanneau（フランソワ・ジャンノー）Techniques Douces OWL04♪経年保管品](https://auctions.yahoo.co.jp/jp/auction/m1244959026) ¥2,900（入札0） 終了12/30 22:06 やや傷や汚れあり・ストア
 - **Francois Jeanneau** — [【コピス吉祥寺】FRANCOIS JEANNEAU/UNE BIEN CURIEUSE PLANETE(PALM22)](https://auctions.yahoo.co.jp/jp/auction/m1214042142) ¥60,500（定額） 終了01/03 11:03 やや傷や汚れあり・ストア
-- **Faramarz Payvar** — [LP 国内盤 Harmonia Mundi TAICHIKU ULX-3239-H / Faramarz Payvar Und Sein Ensemble / Persische Kunstmusik](https://auctions.yahoo.co.jp/jp/auction/1257842800) ¥500（入札0） 終了12/30 21:43 やや傷や汚れあり・個人
 - **Faramarz Payvar** — [LP Faramarz Payvar & Ensemble A Persian Heritage H72060 NONRSUCH US Vinyl](https://auctions.yahoo.co.jp/jp/auction/m1253859917) ¥2,178（定額） 終了12/31 18:07 やや傷や汚れあり・ストア
-- **Evan Parker** — [STEVE LACY/SAXOPHONE SPECIAL●LP Evan Parker, Steve Potts, Trevor Watts, Derek Bailey, Michel Waisvisz](https://auctions.yahoo.co.jp/jp/auction/b1221007483) ¥12,000（定額） 終了12/30 23:23 やや傷や汚れあり・個人
 - **Evan Parker** — [Steve Lacy/Tristan Honsinger/Evan Parker/Kenny Wheeler/Kent Carter他 - Laboratorio Della Quercia 限定再発二枚組アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/n1177766841) ¥8,480（定額） 終了01/01 00:50 未使用・個人
-- **Dou** — [J08 ◎MAYA マルチニークの女 FANM MATINIK DOU ピクチャー盤◎寺島レコード9000](https://auctions.yahoo.co.jp/jp/auction/1218232415) ¥9,800（定額） 終了12/31 01:35 目立った傷や汚れなし・個人
 - **Dou** — [MAYA / Fanm Matinik Dou 帯付 LP Vinyl record (アナログ盤・レコード)](https://auctions.yahoo.co.jp/jp/auction/f1223015505) ¥7,090（定額） 終了12/31 15:48 やや傷や汚れあり・ストア
 - **Dou** — [12インチ Latin Swing, Loleatta Holloway Gotta Be #1 55551 Salsoul Records, Dou](https://auctions.yahoo.co.jp/jp/auction/b1257664871) ¥603（定額） 終了01/01 14:53 やや傷や汚れあり・ストア
 - **Dou** — [7” Karoline Kruger / Rustless Dou You Call It Love (Pink Label) 14556 Carrere /00080](https://auctions.yahoo.co.jp/jp/auction/o1232308561) ¥858（定額） 終了12/31 18:54 やや傷や汚れあり・ストア
 - **Dou** — [7インチ Kurt Raimond & His Orchestra Wednesdays Child / Dou-liou Dou-liou Saint-tropez DP1521 POLYDOR](https://auctions.yahoo.co.jp/jp/auction/x1244237789) ¥383（定額） 終了01/02 04:27 やや傷や汚れあり・ストア
-- **Dou** — [j65 ◎MAYA マヤ マルチニークの女 FANM MATINIK DOU 帯つき◎寺島レコード](https://auctions.yahoo.co.jp/jp/auction/w1223084809) ¥9,800（定額） 終了12/31 01:34 目立った傷や汚れなし・個人
 - **Dou** — [LP Adamo Les Chansons Dou Je Viens 253P40 EPIC /00260](https://auctions.yahoo.co.jp/jp/auction/s1147066760) ¥1,848（定額） 終了12/31 14:43 目立った傷や汚れなし・ストア
 - **Dou** — [仏7 Johnny Hallyday Wap-dou-wap 432724BE PHILIPS /00080](https://auctions.yahoo.co.jp/jp/auction/q1147063759) ¥3,168（定額） 終了12/31 18:42 やや傷や汚れあり・ストア
 - **Dou** — [2discs LP Doobie Brothers What A Long Strained Trip Its Been SODD004 SINGERS ORIGINAL DOU](https://auctions.yahoo.co.jp/jp/auction/k1250354451) ¥6,578（定額） 終了01/01 06:49 やや傷や汚れあり・ストア
@@ -742,7 +638,6 @@
 - **Catfish** — [■新品■Catfish キャットフィッシュ/get down(LP)](https://auctions.yahoo.co.jp/jp/auction/q1110708660) ¥1,800（定額） 終了01/01 15:10 未使用・ストア
 - **Catfish** — [LP Catfish Hodge Soap Operas W202 WESTBOUND](https://auctions.yahoo.co.jp/jp/auction/h1243177371) ¥1,078（定額） 終了12/31 16:41 傷や汚れあり・ストア
 - **Catfish** — [The Bluesbusters / Accept No Substitute / '86 US Landslide Records / 初盤 / feat.Paul Barrere, Catfish Hodge, Nicolette Larson](https://auctions.yahoo.co.jp/jp/auction/e1234408747) ¥2,000（入札0） 終了12/31 20:44 目立った傷や汚れなし・個人
-- **Catfish** — [CATFISH HODGES/BOUT WITH THE BLUES/良品/ブレイク](https://auctions.yahoo.co.jp/jp/auction/m100893823) ¥1,580（入札0） 終了12/30 21:31 中古・個人
 - **Catfish** — [欧LP Catfish Get Down BN26505 Epic /00260](https://auctions.yahoo.co.jp/jp/auction/p1176251313) ¥3,278（定額） 終了01/03 04:20 未使用・ストア
 - **Catfish** — [B.J. Ward - Vocal Ease 限定盤 B・J・ウォード Music On Vinyl, Catfish, Universal Music 2020 SKK0507](https://auctions.yahoo.co.jp/jp/auction/w1246504204) ¥3,300（入札0） 終了01/02 22:46 やや傷や汚れあり・個人
 - **Catfish** — [加7” Herb Alpert & The Tijuana Bras El Bimbo / Catfish AM1714S A&M Records /00080](https://auctions.yahoo.co.jp/jp/auction/q1211430437) ¥638（定額） 終了01/02 15:39 やや傷や汚れあり・ストア
@@ -750,22 +645,16 @@
 - **Catfish** — [Four Tops Catfish / Look At My Baby ABC US ABC-12223 202682 SOUL DISCO ソウル ディスコ レコード 7インチ 45](https://auctions.yahoo.co.jp/jp/auction/m1094827658) ¥780（定額） 終了01/02 07:07 やや傷や汚れあり・個人
 - **Catfish** — [欧7 Catfish & The Bottlemen Showtime 00602465111880 Island Records /00080](https://auctions.yahoo.co.jp/jp/auction/m1176219037) ¥3,443（定額） 終了01/02 11:58 未使用・ストア
 - **Catalin Tircolea** — [RICK VAN DER LINDEN / CATALIN TIRCOLEA /VARIATIONS/LP/プログレ/BACH,FUGE G-MOLL/SATIE,GYMNOPEDIES/THE BEATELS](https://auctions.yahoo.co.jp/jp/auction/r450751805) ¥1,800（定額） 終了12/31 20:37 やや傷や汚れあり・個人
-- **Byard Lancaster** — [Sounds Of Liberation - S/T - Porter ■ Byard Lancaster Khan Jamal Dogtown](https://auctions.yahoo.co.jp/jp/auction/v1217875878) ¥18,000（定額） 終了12/31 10:33 中古・個人
 - **Byard Lancaster** — [LP Byard Lancaster My Pure Joy STRUT240LP Black Fire 未開封 /00260](https://auctions.yahoo.co.jp/jp/auction/f1235668134) ¥5,511（定額） 終了01/02 01:07 未使用・ストア
 - **Byard Lancaster** — [David Eyges with Byard Lancaster & Sunny Murray / Crossroads (Music Unlimited) シュリンク](https://auctions.yahoo.co.jp/jp/auction/d1177566250) ¥3,500（定額） 終了01/01 20:33 目立った傷や汚れなし・個人
 - **Byard Lancaster** — [３枚で送料無料【独Moers】Shannon Jackson & The Decoding Society/Nasty (Byard Lancaster, Charles Brackeen, etc)](https://auctions.yahoo.co.jp/jp/auction/l1215822710) ¥1,498（入札0） 終了12/31 22:39 目立った傷や汚れなし・個人
-- **Byard Lancaster** — [３枚で送料無料【仏BYG】Sunny Murray/An Even Break (Never Give A Sucker) Byard Lancaster, Kenneth Terroade, Malachi Favors](https://auctions.yahoo.co.jp/jp/auction/r336483053) ¥4,998（入札0） 終了12/30 22:58 目立った傷や汚れなし・個人
 - **Beverly Glenn-Copeland** — [LP Beverly Glenn-Copeland Beverly Glenn-Copeland TRANS465X TRANSGRESSIVE 未開封 /00260](https://auctions.yahoo.co.jp/jp/auction/g1219174682) ¥6,293（定額） 終了01/01 10:00 未使用・ストア
 - **Beverly Glenn-Copeland** — [LP Beverly Glenn-copeland Primal Prayer TGSS4651 TRANSGRESSIVE 未開封](https://auctions.yahoo.co.jp/jp/auction/g1243170858) ¥8,726（定額） 終了01/01 16:44 未使用・ストア
 - **Beverly Glenn-Copeland** — [LP Beverly Glenn-Copeland Beverly Copeland TRANS466X TRANSGRESSIVE 未開封 /00260](https://auctions.yahoo.co.jp/jp/auction/w1219169430) ¥6,293（定額） 終了01/01 15:17 未使用・ストア
 - **Beverly Glenn-Copeland** — [欧LP Beverly Glenn-Copeland The Ones Ahead TRANS674X Transgressive Record /00260](https://auctions.yahoo.co.jp/jp/auction/g1177721018) ¥5,349（定額） 終了01/01 02:25 未使用・ストア
 - **Beverly Glenn-Copeland** — [欧LP Beverly Glenn-Copeland The Ones Ahead TRANS674X Transgressive Record /00260](https://auctions.yahoo.co.jp/jp/auction/j1178940923) ¥5,349（定額） 終了01/01 12:30 未使用・ストア
 - **Beverly Glenn-Copeland** — [Beverly Glenn-Copeland Laughter in Summer (Vinyl) 12" Album Colouレッド / Vinyl 海外 即決](https://auctions.yahoo.co.jp/jp/auction/n1257697912) ¥13,189（定額） 終了01/01 01:21 未使用・ストア
-- **Antonio Adolfo** — [7” Antonio Adolfo & Brazuca Gloria, Glorinha / O Baile Do Clube / Ao Redor / M.G. 8-80-88 アントニオ アドルフォ & ブラズーカ MPB](https://auctions.yahoo.co.jp/jp/auction/m1241684567) ¥1,480（定額） 終了12/30 21:52 やや傷や汚れあり・個人
-- **Annette Peacock** — [Annette Peacock & Paul Bley - Dual Unity - Freedom ■](https://auctions.yahoo.co.jp/jp/auction/u1229305125) ¥9,800（定額） 終了12/31 10:31 中古・個人
 - **Annette Peacock** — [オリジナル / Bruford / Allan Holdsworth Jeff Berlin Kenny Wheeler Annette Peacock / Feels Good To Me / Polydor / PD-1-6149](https://auctions.yahoo.co.jp/jp/auction/d1078864935) ¥3,800（定額） 終了01/02 22:13 目立った傷や汚れなし・個人
-- **Annette Peacock** — [Annette Peacock アネット・ピーコック/Cikada String Quartet - An Acrobat's Heart 限定再発二枚組アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/v1172392277) ¥13,980（定額） 終了12/31 00:13 未使用・個人
-- **Annette Peacock** — [Annette Peacock アネット・ピーコック - X-Dreams 限定再発ゴールド・カラー・アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/q1084921211) ¥7,480（定額） 終了12/31 00:13 未使用・個人
 - **Annette Peacock** — [Annette Peacock - The Perfect Release (USオリジナル/LP/アルバム/J-Live/Madd Rappeネタ)](https://auctions.yahoo.co.jp/jp/auction/v1229602775) ¥15,800（定額） 終了01/01 12:45 目立った傷や汚れなし・個人
 - **Annette Peacock** — [Annette Peacock X-Dreams 12" Black バイナル LP Tomato Music 1979 TOM 7025 海外 即決](https://auctions.yahoo.co.jp/jp/auction/h1257641667) ¥12,878（定額） 終了01/01 01:54 やや傷や汚れあり・ストア
 - **Alessandro Alessandroni** — [7” Alessandro Alessandroni, Mouni Dont Give Up / Tema Di Susie RLV4503 Four Flies Records /00080](https://auctions.yahoo.co.jp/jp/auction/d1237339261) ¥3,520（定額） 終了01/01 04:25 未使用・ストア
@@ -776,33 +665,20 @@
 - **Alessandro Alessandroni** — [伊LP Alessandro Alessandroni, pAd Sangue Di Sbirro ／ pAd Reworks FLIESDJ09 Four Flies Records /00260](https://auctions.yahoo.co.jp/jp/auction/r1164418478) ¥3,655（定額） 終了01/02 06:21 未使用・ストア
 - **Alessandro Alessandroni** — [伊LP Alessandro Alessandroni Formula 1 NellInferno Del Grand Prix LPF093 Beat Records Company 未開封 /00260](https://auctions.yahoo.co.jp/jp/auction/g1184776955) ¥8,427（定額） 終了01/01 13:55 未使用・ストア
 - **Alessandro Alessandroni** — [LP Ost, Alessandro Alessandroni Paesaggio Bellico FLIES72 FOUR FLIES 未開封 /00250](https://auctions.yahoo.co.jp/jp/auction/x1235547572) ¥7,774（定額） 終了01/01 17:50 未使用・ストア
-- **Alessandro Alessandroni** — [欧12” Alessandro Alessandroni Manhattan (Nightclub Version); (Daylight Version) / FLIESDJ09 Four Files /00230](https://auctions.yahoo.co.jp/jp/auction/p1177708349) ¥4,378（定額） 終了12/31 07:32 未使用・ストア
-- **After Dinner** — [３枚で送料無料【英Re Records】After Dinner, Steve Moore, etc/Re Records Quarterly Vol. 1 No. 4](https://auctions.yahoo.co.jp/jp/auction/v1228152687) ¥9,498（入札0） 終了12/30 22:39 目立った傷や汚れなし・個人
 - **Acezantez** — [Acezantez (Croatian Avant-Garde Band - Like MEV, AMM) - Acezantez 限定再発アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/u1085022007) ¥4,980（定額） 終了01/01 00:28 未使用・個人
 
-## 2026-12-26（141点）
+## 2026-12-26（100点）
 
 - **矢口博康** — [レコード サロン・ミュージック／MY GIRL FRIDAY、C28A0297、帯なし、レンタル落ちです、岡野ハジメ、矢口博康ほか参加](https://auctions.yahoo.co.jp/jp/auction/u1135043828) ¥500（入札0） 終了01/01 22:28 やや傷や汚れあり・個人
-- **矢口博康** — [Shi-Shonen Singing Circuit LP 戸田誠司 福原まり 渡辺等 友田真吾 細野晴臣 矢口博康 フェアチャイルド FRARCHILD](https://auctions.yahoo.co.jp/jp/auction/1100902300) ¥1,000（入札0） 終了12/30 21:18 やや傷や汚れあり・個人
-- **矢口博康** — [《見本盤》山田淳『鏡の中のヒーロー』LP〜岡野はじめ/矢口博康/長戸大幸/ジミー・ページになれなかったよ/帯付/にほ](https://auctions.yahoo.co.jp/jp/auction/j1094510360) ¥25,000（入札0） 終了12/30 22:33 目立った傷や汚れなし・個人
 - **森下登喜彦** — [JPN Orig◆帯付き◆美盤◆LP◆森下登喜彦「Survival(サバイバル)」◆1979年 22PG-2◆OST さいとうたかを 電子音楽 Experimental アニメ](https://auctions.yahoo.co.jp/jp/auction/l1256070121) ¥1,980（入札0） 終了12/31 22:49 目立った傷や汚れなし・個人
 - **森下登喜彦** — [「サバイバル」邦LPレコード 1979年★★さいとう たかを たかお 森下登喜彦 富山敬 神谷明 吉田理保子 survival break down takao saitou](https://auctions.yahoo.co.jp/jp/auction/o1242304455) ¥5,000（入札0） 終了12/31 22:11 やや傷や汚れあり・個人
 - **森下登喜彦** — [LP アニメ, 森下登喜彦 サバイバル 22PG2 PHILIPS /00260](https://auctions.yahoo.co.jp/jp/auction/k1195362623) ¥748（定額） 終了01/01 06:46 やや傷や汚れあり・ストア
 - **森下登喜彦** — [竹宮恵子 / 森下登喜彦 - ガラスの迷路 / 竹宮恵子ファンタジック・ワールド](https://auctions.yahoo.co.jp/jp/auction/o400220728) ¥2,000（入札0） 終了01/01 21:02 傷や汚れあり・個人
-- **森下登喜彦** — [森下登喜彦 サバイバル 22PG-2](https://auctions.yahoo.co.jp/jp/auction/f1253829586) ¥770（入札0） 終了12/31 12:34 傷や汚れあり・ストア
 - **森下登喜彦** — [LP 森下登喜彦 トッカータ PU1 DHARMA /00260](https://auctions.yahoo.co.jp/jp/auction/1149408493) ¥13,182（定額） 終了01/01 02:14 やや傷や汚れあり・ストア
-- **森下登喜彦** — [LP★森下登喜彦/トッカータ(帯付/DHARMA,ぷ-1,'71)★Tokihiko Morishita/TOCCATA/東芝音工/PRIVATE PRESS WITH OBI](https://auctions.yahoo.co.jp/jp/auction/f1149721584) ¥25,000（入札0） 終了12/30 21:55 やや傷や汚れあり・個人
 - **吉原すみれ** — [国内盤 吉原すみれ パーカッション RCA RDC9 1LP](https://auctions.yahoo.co.jp/jp/auction/b1255843011) ¥2,498（入札0） 即決¥2,500 終了01/01 22:38 やや傷や汚れあり・ストア
-- **吉原すみれ** — [【HMV渋谷】吉原すみれ/チクルス&エクローグ(RDC1)](https://auctions.yahoo.co.jp/jp/auction/o1254736892) ¥2,420（定額） 終了12/31 04:18 やや傷や汚れあり・ストア
-- **吉原すみれ** — [吉原すみれ Sumire Yoshihara The Music Space Of Percussion Vol. 3 LP](https://auctions.yahoo.co.jp/jp/auction/p1219937551) ¥3,000（定額） 終了12/30 21:11 やや傷や汚れあり・個人
-- **吉原すみれ** — [吉原すみれ SUMIRE YOSHIHARA PERCUSSION LP](https://auctions.yahoo.co.jp/jp/auction/l1219916393) ¥3,800（定額） 終了12/30 21:11 やや傷や汚れあり・個人
-- **吉原すみれ** — [DAM 高音質 ジョン海山ネプチューン / デジタル45 帯付き DOR-0114 マニアを追い越せ！大作戦 吉原すみれ 稲葉国光](https://auctions.yahoo.co.jp/jp/auction/b1173505149) ¥2,500（入札0） 終了12/30 22:18 目立った傷や汚れなし・個人
 - **吉原すみれ** — [◆JOHN KAIZAN NEPTUNE/DIGITAL 45 (JPN LP/45rpm/Sealed) -ジョン海山ネプチューン, 吉原すみれ, 稲葉国光, DAM, Audiophile](https://auctions.yahoo.co.jp/jp/auction/k1189331621) ¥4,980（定額） 終了01/01 01:33 やや傷や汚れあり・個人
-- **Willem Breuker** — [WILLEM BREUKER KOLLEKTIEF/IN HOLLAND●2LP](https://auctions.yahoo.co.jp/jp/auction/o1102324559) ¥5,000（定額） 終了12/30 23:27 目立った傷や汚れなし・個人
 - **Willem Breuker** — [中古LP「Getrommel In De Nacht」Willem Breuker / ウィレム・ブロイカー オランダ盤](https://auctions.yahoo.co.jp/jp/auction/g1100159089) ¥2,640（入札0） 終了01/01 22:14 やや傷や汚れあり・ストア
-- **Willem Breuker** — [３枚で送料無料【蘭Bvhaast】Willem Breuker Kollektief/Klap Op De Vuurpijl](https://auctions.yahoo.co.jp/jp/auction/g263954775) ¥4,498（入札0） 終了12/30 22:57 目立った傷や汚れなし・個人
 - **Waste Of Time** — [7インチ Owen Paul My Favourite Waste Of Time A7125 Epic](https://auctions.yahoo.co.jp/jp/auction/1246515221) ¥570（定額） 終了01/02 10:41 やや傷や汚れあり・ストア
-- **Waste Of Time** — [英7” Alun Davies Waste Of Time CBSS8302 CBS /00080](https://auctions.yahoo.co.jp/jp/auction/o1186659599) ¥1,848（定額） 終了12/31 03:24 やや傷や汚れあり・ストア
 - **Waldjinah** — [LP Indonesia「 Waldjinah 」インドネシア Tropical Jazzy Psych Kerontjong Dope ソロ 70's 幻稀少名盤 Vintage 国宝的歌手](https://auctions.yahoo.co.jp/jp/auction/d1206698712) ¥4,800（入札0） 終了12/31 22:51 やや傷や汚れあり・個人
 - **Waldjinah** — [LP Indonesia「 Waldjinah 」インドネシア Tropical Island Krontjong 70's 幻稀少人気盤 国宝的歌手 クロンチョン](https://auctions.yahoo.co.jp/jp/auction/h1203083961) ¥4,800（入札0） 終了12/31 22:51 やや傷や汚れあり・個人
 - **Waldjinah** — [LP Indonesia 「 Waldjinah 」インドネシア Tropical Jazzy Kerontjong Island Pop 70's 幻稀少盤 クロンチョン 国宝的人気歌手](https://auctions.yahoo.co.jp/jp/auction/x1230664480) ¥4,800（入札0） 終了12/31 22:50 やや傷や汚れあり・個人
@@ -812,37 +688,24 @@
 - **Vince Tempera** — [The Sound Of Andre Carr Soulfull Strutカバー Vince Tempera](https://auctions.yahoo.co.jp/jp/auction/w1186821873) ¥4,699（定額） 終了12/31 16:35 やや傷や汚れあり・個人
 - **Units** — [The Vincent Units★中古7’シングルUK盤「ヴィンセント・ユニッツ～Carnival Song」](https://auctions.yahoo.co.jp/jp/auction/m1257670339) ¥2,000（入札0） 終了01/01 20:12 やや傷や汚れあり・個人
 - **Tribu** — [TRIBU★BARRIU CHINU★スペイン★スパニッシュ・プログレッシヴ・ロック～ジャズロック★カタルニア地方](https://auctions.yahoo.co.jp/jp/auction/g396533389) ¥5,980（定額） 終了01/02 07:25 目立った傷や汚れなし・個人
-- **Tribu** — [Tribu Bahar? - Baharulog?a 7 Vinyl](https://auctions.yahoo.co.jp/jp/auction/o1051303594) ¥1,580（定額） 終了12/31 03:54 未使用・ストア
 - **Tonight At Noon** — [米 Atlantic 青緑 囲み黒ファン コート Charlie Mingus／ Tonight At Noon SD 1416](https://auctions.yahoo.co.jp/jp/auction/w1160857415) ¥3,800（定額） 終了12/31 20:50 やや傷や汚れあり・個人
 - **Tonight At Noon** — [【US盤/LW刻印/極美】CHARLIE MINGUS - TONIGHT AT NOON](https://auctions.yahoo.co.jp/jp/auction/c1177922389) ¥5,980（定額） 終了12/31 22:30 やや傷や汚れあり・個人
 - **Tonight At Noon** — [米LP Charlie Mingus Tonight At Noon SD1416 ATLANTIC /00260](https://auctions.yahoo.co.jp/jp/auction/v1213895377) ¥10,978（定額） 終了01/02 06:12 やや傷や汚れあり・ストア
-- **The Pyramids** — [■ザ・ピラミッズ■恋のテレパシー■'64■THE PYRAMIDS■即決■洋楽■EP レコード■60607](https://auctions.yahoo.co.jp/jp/auction/l1233063297) ¥2,753（定額） 終了12/31 07:28 やや傷や汚れあり・個人
 - **The Pyramids** — [The Emotions / The Pyramids - Echo / Ankle Bracelet (A) OL-FB218](https://auctions.yahoo.co.jp/jp/auction/u1255986398) ¥390（入札0） 終了12/31 22:48 やや傷や汚れあり・個人
 - **The Pyramids** — [The Triplets - You Don't Have To Go Home Tonight / Pyramids Of Pleasure (A) RP-AV737](https://auctions.yahoo.co.jp/jp/auction/m1254121596) ¥390（入札0） 終了12/31 22:43 やや傷や汚れあり・個人
-- **The Pyramids** — [加7 Bob Moore & His Orchestra / The Pyramids (My Hearts In) Mexico / Penetration URC1162 Underground Records (3) /00080](https://auctions.yahoo.co.jp/jp/auction/j1165040483) ¥748（定額） 終了12/31 06:58 目立った傷や汚れなし・ストア
 - **The Pyramids** — [THE PYRAMIDS Ankle Bracelet / THE EMOTIONS Echo R'N'B 102/101 Doo Wop 45 海外 即決](https://auctions.yahoo.co.jp/jp/auction/o1257672897) ¥18,089（定額） 終了01/01 01:26 やや傷や汚れあり・ストア
 - **The Gordian Knot** — [【VTG14】THE GORDIAN KNOT 「Tones」, 68 US Original ★ソフト・ロック/サイケデリック・ロック](https://auctions.yahoo.co.jp/jp/auction/f1221923658) ¥6,500（入札0） 即決¥7,000 終了01/02 20:36 目立った傷や汚れなし・個人
-- **Terry Fox** — [7” Mornn Sun Terry (A Tribute To Terry Fox) 1001 Condor /00080](https://auctions.yahoo.co.jp/jp/auction/c1232283117) ¥858（定額） 終了12/31 04:37 やや傷や汚れあり・ストア
 - **Teddy Lasry** — [LP Teddy LASRY Escalade SI822 VINYMATIC 未開封 /00260](https://auctions.yahoo.co.jp/jp/auction/u1230846885) ¥5,901（定額） 終了01/01 18:41 未使用・ストア
 - **Teddy Lasry** — [欧LP Teddy LASRY Escalade SI822 VINYMATIC 未開封 /00260](https://auctions.yahoo.co.jp/jp/auction/g1187386933) ¥5,564（定額） 終了01/01 04:04 やや傷や汚れあり・ストア
 - **Teddy Lasry** — [仏LP Teddy Lasry,frederic Mercier,c + Ou - 8000 MC28 VINYMATIC 未開封 /00260](https://auctions.yahoo.co.jp/jp/auction/t1200330611) ¥5,951（定額） 終了01/01 06:15 やや傷や汚れあり・ストア
 - **Teddy Lasry** — [仏LP Teddy Lasry Tutti Fluti PW22 Vinymatic RECORDS 未開封 /00260](https://auctions.yahoo.co.jp/jp/auction/t1200328575) ¥5,951（定額） 終了01/01 18:20 やや傷や汚れあり・ストア
-- **Steve Fisk** — [《米K》Lois“INFINITY PLUS”LP〜Brendan Canty/Heather Dunn/Lois Maffeo /Elliott Smith/Steve Fisk](https://auctions.yahoo.co.jp/jp/auction/h1244078735) ¥2,800（入札0） 終了12/30 22:28 目立った傷や汚れなし・個人
-- **Space Art** — [仏7” Space Art (2) Onyx 49257 IF Records /00080](https://auctions.yahoo.co.jp/jp/auction/n1195482658) ¥713（定額） 終了12/31 03:27 やや傷や汚れあり・ストア
-- **Space Art** — [英7 Space Art Onyx AHA503 Ariola Hansa /00080](https://auctions.yahoo.co.jp/jp/auction/w1165036626) ¥713（定額） 終了12/31 06:55 やや傷や汚れあり・ストア
 - **Siegfried Kessler** — [仏 Impro オリジナル Siegfried Kessler Trio Featuring Archie Shepp ／Invitation SR22 - 118,J.-F. Jenny-Clark](https://auctions.yahoo.co.jp/jp/auction/m1194601349) ¥3,300（定額） 終了01/01 20:09 やや傷や汚れあり・個人
 - **Sheila Chandra** — [★Ancient Beatbox With Sheila Chandra - Raining (My Eyes Are Filled With Clouds) Remix](https://auctions.yahoo.co.jp/jp/auction/1253776468) ¥1,500（定額） 終了01/01 13:30 やや傷や汚れあり・個人
 - **Sheila Chandra** — [SHEILA CHANDRA / ALL YOU WANT IS MORE (12インチシングル)](https://auctions.yahoo.co.jp/jp/auction/f1249506005) ¥3,135（定額） 終了01/02 02:41 やや傷や汚れあり・ストア
-- **Sheila Chandra** — [Monsoon / Shakti (The Meaning Of Within) B-1のDUBが狂気のやばさ！SHEILA CHANDRA在籍1982年エスニックニューウェーブ12インチ](https://auctions.yahoo.co.jp/jp/auction/x1126318983) ¥2,300（入札0） 即決¥2,500 終了12/30 21:09 やや傷や汚れあり・個人
-- **Sheila Chandra** — [Sheila Chandra / Nada Brahma 1985 インド音楽からのニューウェイヴへの返答、エスノ~アンビエント傑作LP!!](https://auctions.yahoo.co.jp/jp/auction/g1211764484) ¥2,800（入札0） 即決¥3,000 終了12/30 21:26 やや傷や汚れあり・個人
-- **Sheila Chandra** — [1985 エスニックNW~ラーガアアンビエント傑作！！ Sheila Chandra Nada Brahma LP](https://auctions.yahoo.co.jp/jp/auction/b1003400996) ¥2,500（入札0） 即決¥2,700 終了12/30 21:07 やや傷や汚れあり・個人
 - **Ruins** — [国内盤 RUINS RUINS III TRANSRECORDS TRANS39 1LP](https://auctions.yahoo.co.jp/jp/auction/m1257650064) ¥4,998（入札0） 即決¥5,000 終了01/01 22:16 やや傷や汚れあり・ストア
 - **Ruins** — [SEX／We Are Not In The Least Afraid Of Ruins／2枚組カラーレコード／印刷レコードビニールカバー付き](https://auctions.yahoo.co.jp/jp/auction/p1238743919) ¥8,000（入札0） 終了12/31 23:12 未使用に近い・個人
-- **Ruins** — [LPレコード FUTURO / HABITOS RUINS](https://auctions.yahoo.co.jp/jp/auction/j1238111487) ¥2,200（定額） 終了12/31 03:18 傷や汚れあり・ストア
 - **Ruins** — [7” Ssly Scout I And I / Dub Dub From The Ruins U /00048](https://auctions.yahoo.co.jp/jp/auction/n1231689391) ¥3,256（定額） 終了01/01 13:37 未使用・ストア
 - **Ruins** — [英12” Lies Damned Lies Love Among The Ruins SRNT119 Siren /00250](https://auctions.yahoo.co.jp/jp/auction/f1198140611) ¥1,078（定額） 終了01/01 17:29 やや傷や汚れあり・ストア
-- **Ruins** — [英7 Lies Damned Lies Love Among The Ruins SRN119 Siren (3) /00080](https://auctions.yahoo.co.jp/jp/auction/q1165048950) ¥713（定額） 終了12/31 05:12 目立った傷や汚れなし・ストア
-- **Ruins** — [米7 Earl Wright On The Road To Ruins SG2656 SOUL GALORE /00080](https://auctions.yahoo.co.jp/jp/auction/e1146105474) ¥1,408（定額） 終了12/31 08:18 やや傷や汚れあり・ストア
 - **Ruins** — [7 Eugene Ormandy The Philadelphia Orchestra Coronation March From Le Prophete / Turkish March From Ruins Of Athe LSS1289C CBS /00](https://auctions.yahoo.co.jp/jp/auction/k1171494005) ¥493（定額） 終了01/01 06:51 傷や汚れあり・ストア
 - **Roland Bocquet** — [Roland Bocquet (=Catharsis) - Paradia 限定再発アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/l1083599465) ¥4,480（定額） 終了01/01 00:14 未使用・個人
 - **Robertinho Silva** — [HERMETO PASCHOAL プロデュース ALEUDA / Oferenda ROBERTINHO SILVA 参加 AS ONE KIRK DE GIORGIO OFFWORLD Remix 美品](https://auctions.yahoo.co.jp/jp/auction/g1153875690) ¥3,000（入札0） 終了12/31 22:09 未使用に近い・個人
@@ -851,24 +714,18 @@
 - **Ossian** — [Ossian★独/英Orig.盤](https://auctions.yahoo.co.jp/jp/auction/d1066276622) ¥3,800（入札0） 終了01/01 23:45 目立った傷や汚れなし・個人
 - **Ossian** — [Ossian★スコットランド Springthyme Orig.盤](https://auctions.yahoo.co.jp/jp/auction/s673377010) ¥3,000（入札0） 終了01/01 23:30 目立った傷や汚れなし・個人
 - **Ossian** — [◆OSSIAN/SEAL SONG (UK LP)](https://auctions.yahoo.co.jp/jp/auction/207041047) ¥2,580（定額） 終了01/01 02:10 中古・個人
-- **Ossian** — [◆OSSIAN/LIGHTS ON A DISTANT SHORE (UK LP)](https://auctions.yahoo.co.jp/jp/auction/w86489318) ¥2,500（入札0） 終了12/31 01:30 中古・個人
-- **Ossian** — [LP Ossian Dove Across The Water IR004 Iona /00260](https://auctions.yahoo.co.jp/jp/auction/s1232286698) ¥1,078（定額） 終了12/31 09:41 目立った傷や汚れなし・ストア
 - **Not Drowning, Waving** — [LP Not Drowning, Waving Claim MBLP7012 MIGHTY BOY /00260](https://auctions.yahoo.co.jp/jp/auction/h1239150935) ¥1,848（定額） 終了01/02 02:59 やや傷や汚れあり・ストア
 - **Not Drowning, Waving** — [LP Loyle Carner Not Waving, But Drowning 060257739196 VIRGIN 未開封 /00260](https://auctions.yahoo.co.jp/jp/auction/e1242186867) ¥7,760（定額） 終了01/01 15:09 未使用・ストア
 - **Mauricio Kagel** — [米LP Mauricio Kagel, Per Norgard, Arne Nordheim, Richard Grayson, James Nightingale Pandorasbox / Arcana / Dinosaurus /00260](https://auctions.yahoo.co.jp/jp/auction/l1160693758) ¥6,908（定額） 終了01/04 03:27 やや傷や汚れあり・ストア
 - **Marnie** — [LP Marnie Weber Returning Home: The Music Of Marnie Weber SUNLANG010 PHANTOM LIMB 未開封](https://auctions.yahoo.co.jp/jp/auction/d1243796773) ¥5,948（定額） 終了01/01 19:34 未使用・ストア
-- **Marnie** — [【12インチ レコード】Rupert Marnie 「Masala EP」2015年 / The Press Group / TPG001](https://auctions.yahoo.co.jp/jp/auction/m1197448818) ¥1,480（入札0） 終了12/30 22:41 やや傷や汚れあり・個人
 - **Lori Vambe** — [英2LP Lori Vambe Space-Time Dreamtime: The Four-Dimensional Music Of STRUT340LP Strut /00520](https://auctions.yahoo.co.jp/jp/auction/t1184752127) ¥8,470（定額） 終了01/02 04:22 未使用・ストア
 - **Lindsay Cooper** — [R Records Quarterly Vol. 1 No.1 英 LP ブックレット欠 Steve Moore Lars Hollmer Lindsay Cooper 5UU'S Joseph Racaille Lowest Note](https://auctions.yahoo.co.jp/jp/auction/n1152918341) ¥2,000（入札0） 終了01/04 21:04 やや傷や汚れあり・個人
 - **Jukka Gustavson** — [Jukka Gustavson's Alone Together Orchestra - ...Jaloa Ylpeytt Yletn....Ylev Nyryytt Nousen 限定再発アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/b1080859206) ¥5,480（定額） 終了01/01 00:13 未使用・個人
 - **Jon Rose** — [Greg Goodman, Henry Kaiser, Jon Rose - The Construction Of Ruins AVANT シュリンク](https://auctions.yahoo.co.jp/jp/auction/g1059912192) ¥4,000（入札0） 終了01/02 19:02 目立った傷や汚れなし・個人
 - **Izumi Kobayashi** — [レア！小林泉美/マイ・ビーチ・サンバ Izumi Kobayashi 見本盤7EP](https://auctions.yahoo.co.jp/jp/auction/b1176680387) ¥5,200（入札0） 終了01/02 10:20 やや傷や汚れあり・個人
-- **Henry Kaiser** — [テリエリピダルのトリビュート限定アナログ第２弾!! Henry Kaiser / Hans Magnus Ryan / Raoul Bjrkenheim / Rune Grammofon](https://auctions.yahoo.co.jp/jp/auction/r225991542) ¥3,800（定額） 終了12/30 22:13 未使用・個人
-- **Henry Kaiser** — [HENRY KAISER, CHARLES K. NOYES, SANG-WON PARK/INVITE THE SPIRIT●2LP](https://auctions.yahoo.co.jp/jp/auction/r1148860648) ¥4,000（定額） 終了12/30 23:33 目立った傷や汚れなし・個人
 - **Henry Kaiser** — [Rova Saxophone Quartet With Henry Kaiser - Daredevils AVANT](https://auctions.yahoo.co.jp/jp/auction/n444777083) ¥3,000（入札0） 終了01/02 19:32 目立った傷や汚れなし・個人
 - **Henry Kaiser** — [ロヴァ・サキソフォン・カルテット (The Rova Saxophone Quartet) with Henry Kaiser / DAREDEVILS 米盤LP Metalanguage 105](https://auctions.yahoo.co.jp/jp/auction/s1189462115) ¥1,500（入札0） 終了01/01 21:35 やや傷や汚れあり・個人
 - **Haizea** — [Basque プログレ Comp LP ▼ V.A. - Xoxoa Osoa ▼* バスク prog * Errobi * イトイズ Itoiz * Haizea * Itziar](https://auctions.yahoo.co.jp/jp/auction/c1254666205) ¥5,780（入札0） 即決¥5,800 終了12/31 17:02 未使用に近い・個人
-- **Group 180** — [【新品/新宿】Pat Metheny/Pat Metheny Group (180グラム重量盤レコード)(2727889)](https://auctions.yahoo.co.jp/jp/auction/q1239856739) ¥5,500（定額） 終了12/31 10:02 未使用・ストア
 - **Glen Velez** — [◆PAUL WINTER/SUN SINGER (US LP) -Glen Velez, Living Music](https://auctions.yahoo.co.jp/jp/auction/q147994000) ¥2,380（定額） 終了01/01 02:10 中古・個人
 - **Giuliano Sorgini** — [2discs LP Ost, Giuliano Sorgini Zoo Folle FLIES54 FOUR FLIES 未開封 /00660](https://auctions.yahoo.co.jp/jp/auction/c1217513304) ¥8,856（定額） 終了01/01 13:30 未使用・ストア
 - **Giuliano Sorgini** — [英LP Giuliano Sorgini Scappo Per Cantare FLIES60 Four Flies Records /00260](https://auctions.yahoo.co.jp/jp/auction/f1184753015) ¥5,968（定額） 終了01/01 11:12 未使用・ストア
@@ -884,24 +741,17 @@
 - **Fondation** — [LP Choeur De La Fondation Gulbenkian De Lisbonne, Michel CORBOZ Johannes Brahms Rosmarin Op.62 ERX2242 ERATO /00260](https://auctions.yahoo.co.jp/jp/auction/f1170858942) ¥418（定額） 終了01/02 03:06 目立った傷や汚れなし・ストア
 - **Fondation** — [Cecil Taylor - Nuits De La Fondation Maeght Vol. 1 AVANT](https://auctions.yahoo.co.jp/jp/auction/f1053574659) ¥3,800（入札0） 終了01/02 19:02 目立った傷や汚れなし・個人
 - **Fondation** — [欧LP Fondation Les Cassettes 1980-1983 BB284 Bureau B /00260](https://auctions.yahoo.co.jp/jp/auction/b1181879923) ¥5,216（定額） 終了01/01 02:33 未使用・ストア
-- **Fondation** — [LP Albert Ayler Nuits De La Fondation Maeght Volume 2 SR10004 SHANDAR /00400](https://auctions.yahoo.co.jp/jp/auction/b1217637426) ¥4,598（定額） 終了12/31 05:31 やや傷や汚れあり・ストア
 - **Fondation** — [Albert Ayler アルバート・アイラー - Revelations - The Complete ORTF 1970 Fondation Maeght Recordings 限定五枚組アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/c1080512436) ¥49,880（定額） 終了01/01 00:41 未使用・個人
 - **Everything Play** — [(KOH HAK) / Everything Play 1988 年 日盤見本盤（非売品）Crown Records RWP3 (CSL7425) LP /1A415](https://auctions.yahoo.co.jp/jp/auction/u1257667275) ¥500（入札0） 終了12/31 20:13 やや傷や汚れあり・個人
-- **Enrico Intra** — [7” Enrico Intra Orchestra こどく (孤独) Birimbao CM42 SEVEN SEAS /00080](https://auctions.yahoo.co.jp/jp/auction/s1225847930) ¥418（定額） 終了12/31 06:26 やや傷や汚れあり・ストア
 - **Egberto Gismonti** — [美盤 LP ドイツECMオリジナル盤 Egberto Gismonti / Dana Das Cabeas Danca Das Cabecas](https://auctions.yahoo.co.jp/jp/auction/w1257530050) ¥4,500（入札0） 終了12/31 21:07 やや傷や汚れあり・個人
-- **Egberto Gismonti** — [Egberto Gismonti/Vasconcelos Duas Vozesドイツオリジナル盤ECM/ECM 1279/](https://auctions.yahoo.co.jp/jp/auction/r1243437063) ¥5,000（定額） 終了12/30 23:37 やや傷や汚れあり・個人
 - **Duncan Mackay** — [DUNCAN MACKAY / CHIMERA (SOUTH AFRICAオリジナル / SPACESHIPラベル / 状態良好)](https://auctions.yahoo.co.jp/jp/auction/e1257534110) ¥39,850（定額） 終了01/01 01:14 目立った傷や汚れなし・ストア
 - **Duncan Mackay** — [ブリット プログレ Org LP ▼ Duncan Mackay - Score’77英国EMI原盤 ▼ * ダンカン・マッケイ * UK初版 * Chimeraの続編](https://auctions.yahoo.co.jp/jp/auction/g1253896509) ¥6,290（入札0） 即決¥6,300 終了01/02 07:48 未使用に近い・個人
 - **Duncan Mackay** — [LP Duncan Mackay Chimera MV020 Missing Vinyl 未開封 /00400](https://auctions.yahoo.co.jp/jp/auction/k1237331023) ¥5,733（定額） 終了01/01 08:21 未使用・ストア
-- **Duncan Mackay** — [英7 Duncan Mackay Sirius III UP36369 Pepper Records (2), United Artists Records /00080](https://auctions.yahoo.co.jp/jp/auction/d1151568861) ¥1,478（定額） 終了12/31 11:42 目立った傷や汚れなし・ストア
 - **Duncan Mackay** — [英7 Duncan Mackay Sirius III UP36369 Pepper Records (2), United Artists Records /00080](https://auctions.yahoo.co.jp/jp/auction/u1151586651) ¥1,478（定額） 終了01/01 01:40 目立った傷や汚れなし・ストア
 - **Duncan Mackay** — [英7 Duncan Mackay Sirius III UP36369 Pepper Records (2), United Artists Records /00080](https://auctions.yahoo.co.jp/jp/auction/g1151570099) ¥1,478（定額） 終了12/31 14:47 目立った傷や汚れなし・ストア
-- **Dogon** — [Julius Hemphill The JAH Band - Georgia Blue - Minor Music ■ Dogon II](https://auctions.yahoo.co.jp/jp/auction/p1024781568) ¥2,800（定額） 終了12/31 10:25 中古・個人
 - **David Rosenboom** — [豪2LP David Rosenboom Future Travel BT120 Black Truffle 未開封 /00660](https://auctions.yahoo.co.jp/jp/auction/u1187377332) ¥9,725（定額） 終了01/02 04:33 やや傷や汚れあり・ストア
-- **Cracky** — [Lone Ranger No Call Me Cracky / Run Out A Boops 1986年のキラーダンスホール！！](https://auctions.yahoo.co.jp/jp/auction/b1045510614) ¥1,000（入札0） 即決¥1,200 終了12/31 03:59 やや傷や汚れあり・個人
 - **Claude Perraudin** — [仏LP Teddy Lasry / Claude Perraudin Racing PW24 Vinymatic RECORDS 未開封 /00260](https://auctions.yahoo.co.jp/jp/auction/c1200332060) ¥5,951（定額） 終了01/01 17:45 やや傷や汚れあり・ストア
 - **Carl Orff & Gunild Keetman** — [独LP Carl Orff, Gunild Keetman Fruhlingsbeginn - Sommergewinn 92199 MARCATO /00260](https://auctions.yahoo.co.jp/jp/auction/e1182556933) ¥1,056（定額） 終了01/03 03:25 目立った傷や汚れなし・ストア
-- **Carl Orff & Gunild Keetman** — [LP Carl Orff, Gunild Keetman, Ger Die Jahreszeiten (In Liedern Und Tanzen Aus Musica 290361 Marcato /00260](https://auctions.yahoo.co.jp/jp/auction/s1232267853) ¥3,168（定額） 終了12/31 08:17 目立った傷や汚れなし・ストア
 - **Carl Orff & Gunild Keetman** — [独LP Carl Orff, Gunild Keetman Weihnachtsgeschichte 1520301 BASF /00260](https://auctions.yahoo.co.jp/jp/auction/p1211188114) ¥1,518（定額） 終了01/01 06:43 やや傷や汚れあり・ストア
 - **Bruno Spoerri** — [Irmin Schmidt イルミン・シュミット (=Can カン) & Bruno Spoerri - Toy Planet 限定再発アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/u1082739704) ¥4,480（定額） 終了01/01 00:29 未使用・個人
 - **Bruno Spoerri** — [英LP Bruno Spoerri Der Wurger Vom Tower FKR110LP Finders Keepers Reco /00260](https://auctions.yahoo.co.jp/jp/auction/1178942180) ¥5,723（定額） 終了01/01 07:57 未使用・ストア
@@ -909,42 +759,29 @@
 - **Atrium Musicae** — [独LP Atrium Musicae De Madrid, Gregorio Paniagua Tarentule ~ Tarentelle (-180g) HM379 HARMONIA MUNDI 未開封 /00400](https://auctions.yahoo.co.jp/jp/auction/r1155561654) ¥9,878（定額） 終了01/01 12:16 未使用に近い・ストア
 - **Atrium Musicae** — [LP Atrium Musicae De Madrid Musique Arabo VIC28107 HARMONIA MUNDI FRANCE Japan /00260](https://auctions.yahoo.co.jp/jp/auction/j1177050053) ¥2,728（定額） 終了01/02 03:47 やや傷や汚れあり・ストア
 - **Arne Nordheim** — [Arne Nordheim/Peter Pears/The Royal Philharmonic Orchestra/Per Dreier-Greeting For Orchestra...★英Decca/Headline Orig.美盤](https://auctions.yahoo.co.jp/jp/auction/m1253925985) ¥3,800（入札0） 終了01/01 23:38 目立った傷や汚れなし・個人
-- **Arne Nordheim** — [【コピス吉祥寺】ARNE NORDHEIM/CONTEMPORARY MUSIC FROM NORWAY(839250)](https://auctions.yahoo.co.jp/jp/auction/v1193756050) ¥4,400（定額） 終了12/31 01:36 やや傷や汚れあり・ストア
 - **Arne Nordheim** — [ノルウェイLP Arne Nordheim Contemporary Music From Norway 839250 PHILIPS /00260](https://auctions.yahoo.co.jp/jp/auction/1154551854) ¥6,919（定額） 終了01/02 03:00 目立った傷や汚れなし・ストア
 - **Aire** — [国内盤 JANE AIRE AND THE BELVEDERES SAME VIRGIN VIP6942 1LP](https://auctions.yahoo.co.jp/jp/auction/c1257642967) ¥2,498（入札0） 即決¥2,500 終了01/01 22:41 目立った傷や汚れなし・ストア
 - **Aire** — [国内盤 マンハイム スティムローラー FRESH AIRE IV AMERICAN GRAMAPHONE ALI28093 1LP](https://auctions.yahoo.co.jp/jp/auction/r1253608773) ¥548（入札0） 即決¥550 終了12/31 22:05 やや傷や汚れあり・ストア
 - **Aire** — [ED GUCA'S POLISH CANADIANS Let Us Entertain You LP Bel-Aire 4050 1977 SEALED 海外 即決](https://auctions.yahoo.co.jp/jp/auction/e1257689247) ¥10,792（定額） 終了01/01 01:19 やや傷や汚れあり・ストア
 - **Aire** — [MANNHEIM STEAMROLLER / FRESH AIRE II /ニューエイジ,NEW AGE MUSIC,MODERN CLASSICAL,ONDAS,AMBIENT,ORGANIC,CHEE](https://auctions.yahoo.co.jp/jp/auction/n1132754459) ¥1,200（定額） 終了12/31 23:01 やや傷や汚れあり・個人
-- **Aire** — [LP Various Hot Aire HAL16 Halcyon Records /00260](https://auctions.yahoo.co.jp/jp/auction/g1232277513) ¥1,078（定額） 終了12/31 07:17 やや傷や汚れあり・ストア
 - **Aire** — [米LP Mannheim Steamroller Fresh Aire 4 AG370 AMERICAN GRAMAPHONE /00260](https://auctions.yahoo.co.jp/jp/auction/l1207724939) ¥638（定額） 終了01/01 09:44 やや傷や汚れあり・ストア
 - **Aire** — [Mannheim Steamroller - Fresh Aire II プロモ](https://auctions.yahoo.co.jp/jp/auction/t1116275077) ¥1,600（入札0） 終了12/31 20:55 傷や汚れあり・個人
 - **Aire** — [★ジェーン・エア JANE AIRE★甘い罠★帯付★LPレコード★見本盤★中古品★SAMPLE PROMO★OBI](https://auctions.yahoo.co.jp/jp/auction/l1083148031) ¥3,000（定額） 終了12/31 21:03 やや傷や汚れあり・個人
 - **Aire** — [LP Mannheim Steamroller Fresh Aire II AG359 American Gramaphone /00260](https://auctions.yahoo.co.jp/jp/auction/o1228488157) ¥2,288（定額） 終了01/01 09:18 やや傷や汚れあり・ストア
 - **Aire** — [西LP Malandia Con Otro Aire H036 SONIFOLK /00260](https://auctions.yahoo.co.jp/jp/auction/g1163283463) ¥689（定額） 終了01/01 16:40 やや傷や汚れあり・ストア
-- **Aire** — [西12” DJ Session One Journey Throug The Time AM3 Aire Music /00250](https://auctions.yahoo.co.jp/jp/auction/r1207719715) ¥603（定額） 終了12/31 11:52 やや傷や汚れあり・ストア
-- **Aire** — [LP Mannheim Steamroller Fresh Aire II ALI28091PROMO AMERICAN GRAMAPHONE プロモ /00260](https://auctions.yahoo.co.jp/jp/auction/x1180381121) ¥2,178（定額） 終了12/31 04:33 目立った傷や汚れなし・ストア
 
-## 2026-12-25（110点）
+## 2026-12-25（67点）
 
-- **田村洋** — [田村洋 バッハ：インヴェンション２声とシンフォニア３声 ELS-3344](https://auctions.yahoo.co.jp/jp/auction/h1233946162) ¥770（入札0） 終了12/31 12:48 傷や汚れあり・ストア
-- **田村洋** — [田村洋 ツェルニー４０番・練習曲 ELS-3234](https://auctions.yahoo.co.jp/jp/auction/p1224220856) ¥660（入札0） 終了12/31 12:26 傷や汚れあり・ストア
 - **ZNR** — [Hector Zazou へクトール・ザズー (=ZNR)- Geographies ダウンロード・コード付限定再発アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/w1083224199) ¥4,480（定額） 終了01/01 00:15 未使用・個人
-- **Vladimir Cosma** — [Vladimir Cosma / The Mad Adventures Of Rabbi Jacob /THE BUBBLEGUN BRAWL収録 ,FUNKY O.S.Tアルバム/T0014](https://auctions.yahoo.co.jp/jp/auction/e1074941006) ¥1,800（入札0） 終了12/30 22:20 やや傷や汚れあり・個人
 - **Vladimir Cosma** — [LP OST, Vladimir Cosma Diva A120061 MILAN](https://auctions.yahoo.co.jp/jp/auction/g1253862273) ¥2,013（定額） 終了01/01 06:39 傷や汚れあり・ストア
-- **Vladimir Cosma** — [英7 Vladimir Cosma Kidnapped FR13841 Decca /00080](https://auctions.yahoo.co.jp/jp/auction/x1165055137) ¥713（定額） 終了12/31 04:10 やや傷や汚れあり・ストア
 - **Vladimir Cosma** — [LP Vladimir Cosma Die Abenteuer Des David Balfour 623686 Decca](https://auctions.yahoo.co.jp/jp/auction/w1253870053) ¥748（定額） 終了12/31 16:23 やや傷や汚れあり・ストア
 - **Vladimir Cosma** — [2discs LP OST, Vladimir Cosma Le Bal (Der Tanzpalast) 66078 CARRERE](https://auctions.yahoo.co.jp/jp/auction/j1253866381) ¥638（定額） 終了12/31 14:56 やや傷や汚れあり・ストア
 - **The Fibonaccis** — [欧LP Richard Band , The Fibonaccis TerrorVision (Original Soundtrack) WRWTFWW046LTD We Release Whatever /00260](https://auctions.yahoo.co.jp/jp/auction/c1180013520) ¥6,172（定額） 終了01/01 10:21 未使用・ストア
 - **Syrinx** — [【SALE】年末特別5%OFF!! ●US-Syrinxオリジナル””w/Shrink,'70,Female,Vocal-Group!!”” Whims / Whims](https://auctions.yahoo.co.jp/jp/auction/l1257561265) ¥6,413（定額） 終了12/31 13:53 やや傷や汚れあり・ストア
-- **Syrinx** — [カナダの電子音楽サイケ/プログレ[Intersystems]LP+7inch盤/pre- Syrinx/ノイズ/Fifty Foot Hose/The United States Of America(Columbia）](https://auctions.yahoo.co.jp/jp/auction/j1186731978) ¥4,800（入札0） 終了12/30 22:52 未使用に近い・個人
 - **Syrinx** — [LP Syrinx Amilcare PONCHIELLI ACC140024 ACCORD /00260](https://auctions.yahoo.co.jp/jp/auction/e1146130522) ¥1,078（定額） 終了01/01 09:56 目立った傷や汚れなし・ストア
 - **Syrinx** — [欧LP Simion Stanciu Syrinx, J.S. Ba Suite No2 En Si Mineur / Concerto Pour Flute En Sol NUM75304 ERATO /00260](https://auctions.yahoo.co.jp/jp/auction/n1198949248) ¥1,078（定額） 終了01/01 01:00 やや傷や汚れあり・ストア
-- **Slant** — [SLANT 6 (スラント・シックス)-Inzombia (US 限定プレス LP](https://auctions.yahoo.co.jp/jp/auction/b1216015081) ¥15,800（定額） 終了12/31 07:35 未使用・ストア
 - **Slant** — [米2LP Conway Slant Face Killah ERE1000 Empire /00660](https://auctions.yahoo.co.jp/jp/auction/v1184767069) ¥7,181（定額） 終了01/01 16:18 未使用・ストア
-- **Six Winds** — [LP Six Winds Elephants Can Dance 3041 Sackville Recordings 未開封 /00260](https://auctions.yahoo.co.jp/jp/auction/s1232250776) ¥2,398（定額） 終了12/31 05:50 未使用に近い・ストア
-- **Sakana** — [坂田明 / テノク・サカナ = Tenoch Sakana 1980「坂田明がアナーキー・ダブテクノに挑戦！」今とは少し解釈が異なる80sエキセントリック！](https://auctions.yahoo.co.jp/jp/auction/g1168398266) ¥3,800（入札0） 即決¥4,000 終了12/30 21:10 やや傷や汚れあり・個人
 - **Robert Previte** — [◆ROBERT PREVITE QUINTET/BUMP THE RENAISSANCE (GER LP)](https://auctions.yahoo.co.jp/jp/auction/b154031899) ¥1,880（定額） 終了01/01 00:42 中古・個人
-- **Radius** — [イタロ 歌物プログレ Org LP ▼ Radius - イタリアCGD原盤 ▼ アルベルト・ラディウス * Volo * tre * 伊初版 * Ltd. LP * Gimmick Slv.](https://auctions.yahoo.co.jp/jp/auction/u1252758717) ¥11,800（入札0） 即決¥12,000 終了12/31 08:37 未使用に近い・個人
 - **Radius** — [Sonar Circle - Radius / 4LP アルバム, Reinforced Records RIVET LP 12 ドラムンベース,ドラムン,Drum&Bass,Drum'n'Bass,Jungle,レコード](https://auctions.yahoo.co.jp/jp/auction/s1222461129) ¥3,000（定額） 終了12/31 22:52 やや傷や汚れあり・個人
 - **Piero Umiliani** — [LP Piero Umiliani La Ragazza Dalla Pelle Di Luna SCEB936 SCHEMA 未開封 /00260](https://auctions.yahoo.co.jp/jp/auction/t1240626226) ¥6,502（定額） 終了01/01 17:42 未使用・ストア
 - **Piero Umiliani** — [LP Piero Umiliani Orgasmo FLIES69 Four Flies Records /00260](https://auctions.yahoo.co.jp/jp/auction/q1227455943) ¥6,837（定額） 終了01/01 07:26 未使用・ストア
@@ -954,8 +791,6 @@
 - **Piero Umiliani** — [LP Piero Umiliani Fantasy FLIES83 FOUR FLIES 未開封 /00260](https://auctions.yahoo.co.jp/jp/auction/q1240624229) ¥7,676（定額） 終了01/01 17:41 未使用・ストア
 - **Piero Umiliani** — [LP Piero Umiliani Il Ponte Dellasia HBR028 HOLY BASIL RECORDS 未開封 /00260](https://auctions.yahoo.co.jp/jp/auction/f1236930533) ¥8,009（定額） 終了01/01 14:07 未使用・ストア
 - **Philip Koutev** — [ブルガリアLP Philip Koutev Gherman, A Symphony Poem / Pastorale For Flute And BCA1300432 Балкантон /00260](https://auctions.yahoo.co.jp/jp/auction/g1207767171) ¥6,050（定額） 終了01/01 02:01 やや傷や汚れあり・ストア
-- **Pascal Comelade** — [Pascal Comelade パスカル・コムラード - Wings On Rocks 500枚限定45回転7インチ・シングル・アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/b1252818028) ¥3,980（定額） 終了12/31 00:47 未使用・個人
-- **Pascal Comelade** — [Armand Miralles&Pascal Comelade パスカル・コムラード Carr Noir Sur Fond Noir 500枚限定45回転7インチ・シングル・アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/d1252832058) ¥3,980（定額） 終了12/31 00:47 未使用・個人
 - **Pascal Comelade** — [Fluence フルエンス (=Pascal Comelade パスカル・コムラード) - Fluence Record Store Day 2020 750枚限定再発アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/n1080874514) ¥6,480（定額） 終了01/01 00:28 未使用・個人
 - **Nurse With Wound** — [Roger Doyle / Thalia / サイケデリック電子音楽・コラージュ Nurse with wound list掲載78年作](https://auctions.yahoo.co.jp/jp/auction/b1242496622) ¥3,500（入札0） 終了01/02 21:09 目立った傷や汚れなし・個人
 - **Nico Fidenco** — [[ LP / レコード ] Nico Fidenco - Black Emanuelle's Groove ( Soul Jazz / Downtempo ) Dagored - Red 101-1 ソウル ジャズ ダウンテンポ](https://auctions.yahoo.co.jp/jp/auction/c1238162554) ¥483（入札0） 終了12/31 23:10 傷や汚れあり・個人
@@ -964,22 +799,13 @@
 - **Nico Fidenco** — [7インチ Gianni Morandi, Nico Fidenco In Ginocchio Da Te / What A Sky SS2045 RCA](https://auctions.yahoo.co.jp/jp/auction/w1253860623) ¥493（定額） 終了01/01 01:35 やや傷や汚れあり・ストア
 - **Nico Fidenco** — [LP Nico Fidenco Gli Anni Doro NL33043 RCA /00260](https://auctions.yahoo.co.jp/jp/auction/k1232293068) ¥1,078（定額） 終了12/31 14:47 やや傷や汚れあり・ストア
 - **Nico Fidenco** — [7” Nico Fidenco Se Mi Perderai / Goccia Di Mare SS1393 VICTOR /00080](https://auctions.yahoo.co.jp/jp/auction/o1234161986) ¥328（定額） 終了01/01 10:26 やや傷や汚れあり・ストア
-- **Nico Fidenco** — [7” Nico Fidenco A Little Grain Of Sand (Legata A Un Granello Di Sab 45RCA1268 RCA /00080](https://auctions.yahoo.co.jp/jp/auction/u1217616227) ¥1,188（定額） 終了12/31 04:29 やや傷や汚れあり・ストア
-- **Nico Fidenco** — [LP OST, Nico Fidenco 愛のエマニエル MP2538PROMO POLYDOR プロモ /00400](https://auctions.yahoo.co.jp/jp/auction/e1211350406) ¥17,582（定額） 終了12/31 09:30 やや傷や汚れあり・ストア
 - **Muslimgauze** — [LP Muslimgauze Emak Bakia AKT00LP KONTAKT AUDIO 未開封 /00250](https://auctions.yahoo.co.jp/jp/auction/c1236941801) ¥4,161（定額） 終了01/01 12:07 未使用・ストア
 - **Muslimgauze** — [2discs LP Muslimgauze Farouk Enjineer AKT05LP Kontakt Audio 未開封 /00520](https://auctions.yahoo.co.jp/jp/auction/l1227465620) ¥7,373（定額） 終了01/01 07:45 未使用・ストア
-- **Morgan Fisher** — [【HMV渋谷】MORGAN FISHER/WATER MUSIC (LTD)(TB6454)](https://auctions.yahoo.co.jp/jp/auction/k1254733275) ¥3,300（定額） 終了12/31 08:36 やや傷や汚れあり・ストア
 - **Morgan Fisher** — [Claws / Hybrid Kids LP ポストパンク アバンギャルド プログレ ギターポップ ニューウェーヴ Morgan Fisher](https://auctions.yahoo.co.jp/jp/auction/b1217339223) ¥1,600（定額） 終了12/31 22:38 目立った傷や汚れなし・個人
-- **Mark Egan** — [◆BILL EVANS/THE ALTERNATIVE MAN (JPN LP Promo/Sealed) -John McLaughlin, Mark Egan, Dan Gottlieb/Pat Metheny Group, Blue Note](https://auctions.yahoo.co.jp/jp/auction/c1233922339) ¥2,380（定額） 終了12/31 01:34 やや傷や汚れあり・個人
-- **Mark Egan** — [◆PAT METHENY GROUP/AMERICAN GARAGE (JPN LP) -Lyle Mays, Mark Egan, Dan Gottlieb, ECM](https://auctions.yahoo.co.jp/jp/auction/k1008397035) ¥2,280（定額） 終了12/31 01:30 やや傷や汚れあり・個人
-- **Mark Egan** — [◆LEW SOLOFF/HANALEI BAY (JPN LP Promo/Sealed) -Gil Evans, Mark Egan/Pat Metheny Group](https://auctions.yahoo.co.jp/jp/auction/v1205886825) ¥1,980（定額） 終了12/31 01:37 やや傷や汚れあり・個人
 - **Mark Egan** — [◆TERUMASA HINO/TRADE WIND (JPN LP/Sealed) -日野皓正, Mark Egan/Pat Metheny Group](https://auctions.yahoo.co.jp/jp/auction/o1183094039) ¥1,980（定額） 終了01/01 01:08 やや傷や汚れあり・個人
 - **Mark Egan** — [◆DINO BETTI VAN DER NOOT/THEY CANNOT KNOW (ITA LP/Sealed) -Mark Egan, Danny Gottlieb/Pat Metheny Group, Soul Note](https://auctions.yahoo.co.jp/jp/auction/w1099659166) ¥2,880（入札0） 終了01/01 01:35 やや傷や汚れあり・個人
 - **Makam** — [[2LP] Makam - Dreams Of Tomorrow](https://auctions.yahoo.co.jp/jp/auction/c1117517808) ¥4,450（定額） 終了01/01 00:45 やや傷や汚れあり・個人
-- **Lumumba** — [7” Ras Teo Lumumba / Congo Dub BBHF003 Bomb Bass Hifi EU /00048](https://auctions.yahoo.co.jp/jp/auction/1232255832) ¥2,794（定額） 終了12/31 10:27 未使用・ストア
 - **Lumumba** — [英7” Slingback Patrice Lumumba / Buddy Kinshasa HANKY8PROMO Handkerchief /00080](https://auctions.yahoo.co.jp/jp/auction/t1205101518) ¥1,023（定額） 終了01/01 02:21 やや傷や汚れあり・ストア
-- **Lumumba** — [伊12 Paco Ten & Sankara Warriors Jah Will Prevail / Peaceful Man LUM1201 Lumumba Records /00250](https://auctions.yahoo.co.jp/jp/auction/p1174158716) ¥2,178（定額） 終了12/31 10:33 やや傷や汚れあり・ストア
-- **Leo Smith** — [Philip Wilson - Fruits - Circle ■ Johnny Dyani Leo Smith](https://auctions.yahoo.co.jp/jp/auction/t1221276892) ¥4,800（定額） 終了12/31 10:33 中古・個人
 - **Leo Smith** — [米 Otic 青 Bobby Naughton, Leo Smith, Perry Robinson The Haunt OTIC 1005](https://auctions.yahoo.co.jp/jp/auction/x1148119022) ¥4,800（定額） 終了12/31 20:15 やや傷や汚れあり・個人
 - **Leo Smith** — [LP Vijay Iyer / Wadada Leo Smith Defiant Life ECM2840 ECM 未開封](https://auctions.yahoo.co.jp/jp/auction/x1251109982) ¥5,958（定額） 終了01/01 03:31 未使用・ストア
 - **Klaus Wiese** — [LPレコード KLAUS WIESE (クラウス・ヴィーゼ) / 剣の舞](https://auctions.yahoo.co.jp/jp/auction/e1253774691) ¥660（定額） 終了12/31 16:27 傷や汚れあり・ストア
@@ -987,35 +813,17 @@
 - **Kanguru** — [LP Guru Guru Kanguru BRAIN1007 BRAIN](https://auctions.yahoo.co.jp/jp/auction/q1244941990) ¥20,878（定額） 終了01/01 04:06 やや傷や汚れあり・ストア
 - **Kanguru** — [Guru Guru / Kanguru LP レコード Brain Recordings](https://auctions.yahoo.co.jp/jp/auction/v1250488963) ¥16,600（定額） 終了12/31 18:39 目立った傷や汚れなし・個人
 - **Kanguru** — [LP Guru Guru Kanguru MIG03351 MIG 未開封 /00260](https://auctions.yahoo.co.jp/jp/auction/q1225848442) ¥6,088（定額） 終了01/01 16:23 未使用・ストア
-- **Kain** — [米12” G-Dep, Kain, Mark Curry, Loon, Lets Get It (Remix) BBDP9414 Bad Boy Entertainmen プロモ /00250](https://auctions.yahoo.co.jp/jp/auction/u1186746370) ¥603（定額） 終了12/31 08:32 やや傷や汚れあり・ストア
-- **Ian Dogole** — [Ian Dogole Unit - Along The Route - Dr. Unit ■](https://auctions.yahoo.co.jp/jp/auction/r1087873091) ¥2,500（定額） 終了12/31 10:30 中古・個人
 - **Hikashu** — [試聴 7inch. テクノ歌謡 ヒカシュー HIKASU / パイク PIKE 日本語 英語 □和モノ HIKASHU テクノポップ NEW WAVE チェンジリング](https://auctions.yahoo.co.jp/jp/auction/d1250263541) ¥500（定額） 終了12/31 21:31 やや傷や汚れあり・個人
 - **Henri Texier** — [◆フレンチジャズ 全世界500枚限定 ほぼ新品 / JEF GILSON『ENFIN!』ジェフ・ギルソン / MICHEL PORTAL / JEAN-LUC PONTY / HENRI TEXIER](https://auctions.yahoo.co.jp/jp/auction/d1256088261) ¥5,800（入札0） 即決¥6,780 終了12/31 21:46 未使用に近い・個人
 - **Hector Zazou** — [Jeanne Folly BAZOOKA HECTOR ZAZOU LA PERVERSITA LPレコード Invisible Records1979年フランス盤](https://auctions.yahoo.co.jp/jp/auction/j1245541619) ¥39,000（定額） 終了12/31 20:40 目立った傷や汚れなし・個人
-- **He Was** — [7” Ronnie Biggs, Crime He Was Only The Teaboy / Dosent Pay Boys BIGG1 VIRGIN /00080](https://auctions.yahoo.co.jp/jp/auction/v1233218541) ¥493（定額） 終了12/31 11:38 やや傷や汚れあり・ストア
-- **He Was** — [7” Cilla Black He Was A Writer P4003PROMO EMI プロモ /00080](https://auctions.yahoo.co.jp/jp/auction/h1232253474) ¥1,164（定額） 終了12/31 01:03 やや傷や汚れあり・ストア
-- **He Was** — [7” Scott English He Was Me (He Was You) BM1014 Blue Mountain /00080](https://auctions.yahoo.co.jp/jp/auction/o1227490152) ¥713（定額） 終了12/31 10:36 傷や汚れあり・ストア
-- **He Was** — [Scott English - He Was Me (He Was You) 7" Single 1972 Blue Mountain Pop 45 RPM 海外 即決](https://auctions.yahoo.co.jp/jp/auction/f1257579267) ¥9,251（定額） 終了12/31 01:41 やや傷や汚れあり・ストア
-- **He Was** — [7 Velvelettes Needle In A Haystack / He Was TMG1124 TAMLA MOTOWN UK Vinyl /00080](https://auctions.yahoo.co.jp/jp/auction/k1151573496) ¥2,728（定額） 終了12/31 12:03 やや傷や汚れあり・ストア
-- **Hajime Mizoguchi** — [1986年 original 溝口肇 水の中のオアシス レコード LP Vinyl HAJIME MIZOGUCHI Oasis - Behind The Clear Waters 28AH 2115](https://auctions.yahoo.co.jp/jp/auction/q1216179979) ¥8,000（定額） 終了12/30 21:28 やや傷や汚れあり・個人
-- **Gaku** — [12 Gaku-MC ハタラコウ Remix SYUM0137 Antinos Records /00250](https://auctions.yahoo.co.jp/jp/auction/q1175067629) ¥603（定額） 終了12/31 09:12 目立った傷や汚れなし・ストア
-- **Gaku** — [12 Gaku-mc Life Music REMIX SYUM0183 ANTINOS /00250](https://auctions.yahoo.co.jp/jp/auction/n1091491777) ¥1,408（定額） 終了12/31 07:44 目立った傷や汚れなし・ストア
 - **From Scratch** — [[ 12 / レコード ] Le Scratch Funk / The Go Off!! / From Scratch ( Funk / Soul ) Melting Pot Music ファンク / ソウル](https://auctions.yahoo.co.jp/jp/auction/b1225100519) ¥353（入札2） 終了12/31 23:10 傷や汚れあり・個人
 - **From Scratch** — [加12 Hatiras & DJ Dan, Messinian Baked From Scratch BLO015 Blow Media /00250](https://auctions.yahoo.co.jp/jp/auction/l1175079317) ¥603（定額） 終了12/31 18:48 やや傷や汚れあり・ストア
-- **From Scratch** — [メイス from scratch BBDP-9243](https://auctions.yahoo.co.jp/jp/auction/w1236485570) ¥660（入札0） 終了12/31 12:52 傷や汚れあり・ストア
 - **Freiwillige Selbstkontrolle** — [独LP Freiwillige Selbstkontrolle Sturmer A36V A-MUSIK /00250](https://auctions.yahoo.co.jp/jp/auction/t1203814725) ¥6,503（定額） 終了01/01 16:08 やや傷や汚れあり・ストア
 - **Evan Parker** — [３枚で送料無料【独View】Evan Parker, Paul Rutherford, Barry Guy, John Stevens/4,4,4,](https://auctions.yahoo.co.jp/jp/auction/e421222433) ¥9,498（入札0） 終了01/01 22:51 目立った傷や汚れなし・個人
 - **Elodie Lauten** — [ELODIE LAUTEN / MIRACLE 2 /ARTHUR RUSSELL/BRYCE HACKFORD/GB(GIFTED AND BLESSED)/ロウハウス,TRAP](https://auctions.yahoo.co.jp/jp/auction/d212159812) ¥1,200（定額） 終了12/31 23:30 やや傷や汚れあり・個人
-- **Eberhard Schoener** — [◆EBERHARD SCHOENER/VIDEO-MAGIC (JPN LP) -The Police, Sting](https://auctions.yahoo.co.jp/jp/auction/w78494555) ¥1,500（定額） 終了12/31 01:30 中古・個人
-- **Eberhard Schoener** — [Eberhard Schoener, Sting, Andy Summers★創世記★スティング,アンディ・サマーズ& エバハルト・シェーナー★帯付★OBI★25PP-217★中古LP](https://auctions.yahoo.co.jp/jp/auction/t1237773856) ¥8,000（定額） 終了12/30 21:40 やや傷や汚れあり・個人
-- **Destin'** — [PETER PAUL AND MARY MON VRAI DESTIN / THE CRUEL WAR レコードのみ](https://auctions.yahoo.co.jp/jp/auction/n1118092329) ¥500（入札0） 即決¥600 終了12/31 02:00 傷や汚れあり・個人
 - **Destin'** — [7 Peter, Paul & Mary Cruel War / Mon Vrai Destin BR1528 WARNER BROS Japan /00080](https://auctions.yahoo.co.jp/jp/auction/e1175302020) ¥273（定額） 終了01/01 18:41 やや傷や汚れあり・ストア
-- **Dennis Gonzalez** — [Dennis Gonzalez New Dallas Sextet - Namesake - Silkheart ■](https://auctions.yahoo.co.jp/jp/auction/k1019533697) ¥2,800（定額） 終了12/31 10:25 中古・個人
-- **Conrad Schnitzler** — [Conrad Schnitzler / Auf Dem Schwarzen Kanal 1980 ベルリンミュータントエレクトロニクス・コズミック・ディスコ・テクノ4トラックEP!](https://auctions.yahoo.co.jp/jp/auction/o1151957570) ¥6,800（入札0） 即決¥7,000 終了12/30 21:17 やや傷や汚れあり・個人
-- **Conrad Schnitzler** — [Conrad Schnitzler、Kluas Schulze参加クラウトロック '70年の傑作1st.アルバム!! Tangerine Dream Electronic Meditation 日本盤](https://auctions.yahoo.co.jp/jp/auction/h383168651) ¥6,800（入札0） 即決¥7,000 終了12/30 21:34 やや傷や汚れあり・個人
 - **Conrad Schnitzler** — [独LP Conrad Schnitzler Slow Motion BB452 Bureau B /00260](https://auctions.yahoo.co.jp/jp/auction/d1176251733) ¥5,490（定額） 終了01/01 04:44 やや傷や汚れあり・ストア
 - **Conrad Schnitzler** — [LP Conrad Schnitzler Grun BB195 Bureau B 未開封 /00260](https://auctions.yahoo.co.jp/jp/auction/o1224703620) ¥5,663（定額） 終了01/01 18:09 未使用・ストア
-- **Conrad Schnitzler** — [激レア本人直筆サイン＆指紋カード付！！Conrad Schnitzler / Dompteur Mooner* Rare Tracks 1979 - 1982 Re-Edited](https://auctions.yahoo.co.jp/jp/auction/q216867227) ¥12,000（入札0） 即決¥13,000 終了12/30 21:33 中古・個人
 - **Conrad Schnitzler** — [欧LP Conrad Schnitzler Kollektion 05 - Compiled And Assembled By Thomas Fe BB188 Bureau B /00260](https://auctions.yahoo.co.jp/jp/auction/v1200319475) ¥5,216（定額） 終了01/01 12:11 やや傷や汚れあり・ストア
 - **Conrad Schnitzler** — [欧LP Conrad Schnitzler Congratulacion BB163 Bureau B /00260](https://auctions.yahoo.co.jp/jp/auction/v1181881865) ¥5,216（定額） 終了01/01 16:55 未使用・ストア
 - **Conrad Schnitzler** — [独LP Conrad Schnitzler Silver BB149 Bureau B /00260](https://auctions.yahoo.co.jp/jp/auction/g1181878533) ¥5,216（定額） 終了01/01 03:01 未使用・ストア
@@ -1027,36 +835,52 @@
 - **Conrad Schnitzler** — [欧LP Conrad Schnitzler Filmmusik 1 BB244 Bureau B /00260](https://auctions.yahoo.co.jp/jp/auction/d1181880516) ¥5,216（定額） 終了01/01 11:11 未使用・ストア
 - **Conrad Schnitzler** — [欧LP Conrad Schnitzler Filmmusik 2 BB245LP Bureau B /00260](https://auctions.yahoo.co.jp/jp/auction/s1181883062) ¥5,216（定額） 終了01/01 16:36 未使用・ストア
 - **Conrad Schnitzler** — [欧LP Conrad Schnitzler Conditions Of The Gas Giant BB320 Bureau B /00260](https://auctions.yahoo.co.jp/jp/auction/n1181863536) ¥5,216（定額） 終了01/01 16:42 未使用・ストア
-- **Charanjit Singh** — [【HMV渋谷】CHARANJIT SINGH/SYNTHESIZING: TEN RAGAS TO A DISCO BEAT: 1982(BC30LP2)](https://auctions.yahoo.co.jp/jp/auction/s1251130508) ¥30,800（定額） 終了12/31 09:08 やや傷や汚れあり・ストア
-- **Catherine Le Forestier** — [LP Catherine Le Forestier Lamour Avec Lui FDX192 PHILIPS /00260](https://auctions.yahoo.co.jp/jp/auction/j1165054044) ¥748（定額） 終了12/31 08:28 やや傷や汚れあり・ストア
 - **Atman** — [The Torpedoes / My Little Angel 7inch Atman](https://auctions.yahoo.co.jp/jp/auction/u1055540215) ¥1,980（定額） 終了01/01 07:29 目立った傷や汚れなし・ストア
-- **Arsenal** — [バレアリック〜チルアウト傑作/ Vallerenga Blues And Disko Combo / Arsenal / Smith & Mudd / Claremont 56 / /Lindstrom & Prins Thomas](https://auctions.yahoo.co.jp/jp/auction/r1128290399) ¥1,500（定額） 終了12/30 22:56 目立った傷や汚れなし・個人
 - **Arsenal** — [[12] Arsenal / Estupendo](https://auctions.yahoo.co.jp/jp/auction/q1168047469) ¥499（入札0） 即決¥500 終了01/01 16:14 傷や汚れあり・個人
-- **Arsenal** — [12” Arsenal Release DISCO1 Cafe del Mar Music /00250](https://auctions.yahoo.co.jp/jp/auction/j1234741044) ¥704（定額） 終了12/31 01:36 やや傷や汚れあり・ストア
 - **Arsenal** — [2discs LP Nate Krafft Crimson Arsenal / Man Σ Machine MPD056 MUSIQUE POUR LA DAN 未開封 /00520](https://auctions.yahoo.co.jp/jp/auction/v1241345896) ¥8,981（定額） 終了01/01 16:15 未使用・ストア
-- **Arsenal** — [[12]Arsenal 「A Volta」2000年/Wha? Roots Recordings /WHA? 007](https://auctions.yahoo.co.jp/jp/auction/l1206748242) ¥450（入札0） 即決¥480 終了12/30 22:45 やや傷や汚れあり・個人
 - **A. R. Luciani** — [LP A.r. Luciani Jazz In Liberta REDILP017B REDI EDIZIONI MUSIC 未開封 /00260](https://auctions.yahoo.co.jp/jp/auction/m1240632298) ¥6,893（定額） 終了01/01 03:17 未使用・ストア
 
-## 2026-12-24（224点）
+## 2026-12-24（417点）
 
-- **矢口博康** — [リアル・フィッシュ 4 REAL FISH 4 WHEN THE WORLD WAS YOUNG LP ポストカード封入 矢口博康 戸田誠司 渡辺等 福原まり SHI-SHONEN](https://auctions.yahoo.co.jp/jp/auction/d1253695267) ¥2,000（入札0） 終了12/30 21:40 やや傷や汚れあり・個人
 - **小口大八と御諏訪太鼓** — [LP 宗家 小口大八と御諏訪太鼓 御諏訪太鼓 II 信濃之国壱之宮諏訪大社 KVX1047 VICTOR](https://auctions.yahoo.co.jp/jp/auction/v1244083061) ¥2,068（定額） 終了12/31 14:05 目立った傷や汚れなし・ストア
+- **Yves Hasselmann** — [YVES HASSELMANN/TO JAZZ OR NOT TO JAZZ●LP](https://auctions.yahoo.co.jp/jp/auction/w1221845643) ¥3,800（定額） 終了12/31 21:23 目立った傷や汚れなし・個人
+- **Yves Hasselmann** — [DANIEL HAAS, YVES HASSELMANN/COULEURS DU TEMPS●LP](https://auctions.yahoo.co.jp/jp/auction/g1222775909) ¥6,500（定額） 終了01/02 22:58 目立った傷や汚れなし・個人
 - **Wayne Horvitz** — [３枚で送料無料【スイスHat Art】John Zorn/Cobra (Bill Frisell, Arto Lindsay, Elliott Sharp, Wayne Horvitz, etc) 2LP](https://auctions.yahoo.co.jp/jp/auction/w1251683024) ¥16,498（入札0） 終了01/03 22:00 目立った傷や汚れなし・個人
 - **Walter Marchetti** — [Walter Marchetti / In Terram Utopicam / cramps sound art名作](https://auctions.yahoo.co.jp/jp/auction/f1242603882) ¥3,000（入札0） 終了01/02 21:11 やや傷や汚れあり・個人
-- **Toti Soler** — [未開封！Toti Soler/ LP reissue 猫ジャケ](https://auctions.yahoo.co.jp/jp/auction/p1220909397) ¥3,180（入札0） 終了12/30 22:02 未使用・個人
 - **Toti Soler** — [TOTI SOLER★SAME TITLED★S.T.★トティ・ソレール★スパニッシュ・ギターリスト★カタルニア★オリジナル★スペイン盤](https://auctions.yahoo.co.jp/jp/auction/1207535615) ¥9,980（定額） 終了01/05 03:39 目立った傷や汚れなし・個人
-- **Tim Berne** — [米LP Tim Berne Spectres EPC48K EPC48K /00260](https://auctions.yahoo.co.jp/jp/auction/s1146905193) ¥2,622（定額） 終了12/31 10:40 やや傷や汚れあり・ストア
 - **Tim Berne** — [３枚で送料無料【独Enja】Mark Helias/The Current Set (Tim Berne, Herb Robertson, Greg Osby, etc)](https://auctions.yahoo.co.jp/jp/auction/v1194485687) ¥3,498（入札0） 終了01/02 22:37 目立った傷や汚れなし・個人
-- **Tim Berne** — [３枚で送料無料【米Empire】Tim Berne/Five-Year Plan](https://auctions.yahoo.co.jp/jp/auction/c828305741) ¥4,998（入札0） 終了12/30 22:49 目立った傷や汚れなし・個人
 - **Tim Berne** — [伊LP Tim Berne Sextet The Ancestors SN1061 Soul Note /00260](https://auctions.yahoo.co.jp/jp/auction/n1182520520) ¥4,903（定額） 終了01/02 04:03 目立った傷や汚れなし・ストア
 - **Tim Berne** — [３枚で送料無料【伊Soul Note】Tim Berne/The Ancestors (Herb Robertson, Ray Anderson, Paul Motian, etc)](https://auctions.yahoo.co.jp/jp/auction/513362103) ¥3,498（入札0） 終了12/31 22:47 目立った傷や汚れなし・個人
 - **Tim Berne** — [◆VINNY GOLIA/COMPOSITIONS FOR LARGE ENSEMBLE (US 3LP/Sealed) -Tim Berne, Alex Cline, Nine Winds](https://auctions.yahoo.co.jp/jp/auction/r378612368) ¥9,800（定額） 終了01/01 02:18 やや傷や汚れあり・個人
 - **Tibor Szemzo** — [Tibor Szemzo ティボール・セムシェ - Skullbase Fracture 限定リマスター再発アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/j1244659112) ¥7,980（定額） 終了01/02 00:47 未使用・個人
-- **Steve Beresford** — [F5F｜【LPレコード, Y RECORDS Y31, UK-ORIGINAL】PROMENADERS - PROMENADERS｜LOL COXHILL, DAVID TOOP, STEVE BERESFORD](https://auctions.yahoo.co.jp/jp/auction/g1238523100) ¥7,680（入札0） 終了01/03 22:18 やや傷や汚れあり・個人
-- **Soft Verdict** — [【HMV渋谷】SOFT VERDICT/VERGESSEN(TWI092)](https://auctions.yahoo.co.jp/jp/auction/r1254745510) ¥2,310（定額） 終了12/31 04:09 やや傷や汚れあり・ストア
-- **Soft Verdict** — [LP Soft Verdict Vergessen TWI092 LES DISQUES DU CREPU](https://auctions.yahoo.co.jp/jp/auction/o1250243617) ¥3,278（定額） 終了12/31 10:18 やや傷や汚れあり・ストア
-- **Sirone** — [Sirone - Live - Serious Music ■](https://auctions.yahoo.co.jp/jp/auction/g1169780073) ¥3,800（定額） 終了12/31 10:23 中古・個人
-- **S.Y.P.H.** — [S.Y.P.H/Pst!【LP】](https://auctions.yahoo.co.jp/jp/auction/g1248205681) ¥4,249（入札0） 終了12/30 22:46 やや傷や汚れあり・ストア
+- **The Sea Ensemble** — [7” Eastman Wind Ensemble Hands Across The Sea, No. 1 XEP9064 Mercury /00080](https://auctions.yahoo.co.jp/jp/auction/n1224710123) ¥1,848（定額） 終了01/04 04:50 やや傷や汚れあり・ストア
+- **The Glass Orchestra** — [【ハイブリッド洗浄】レコード/The Glass Orchestra/クリアヴァイナル盤【3点以上で送料無料!! 】Ma13LP4HK](https://auctions.yahoo.co.jp/jp/auction/o1165016779) ¥3,998（入札0） 即決¥4,000 終了12/31 22:14 傷や汚れあり・ストア
+- **The Glass Orchestra** — [The Glass Orchestra / The Glass Orchestra LP Music Gallery Editions MGE 10 1978 Canada Original Clear Vinyl Experimental](https://auctions.yahoo.co.jp/jp/auction/o1247603087) ¥6,500（定額） 終了01/04 22:26 やや傷や汚れあり・個人
+- **The Glass Orchestra** — [7” Melachrino Orchestra The Legend Of The Glass Mountain 7EG8025 His Masters Voice /00080](https://auctions.yahoo.co.jp/jp/auction/d1224764431) ¥374（定額） 終了01/04 16:37 やや傷や汚れあり・ストア
+- **The Glass Orchestra** — [7” Mantovani & His Orchestra, Raw The Legend Of The Glass Mountain STO129 /00080](https://auctions.yahoo.co.jp/jp/auction/1237782265) ¥748（定額） 終了01/04 07:39 やや傷や汚れあり・ストア
+- **The Glass Orchestra** — [7” Melachrino Orchestra Legend Of The Glass Mountain / Song Of The Mountain 7P245 HIS MASTERS VOICE /00080](https://auctions.yahoo.co.jp/jp/auction/o1222440815) ¥713（定額） 終了01/05 15:58 やや傷や汚れあり・ストア
+- **The Glass Orchestra** — [英7” Mantovani & His Orchestra, Raw Legend Of The Glass Mountain ST0129 Decca /00080](https://auctions.yahoo.co.jp/jp/auction/n1208314483) ¥603（定額） 終了01/05 15:39 やや傷や汚れあり・ストア
+- **The Glass Orchestra** — [英78RPM/SP Melachrino Orchestra The Legend Of The Glass Mountain / Song Of The Moun B9765 His Masters Voice /00500](https://auctions.yahoo.co.jp/jp/auction/g1186684920) ¥1,089（定額） 終了01/02 16:46 やや傷や汚れあり・ストア
+- **Teisco** — [LP Teisco Musiche De Teisco Electronic Music Experimental 電子サイケ](https://auctions.yahoo.co.jp/jp/auction/k1122935700) ¥4,000（入札0） 終了01/01 22:45 未使用に近い・個人
+- **TCP** — [LP レコード TCP Same Album, Reissue Disco Halal DHRE001 //Synth-pop, Disco, African, Tribal, Krautrock, Psychedelic Rock](https://auctions.yahoo.co.jp/jp/auction/d1250717624) ¥1,580（入札0） 即決¥2,800 終了12/31 21:35 やや傷や汚れあり・個人
+- **TCP** — [超レア 米?LP プライベート Rolling Stones / Tie Me Down Or Turn Me Loose 1982年頃？ Tallow TCP-1881 1981年10月18日シスコLIVE音源](https://auctions.yahoo.co.jp/jp/auction/j1222903525) ¥9,980（定額） 終了12/31 23:56 目立った傷や汚れなし・個人
+- **Sprung Aus Den Wolken** — [SPRUNG AUS DEN WOLKEN/PAS ATTENDRE●12inch](https://auctions.yahoo.co.jp/jp/auction/o1236478329) ¥1,580（定額） 終了01/02 22:55 目立った傷や汚れなし・個人
+- **Sprung Aus Den Wolken** — [Sprung Aus Den Wolken The Story Of Electricity / Les Disques Du Soleil Et De L'Acier Alexander Hacke](https://auctions.yahoo.co.jp/jp/auction/w1166109825) ¥2,380（入札0） 終了01/04 21:45 やや傷や汚れあり・個人
+- **Sprung Aus Den Wolken** — [美盤 Sprung Aus Den Wolken - The Story Of Electricity FRANCE 1987 ORIGINAL DSA54009 Neue Deutsche Welle LP レコード LICCA*RECORDS](https://auctions.yahoo.co.jp/jp/auction/b1161581525) ¥2,900（入札0） 終了12/31 22:17 目立った傷や汚れなし・個人
+- **Sonny Sharrock** — [Steve Marcus - Sonny Sharrock - Miroslav Vitous - Daniel Humair / Green Line (Victor) Promo](https://auctions.yahoo.co.jp/jp/auction/k1257292078) ¥19,800（定額） 終了01/05 22:26 目立った傷や汚れなし・個人
+- **Sonny Sharrock** — [見本盤 PROMO 非売品 / Sonny Sharrock Band / ソニー シャロック / Seize The Rainbow [Tokuma / 28JAL-3129] 帯付](https://auctions.yahoo.co.jp/jp/auction/1231845836) ¥5,500（定額） 終了01/02 22:08 目立った傷や汚れなし・個人
+- **Sonny Sharrock** — [Bill Laswell MATERIAL / MEMORY SERVES Celluloid Island ILPS 9693 Sonny Sharrock, Fred Frith, Henry Threadgill,](https://auctions.yahoo.co.jp/jp/auction/r1248447353) ¥2,000（定額） 終了01/03 22:22 目立った傷や汚れなし・個人
+- **Sonny Sharrock** — [Steve Marcus スティーヴ・マーカス/Miroslav Vitous/Sonny Sharrock/Daniel Humair - Green Line 限定再発アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/w1176734708) ¥6,480（定額） 終了01/04 00:14 未使用・個人
+- **Sonny Sharrock** — [希少LP / Sonny Sharrock Trio / ソニー シャロック / Dance With Me Montana / Marge / MARGE 20 / オリジナル](https://auctions.yahoo.co.jp/jp/auction/w1231853010) ¥8,800（定額） 終了01/02 22:08 目立った傷や汚れなし・個人
+- **Sonny Sharrock** — [1970orig No New York以前とっくに体現していたAvant Punk聖典 Steve Marcus, Miroslav Vitous, Sonny Sharrock, Daniel Humair/Green Line](https://auctions.yahoo.co.jp/jp/auction/o1219490909) ¥15,999（定額） 終了01/02 07:14 やや傷や汚れあり・個人
+- **Sonny Sharrock** — [日本オンリー!! 国内企画 / Jim Hall, Barney Kessel, Sonny Sharrock, Roy Ayers / Herbie Mann's Song Book Complete Bossa Nova / Union](https://auctions.yahoo.co.jp/jp/auction/h1025321298) ¥4,800（定額） 終了01/03 22:51 目立った傷や汚れなし・個人
+- **Sonny Sharrock** — [３枚で送料無料【独MPS】Don Cherry/Eternal Rhythm (Sonny Sharrock, Karl Berger, Joachim Kuhn, etc)](https://auctions.yahoo.co.jp/jp/auction/o1195926386) ¥14,498（入札0） 終了01/01 22:57 目立った傷や汚れなし・個人
+- **Sonny Sharrock** — [【帯LP】ソニーシャーロック(BYG33日本コロムビア1971年FIRST PRESS初回モンキーポッキーブーSONNY SHARROCK/OBI)](https://auctions.yahoo.co.jp/jp/auction/p1154103614) ¥39,800（入札0） 終了01/04 07:00 目立った傷や汚れなし・個人
+- **Sonny Sharrock** — [LP Steve Marcus, Miroslav Vitous, Sonny Sharrock, Daniel Humair Green Line SMJX10109 VICTOR /00400](https://auctions.yahoo.co.jp/jp/auction/q1149143236) ¥20,878（定額） 終了01/04 03:11 やや傷や汚れあり・ストア
+- **Sonny Sharrock** — [３枚で送料無料【米A&M】Fred Frith, Sonny Sharrock, Ned Rothenberg, etc/Live At The Knitting Factory vol.2 (promo)](https://auctions.yahoo.co.jp/jp/auction/u308872045) ¥3,498（入札0） 終了12/31 22:46 目立った傷や汚れなし・個人
+- **Sonny Sharrock** — [Herbie Mann ： Memphis Underground LP (( Roy Ayers / Sonny Sharrock / 落札5点で送料当方負担](https://auctions.yahoo.co.jp/jp/auction/w1141509054) ¥980（入札0） 終了01/02 22:06 傷や汚れあり・個人
+- **Sonny Sharrock** — [Material マテリアル （Featuring Sonny Sharrock, Archie Shepp, Fred Frith 他) - Reacted 500枚限定45回転アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/1082504882) ¥5,980（定額） 終了01/05 00:52 未使用・個人
+- **Sirone** — [Sirone - Live - Serious Music ■](https://auctions.yahoo.co.jp/jp/auction/g1169780073) ¥3,800（定額） 終了01/07 10:23 中古・個人
 - **S.Y.P.H.** — [S.Y.P.H. ズフ - S.Y.P.H. 限定リマスター再発アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/g1252696538) ¥8,480（定額） 終了01/06 00:54 未使用・個人
 - **S.Y.P.H.** — [レコード LP盤 S.Y.P.H. Am Rhein](https://auctions.yahoo.co.jp/jp/auction/b1242481155) ¥1,940（入札0） 終了12/31 22:33 傷や汚れあり・ストア
 - **S.Y.P.H.** — [LP S.y.p.h. S.y.p.h. PF04CK2 PURE FREUDE](https://auctions.yahoo.co.jp/jp/auction/g1246372780) ¥9,328（定額） 終了01/05 11:26 やや傷や汚れあり・ストア
@@ -1073,12 +897,50 @@
 - **Richard Teitelbaum** — [Richard Teitelbaum / Hiuchi-Ishi (Denon Jazz) 帯 - 富樫雅彦 - 加古隆 - 中川昌三 - 和ジャズ](https://auctions.yahoo.co.jp/jp/auction/o1180488698) ¥5,800（定額） 終了01/01 21:10 目立った傷や汚れなし・個人
 - **Richard Teitelbaum** — [Richard Teitelbaum with Anthony Braxton / Time Zones / 国内見本盤 LP FreeJazz](https://auctions.yahoo.co.jp/jp/auction/f1229392710) ¥3,000（入札0） 終了01/04 21:46 やや傷や汚れあり・個人
 - **Richard Teitelbaum** — [G3S｜ぴかぴか無傷！【LP, TRIO JP-ORIGINAL, PA-6079, w/OBI】RICHARD TEITELBAUM / ANTHONY BRAXTON - タイムゾーン](https://auctions.yahoo.co.jp/jp/auction/u1176317395) ¥5,000（入札0） 終了01/03 22:25 目立った傷や汚れなし・個人
-- **Richard Abrams** — [Muhal Richard Abrams - Young At Heart / Wise In Time - Delmark ■](https://auctions.yahoo.co.jp/jp/auction/j1224517333) ¥2,500（定額） 終了12/31 10:33 中古・個人
-- **Renaldo & The Loaf** — [Renaldo & The Loaf SONGS FOR SWINGING LARVAE](https://auctions.yahoo.co.jp/jp/auction/c1048208359) ¥8,300（定額） 終了12/31 00:04 やや傷や汚れあり・個人
+- **Richard Abrams** — [61023S 12inch LP★リチャード・エイブラムス/MUHAL RICHARD ABRAMS/AFRISONG★PA-7121](https://auctions.yahoo.co.jp/jp/auction/w1249459370) ¥1,000（入札0） 終了01/06 21:52 やや傷や汚れあり・個人
+- **Richard Abrams** — [Muhal Richard Abrams feat Malachi Favors / Sightsong / 伊オリジナル盤 BlackSaint BSR 003](https://auctions.yahoo.co.jp/jp/auction/j1224272439) ¥4,300（入札0） 終了01/04 21:49 目立った傷や汚れなし・個人
+- **Richard Abrams** — [LP/Muhal Richard Abrams/Spihumonesty/D-00761](https://auctions.yahoo.co.jp/jp/auction/q1256991961) ¥1,000（入札0） 終了01/03 21:06 目立った傷や汚れなし・個人
+- **Richard Abrams** — [Muhal Richard Abrams - Young At Heart / Wise In Time - Delmark ■](https://auctions.yahoo.co.jp/jp/auction/j1224517333) ¥2,500（定額） 終了01/07 10:33 中古・個人
+- **Richard Abrams** — [LP The Iron Men / Woody Shaw With Anthony Braxton (Muse MR 5160) Muhal Richard Abrams / 聴かずに死ねるか Iron Man (Eric Dolphy)](https://auctions.yahoo.co.jp/jp/auction/f1248452133) ¥1,500（入札0） 終了01/03 21:27 やや傷や汚れあり・個人
+- **Richard Abrams** — [米 Delmark オリジナル Muhal Richard Abrams ／ Young At Heart / Wise In Time DS-423](https://auctions.yahoo.co.jp/jp/auction/j1183915151) ¥4,200（定額） 終了01/02 20:32 傷や汚れあり・個人
+- **Richard Abrams** — [LP 伊 Orig シュリンク Muhal Richard Abrams feat Malachi Favors / Sightsong / AACM Art Ensemble of Chicago BLACK SAINT BSR 0003](https://auctions.yahoo.co.jp/jp/auction/k1248221115) ¥3,000（入札0） 終了01/05 21:10 目立った傷や汚れなし・個人
+- **Richard Abrams** — [LP●Muhal Richard Abrams / Lifea Blinec USオリジナル盤AN3000 MASTERDISK刻印](https://auctions.yahoo.co.jp/jp/auction/m498165039) ¥1,490（入札0） 終了12/31 23:51 やや傷や汚れあり・個人
+- **Richard Abrams** — [伊 Black Saint オリジナル Muhal Richard Abrams ／Blues Forever BSR 0061、Andrew Cyrille、Craig Harris](https://auctions.yahoo.co.jp/jp/auction/q1176218999) ¥2,800（定額） 終了12/31 20:19 目立った傷や汚れなし・個人
+- **Richard Abrams** — [★国内盤/LP★アンソニー・ブラクストン&リチャード・エイブラムス[デュエット 1976]ANTHONY BRAXTON/RICHARD ABRAMS★IEJ-80134★レ-227★](https://auctions.yahoo.co.jp/jp/auction/u1098180564) ¥1,900（定額） 終了01/06 20:22 やや傷や汚れあり・個人
+- **Richard Abrams** — [【ハイブリッド洗浄】レコード/Blacksaint/BSR0003/Muhal Richard Abrams/Malachi Favor/SIGHTSONG【3点以上で送料無料!! 】Ma25LP11HK](https://auctions.yahoo.co.jp/jp/auction/w1168912782) ¥3,308（入札0） 即決¥3,311 終了12/31 23:10 傷や汚れあり・ストア
+- **Richard Abrams** — [Muhal Richard Abrams / Young At Heart / Wise In Time / USオリジナル盤 LP](https://auctions.yahoo.co.jp/jp/auction/e1224036192) ¥4,800（入札0） 終了01/04 21:48 やや傷や汚れあり・個人
+- **Richard Abrams** — [【ハイブリッド洗浄】レコード/ARISTA/AN3007/Muhal Richard Abrams Spiral/Live at Montreux 1978【3点以上で送料無料!! 】Ma1LP6HK](https://auctions.yahoo.co.jp/jp/auction/d1163331928) ¥2,478（入札0） 即決¥2,480 終了12/31 23:44 傷や汚れあり・ストア
+- **Richard Abrams** — [【ハイブリッド洗浄】レコード/WHYNOT/PA-7121/Muhal Richard Abrams/AFRISONG/アフリソング/国内【3点以上で送料無料!! 】Ma35LP7HK](https://auctions.yahoo.co.jp/jp/auction/d1170389781) ¥3,298（入札0） 即決¥3,300 終了12/31 23:29 傷や汚れあり・ストア
+- **Richard Abrams** — [Muhal Richard Abrams / Spiral Live At Montreux 1978 / USオリジナル盤 LP](https://auctions.yahoo.co.jp/jp/auction/e1228018971) ¥2,000（入札0） 終了01/04 21:51 やや傷や汚れあり・個人
+- **Richard Abrams** — [Muhal Richard Abrams / Colors In Thirty-Third / 伊盤 LP 美盤 シュリンク](https://auctions.yahoo.co.jp/jp/auction/b1227411814) ¥3,800（入札0） 終了01/04 21:39 目立った傷や汚れなし・個人
+- **Richard Abrams** — [Muhal Richard Abrams - Lifea Blinec / LP / EX : EX / フリージャズ マイナーレーベル US Original MASTERDISK刻印](https://auctions.yahoo.co.jp/jp/auction/g1231156213) ¥1,999（入札0） 終了01/03 22:34 中古・個人
+- **Richard Abrams** — [LP■JAZZ//FREE IMPROVISATION/MUHAL RICHARD ABRAMS/YOUNG AT HEART/WISE IN TIME/DELMARK DS-423/US 74年 PRESS/フリージャズ/ピアノ](https://auctions.yahoo.co.jp/jp/auction/o1105663130) ¥5,800（定額） 終了12/31 23:50 やや傷や汚れあり・個人
+- **Richard Abrams** — [MUHAL RICHARD ABRAMS オリジナル ARISTA LIFEA BLINEC](https://auctions.yahoo.co.jp/jp/auction/r1204601905) ¥1,760（入札0） 終了01/03 21:14 やや傷や汚れあり・ストア
+- **Richard Abrams** — [Anthony Braxton - Muhal Richard Abrams / Duets 1976 / 国内盤 帯付 美盤](https://auctions.yahoo.co.jp/jp/auction/g1228861401) ¥4,800（入札0） 終了01/04 21:55 目立った傷や汚れなし・個人
+- **Richard Abrams** — [Muhal Richard Abrams Featuring Malachi Favors - Sightsong AVANT](https://auctions.yahoo.co.jp/jp/auction/e1068228850) ¥3,800（入札0） 終了01/02 19:33 目立った傷や汚れなし・個人
+- **Richard Abrams** — [US盤LP！Muhal Richard Abrams / Spiral: Live At Montreux 1978【Arista Novus / AN 3007】ムハル・リチャード・エイブラムス Free Jazz](https://auctions.yahoo.co.jp/jp/auction/e1230583192) ¥1,880（入札0） 終了01/01 22:05 やや傷や汚れあり・個人
+- **Richard Abrams** — [LP◆MUHAL RICHARD ABRAMS◆YOUNG AT HEART / WISE IN TIME◆DELMARK RECORDS◆DS-423◆ムハル・リチャード・エイブラムス](https://auctions.yahoo.co.jp/jp/auction/x1082872558) ¥1,800（入札0） 終了12/31 21:21 傷や汚れあり・個人
+- **Richard Abrams** — [イタリア盤★Spihumonesty / ムハル・リチャード・エイブラムス（Muhal Richard Abrams）★LP](https://auctions.yahoo.co.jp/jp/auction/l1227912944) ¥2,800（入札0） 終了01/03 22:59 中古・個人
+- **Richard Abrams** — [【ハイブリッド洗浄】レコード/delmark/DS-423/Muhal Richard Abrams/Young at Heart/Wise in Time【3点以上で送料無料!! 】Ma13LP3HK](https://auctions.yahoo.co.jp/jp/auction/f1165009177) ¥3,998（入札0） 即決¥4,000 終了12/31 22:35 傷や汚れあり・ストア
+- **Richard Abrams** — [Anthony Braxton With Muhal Richard Abrams / Duets 1976 / レコード 日本盤 見本盤 IEJ-80134 '77 ★](https://auctions.yahoo.co.jp/jp/auction/j1206108956) ¥4,800（入札0） 終了01/01 22:35 やや傷や汚れあり・個人
+- **Richard Abrams** — [Muhal Richard Abrams / 1-OQA-19 / 伊オリジナル盤 LP BlackSaint](https://auctions.yahoo.co.jp/jp/auction/r1209996266) ¥4,800（入札0） 終了01/04 21:39 目立った傷や汚れなし・個人
+- **Richard Abrams** — [◆ 未開封・希少 ◆ MUHAL RICHARD ABRAMS / Duet ◆ Black Saint BSH-0051 (イタリア盤) ◆](https://auctions.yahoo.co.jp/jp/auction/b428907328) ¥2,800（定額） 終了12/31 22:34 未使用・個人
+- **Richard Abrams** — [Muhal Richard Abrams Things to Come from Those Now Gone Delmark DS-430 US sample copy](https://auctions.yahoo.co.jp/jp/auction/s1146472976) ¥4,800（入札0） 終了12/31 21:12 傷や汚れあり・個人
+- **Richard Abrams** — [Muhal Richard Abrams - 1-OQA+19 AVANT](https://auctions.yahoo.co.jp/jp/auction/m1056348443) ¥3,000（入札0） 終了01/02 19:33 目立った傷や汚れなし・個人
+- **Richard Abrams** — [w/ RARE OBI！美盤LP帯付！Muhal Richard Abrams / Young At Heart / Wise In Time Trio Records PA-7028 LEO SMITH FREE JAZZ JAPAN NM](https://auctions.yahoo.co.jp/jp/auction/d1222606010) ¥15,800（入札0） 終了01/02 21:56 目立った傷や汚れなし・個人
+- **Richard Abrams** — [◆ BARRY ALTCHUL / You Can't Name Your Own Tune ( SAM RIVERS, MUHAL RICHARD ABRAMS, DAVE HOLLAND )◆ Muse MR-5124 ◆](https://auctions.yahoo.co.jp/jp/auction/e1213946503) ¥8,800（入札0） 終了12/31 22:10 未使用に近い・個人
+- **Richard Abrams** — [■即決 FREE/SPIRITUAL Muhal Richard Abrams / Spihumonesty BSR0032 efj0636 伊オリジナル ムハール・リチャード・エイブラムス](https://auctions.yahoo.co.jp/jp/auction/u1092592392) ¥6,800（定額） 終了12/31 21:53 目立った傷や汚れなし・個人
+- **Revolutionary Ensemble** — [Revolutionary Ensemble / Sirone / Leroy Jenkins / Jerome Cooper / 独オリジナル盤 LP enja FreeJazz 美盤](https://auctions.yahoo.co.jp/jp/auction/d1227579872) ¥5,800（入札0） 終了01/04 21:51 目立った傷や汚れなし・個人
+- **Revolutionary Ensemble** — [【オリジナル】REVOLUTIONARY ENSEMBLE / ESP / ベトナムをテーマにしたFREE-SPIRITUAL JAZZ傑作 / JEROME COOPER / LEROY JENKINS](https://auctions.yahoo.co.jp/jp/auction/t1255638092) ¥6,500（入札0） 即決¥7,000 終了12/31 21:13 目立った傷や汚れなし・個人
+- **Revolutionary Ensemble** — [The Revolutionary Ensemble Manhattan Cycles India Navigation IN 1023 US](https://auctions.yahoo.co.jp/jp/auction/o1145449964) ¥5,800（入札0） 終了12/31 22:31 やや傷や汚れあり・個人
+- **Revolutionary Ensemble** — [米 ESP-Disk' 、The Revolutionary Ensemble ／Vietnam 1 & 2 ESP 3007](https://auctions.yahoo.co.jp/jp/auction/b1180739921) ¥4,500（定額） 終了01/01 20:55 傷や汚れあり・個人
+- **Revolutionary Ensemble** — [Revolutionary Ensemble / Vietnam 1&2 / 伊盤 LP FreeJazz ESP-DISK](https://auctions.yahoo.co.jp/jp/auction/v1223115333) ¥2,000（入札0） 終了01/04 21:53 やや傷や汚れあり・個人
+- **Revolutionary Ensemble** — [Revolutionary Ensemble / Revolutionary Ensemble](https://auctions.yahoo.co.jp/jp/auction/m1158482759) ¥6,000（定額） 終了01/04 21:33 目立った傷や汚れなし・個人
+- **Revolutionary Ensemble** — [【ハイブリッド洗浄】レコード/IndiaNabigation Records/THE REVOLUTIONARY ENSEMBLE/Manhattan Cycles【3点以上で送料無料!! 】Ma20LP10HK](https://auctions.yahoo.co.jp/jp/auction/f1167975594) ¥7,298（入札0） 即決¥7,300 終了12/31 23:12 傷や汚れあり・ストア
+- **Revolutionary Ensemble** — [■即決 FREE/SPIRITUAL Revolutionary Ensemble / The People's Republic SP-708 fj11641 米オリジナル、Kensun刻印](https://auctions.yahoo.co.jp/jp/auction/u1155309497) ¥5,800（定額） 終了12/31 21:30 目立った傷や汚れなし・個人
+- **Renaldo & The Loaf** — [Renaldo & The Loaf SONGS FOR SWINGING LARVAE](https://auctions.yahoo.co.jp/jp/auction/c1048208359) ¥8,300（定額） 終了01/07 00:04 やや傷や汚れあり・個人
 - **Real Fish** — [【ジャンクビート東京 Real Fish】いとうせいこう／桑田佳祐／MOHAWKS「THE CHAMP」／藤原ヒロシ／高木完／ヤン富田](https://auctions.yahoo.co.jp/jp/auction/j1228341358) ¥4,000（入札0） 終了12/31 17:44 目立った傷や汚れなし・個人
 - **Private Life** — [【希少廃盤LP】少年隊 / Private Life](https://auctions.yahoo.co.jp/jp/auction/f1083014986) ¥880（定額） 終了12/31 18:29 やや傷や汚れあり・個人
-- **Private Life** — [7インチ Grace Jones Private Life WIP6629 Island Records](https://auctions.yahoo.co.jp/jp/auction/k1250091744) ¥1,078（定額） 終了12/31 02:08 やや傷や汚れあり・ストア
-- **Private Life** — [Blue Maxx / Private Life Damon Wild主催、Synewave傘下のDj Vousから1998年にリリースされた大人気盤！1998オリジナル](https://auctions.yahoo.co.jp/jp/auction/m1140746783) ¥7,800（入札0） 即決¥8,000 終了12/31 03:58 やや傷や汚れあり・個人
 - **Popol Vuh** — [【即決】新品デッド・ストック 仏盤 POPOL VUH / EINSJAGER & SIEBENJAGER ポポル・ヴー](https://auctions.yahoo.co.jp/jp/auction/d1238672680) ¥6,000（定額） 終了01/05 21:46 未使用・個人
 - **Popol Vuh** — [0( =^・_・^)=〇☆FR.Original:LP★ノスフェラトゥ★ポポル・ヴー★Nosferatu:Phantom der Nacht★POPOL VUH★Werner Herzog☆](https://auctions.yahoo.co.jp/jp/auction/e1249341290) ¥7,500（入札0） 終了12/31 21:47 目立った傷や汚れなし・個人
 - **Popol Vuh** — [【HMV渋谷】POPOL VUH/HOSIANNA MANTRA(CEL004)](https://auctions.yahoo.co.jp/jp/auction/g1254735340) ¥6,050（定額） 終了01/01 01:56 やや傷や汚れあり・ストア
@@ -1089,43 +951,105 @@
 - **Popol Vuh** — [ポポルヴー Popol Vuh / Die Nacht der Seele (Tantric Songs) LP 1979年オリジナルドイツ盤](https://auctions.yahoo.co.jp/jp/auction/n1249080968) ¥12,900（定額） 終了01/06 00:13 目立った傷や汚れなし・個人
 - **Popol Vuh** — [0( =^・_・^)=〇☆FR.Original:LP★ガラスの心★ポポル・ヴー★Coeur de Verre★POPOL VUH★フローリアン・フリッケ★EGG BA-215☆](https://auctions.yahoo.co.jp/jp/auction/r1254009023) ¥5,000（入札0） 終了01/01 21:50 目立った傷や汚れなし・個人
 - **Popol Vuh** — [Popol Vuh ポポル・ヴー - Affenstunde 限定リマスター再発アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/v1242569859) ¥9,880（定額） 終了01/03 00:34 未使用・個人
-- **Popol Vuh** — [新品◎IFEEL STUDIO / Morgengruss III Popol Vuh Harvey GILES International Feel](https://auctions.yahoo.co.jp/jp/auction/d146666486) ¥2,500（入札0） 即決¥3,000 終了12/30 22:27 未使用・個人
 - **Popol Vuh** — [独 サイケデリック/クラウト/トリップ・サイケ[Merlin,Swara,Ilor & Friends/Cosmic Kraut Experience]Emtidi/Popol Vuh/Holderlim/W＆W](https://auctions.yahoo.co.jp/jp/auction/b1251099239) ¥13,300（入札0） 終了01/01 22:25 未使用に近い・個人
-- **Popol Vuh** — [★即決 Popol Vuh / Herz Aus Glas 0060079 260308pr1 独オリジ ディープ・スピリチュアルなアンビエント/ニューエイジ作](https://auctions.yahoo.co.jp/jp/auction/n1221911196) ¥16,800（定額） 終了12/30 22:42 目立った傷や汚れなし・個人
 - **Popol Vuh** — [Popol Vuh ポポル・ブー - Sei Still, Wisse Ich Bin 500枚限定リマスター再発アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/e1080977800) ¥7,980（定額） 終了01/01 00:04 未使用・個人
 - **Popol Vuh** — [Popol Vuh ポポル・ヴー - Agape-Agape / Love-Love ボーナス・トラック1曲追加収録700枚限定再発アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/f1080975107) ¥7,980（定額） 終了01/03 00:38 未使用・個人
 - **Popol Vuh** — [Popol Vuh ポポル・ブー - Die Nacht Der Seele - Tantric Songsボーナス・トラック3曲追加収録500枚限定リマスター再発アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/p1242792682) ¥7,980（定額） 終了01/01 00:04 未使用・個人
 - **Popol Vuh** — [Popol Vuh ポポル・ブー - Hosianna Mantra 限定リマスター再発アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/1215522647) ¥14,480（定額） 終了01/03 00:12 未使用・個人
-- **Popol Vuh** — [Klaus Wiese クラウス・ウィーゼ(Popol Vuh-Hosianna Mantra/Seligpreisung) - Sabiha Sabiya 300枚限定リマスター再発アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/o1244867545) ¥7,480（定額） 終了12/31 00:37 未使用・個人
 - **Popol Vuh** — [Ashra Tempel, Popol Vuh他 - (The Microcosm) Visionary Music Of Continental Europe, 1970-1986限定リマスター三枚組アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/d1080983211) ¥14,980（定額） 終了01/01 00:13 未使用・個人
 - **Popol Vuh** — [INTENCE / TRIADE 独LP ジャーマンプログレ Tangerine Dream CLUSTER Kluster Kraftwerk Neu! Novalis La Dsseldorf POPOL VUH FAUST](https://auctions.yahoo.co.jp/jp/auction/r1227012141) ¥3,800（入札0） 終了01/03 21:59 目立った傷や汚れなし・個人
-- **Popol Vuh** — [試聴 切温 北欧AOR カリビアン味 サザンソウル系 他 Jahn Teigen Anita Skorgan Cheek To Cheek LP ブルーアイド ソウル Popol Vuh](https://auctions.yahoo.co.jp/jp/auction/h1118733178) ¥1,600（入札0） 終了12/30 23:20 傷や汚れあり・個人
 - **Popol Vuh** — [Popol Vuh ポポル・ブー - The Essential Album Collection Vol.2 - Acoustic & Ambient Spheres 限定リマスター四枚組アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/e1080977909) ¥15,980（定額） 終了01/06 00:50 未使用・個人
 - **Plus Instruments** — [[12] Plus Instruments / Love Is Enough](https://auctions.yahoo.co.jp/jp/auction/v1165314723) ¥899（入札0） 即決¥900 終了01/01 12:00 やや傷や汚れあり・個人
+- **Philippe Besombes** — [【LP】Hydravion - S/T [6.23452] ドイツ盤 Decca Philippe Besombes 電子ロック コズミック プログレ シンフォニック Pink Floyd](https://auctions.yahoo.co.jp/jp/auction/r1254586646) ¥4,420（入札0） 終了12/31 21:12 やや傷や汚れあり・個人
+- **Philippe Besombes** — [Hydravion イドラヴィオン (=Philippe Besombes) 英オリジナル中古アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/s1252033885) ¥6,980（定額） 終了01/07 00:37 やや傷や汚れあり・個人
 - **Phantom Band** — [PHANTOM BAND LOOP-DI-LOVE / FUNKIN' ABOUT 45's 7インチ](https://auctions.yahoo.co.jp/jp/auction/c1218313218) ¥7,800（定額） 終了01/05 21:02 やや傷や汚れあり・個人
-- **Phantom Band** — [[ Phantom Hand Band - Bangers & Mash - Cottage COTT003P, Goya Music COTT003P ]](https://auctions.yahoo.co.jp/jp/auction/d1232898385) ¥300（定額） 終了12/30 22:25 やや傷や汚れあり・個人
 - **Phantom Band** — [英7 Phantom Band Phantom Band TNE008 TRINAL&ERROR /00080](https://auctions.yahoo.co.jp/jp/auction/r1163349156) ¥493（定額） 終了01/02 10:12 やや傷や汚れあり・ストア
 - **Phantom Band** — [米LP Mark Lanegan Band Phantom Radio B0CJMNNQYN Vagrant Records, BMG /00400](https://auctions.yahoo.co.jp/jp/auction/f1176234595) ¥5,049（定額） 終了01/05 19:53 未使用・ストア
-- **Peter Scherer** — [【LP】dip in the pool - Aurorae [WQJL-108] 甲田益也子 木村達司 アンビエントポップ Ambitious Lovers Peter Scherer Music From Memory](https://auctions.yahoo.co.jp/jp/auction/o1249829593) ¥11,700（入札0） 終了12/30 21:15 目立った傷や汚れなし・個人
+- **Pekka Airaksinen** — [Ka Baird Pekka Airaksinen Hungry Shells LP Rvng Intl 2021 Experimental レコード](https://auctions.yahoo.co.jp/jp/auction/g1225962791) ¥4,800（定額） 終了01/04 22:26 目立った傷や汚れなし・個人
+- **Pekka Airaksinen** — [Ka Baird カー・ベアード (Kathleen Baird) & Pekka Airaksinen - Hungry Shells ダウンロード・コード付限定アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/h1215537462) ¥10,480（定額） 終了01/03 00:11 未使用・個人
 - **Paul Chain** — [Y)ピクチャー盤/ドゥーム/Paul Chain(DEATH SS)/Violet Theatre](https://auctions.yahoo.co.jp/jp/auction/c564164852) ¥8,800（入札0） 終了01/03 22:42 中古・個人
 - **Paul Chain** — [(Z)｜【'12inch, picture vinyl, 33 1/3rpm, MINOTAURO 1986 ITALY, lmtd】Paul Chain Violet Theatre｜DEATH SS, ホラーメタル](https://auctions.yahoo.co.jp/jp/auction/d1179953899) ¥18,800（入札0） 終了01/03 22:34 目立った傷や汚れなし・個人
+- **Oscar Young** — [台湾LP 奧斯電子琴音樂 Oscar Young Balearic Obscure Synth Exotica バレアリック](https://auctions.yahoo.co.jp/jp/auction/k1255305371) ¥6,000（入札0） 終了12/31 22:02 目立った傷や汚れなし・個人
+- **One Of You** — [The Four Lads With Ray Ellis And His Orch. - There's Only One Of You / Blue Tattoo (A) OL-EY533](https://auctions.yahoo.co.jp/jp/auction/1255883700) ¥390（入札0） 終了12/31 22:52 やや傷や汚れあり・個人
 - **Nocturnal Emissions** — [Caroline K (Nocturnal Emissions) - Mirrorball Record StoreDay 2021限定12インチ片面ピクチャー・アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/w1252752711) ¥5,980（定額） 終了01/06 00:58 未使用・個人
 - **Nocturnal Emissions** — [[LP] Nocturnal Emissions - Songs Of Love And Revolution ノクターナル・エミッションズ, Sterile, オリジナル, 85年, ノイズ, ポップ](https://auctions.yahoo.co.jp/jp/auction/o1201532966) ¥2,400（入札0） 終了01/05 21:40 目立った傷や汚れなし・個人
-- **Nocturnal Emissions** — [LP Nocturnal Emissions Invocation Of The Beast Gods (Clear Black Vinyl) NOHL14 No Holiday 未開封](https://auctions.yahoo.co.jp/jp/auction/r1254629467) ¥4,955（定額） 終了12/31 02:03 未使用・ストア
 - **Nocturnal Emissions** — [Nocturnal Emissions - Lest We Forget-Work In Progress 1979-1988 600セット限定7インチ・シングル付四枚組アナログ・レコード・ボックス](https://auctions.yahoo.co.jp/jp/auction/1245248496) ¥31,980（定額） 終了01/03 00:11 未使用・個人
 - **New Dalta Ahkri** — [３枚で送料無料【米Kabell】New Dalta Ahkri (Leo Smith)/Reflectativity (Anthony Davis, Wes Brown)](https://auctions.yahoo.co.jp/jp/auction/p603666371) ¥15,998（入札0） 終了01/03 22:51 目立った傷や汚れなし・個人
-- **Moondog** — [【Moondog Snaketime Series オリジナルジャケ仕様・高音質リイシュー 極美盤 全編試聴済 ミニマルアンビエント名盤 Prestige Steve Reich](https://auctions.yahoo.co.jp/jp/auction/l1219030769) ¥3,000（入札0） 即決¥3,500 終了12/30 22:10 傷や汚れあり・個人
-- **Moondog** — [米 各種民族楽器を多用したミニマル・サイケ[Bird Show/Untitled LP]Terry Rileyテリー・ライリー＋Moondog/民族音楽サイケ/多数打楽器と笛](https://auctions.yahoo.co.jp/jp/auction/n1244381353) ¥3,400（入札0） 終了12/30 22:08 未使用に近い・個人
+- **Moondog** — [STERLING刻印/LP/The Band/Moondog Matinee/SW-11214/レコード/record](https://auctions.yahoo.co.jp/jp/auction/k1251862883) ¥2,580（入札0） 即決¥5,580 終了12/31 21:01 やや傷や汚れあり・ストア
+- **Moondog** — [【Moondog Snaketime Series オリジナルジャケ仕様・高音質リイシュー 極美盤 全編試聴済 ミニマルアンビエント名盤 Prestige Steve Reich](https://auctions.yahoo.co.jp/jp/auction/l1219030769) ¥3,000（入札0） 即決¥3,500 終了01/06 22:10 傷や汚れあり・個人
+- **Moondog** — [◆◇JOHN LENNON(ジョン・レノン)【JOHNNY MOONDOG(パープル・カラー盤)】コレクターズ盤LP/TRADE MARK OF QUALITY(TMOQ)/ビートルズ関連◇](https://auctions.yahoo.co.jp/jp/auction/o1219173661) ¥4,800（入札0） 終了01/03 23:08 やや傷や汚れあり・個人
+- **Moondog** — [US/Orig(LP) THE BAND [MOONDOG MATINEE] Hype Sticker付きポスター・カバー/紫ラベル/マト:Z9,Z4/ザ・バンド/1973年/Capitol/SW-112314](https://auctions.yahoo.co.jp/jp/auction/h1238311274) ¥3,800（定額） 終了01/05 23:43 目立った傷や汚れなし・個人
+- **Moondog** — [◇【ポスター付】ザ・バンド The Band/ムーンドッグ・マチネー Moondog Matinee/国内盤LP、ECP-80937 #Q21YK1](https://auctions.yahoo.co.jp/jp/auction/s1241786794) ¥1,600（定額） 終了01/04 09:13 中古・個人
+- **Moondog** — [The Band「Moondog Matinee」LP（12インチ）/Capitol Records(ECP-80937) /レコード/record/LP](https://auctions.yahoo.co.jp/jp/auction/d1245023243) ¥1,080（入札0） 即決¥2,880 終了01/01 21:54 やや傷や汚れあり・ストア
+- **Moondog** — [米 各種民族楽器を多用したミニマル・サイケ[Bird Show/Untitled LP]Terry Rileyテリー・ライリー＋Moondog/民族音楽サイケ/多数打楽器と笛](https://auctions.yahoo.co.jp/jp/auction/n1244381353) ¥3,400（入札0） 終了01/06 22:08 未使用に近い・個人
+- **Moondog** — [MOONDOG Remixed No1 / Becker / Mr.Scruff / Afrob / オリジナル盤](https://auctions.yahoo.co.jp/jp/auction/s1227895495) ¥2,000（入札0） 終了01/04 21:45 目立った傷や汚れなし・個人
+- **Moondog** — [LP Ensemble Minisym Moondog - New Sound BJR021 Les Disques Bongo Jo /00260](https://auctions.yahoo.co.jp/jp/auction/c1232498012) ¥2,538（定額） 終了01/05 13:58 未使用・ストア
+- **Moondog** — [n5980/LP/米/The Band/Moondog Matinee](https://auctions.yahoo.co.jp/jp/auction/b1242793239) ¥450（入札0） 終了01/05 00:41 傷や汚れあり・個人
+- **Moondog** — [【アナログ盤】US盤/SW11214/THE BAND/MOONDOG MATINEE/ザ・バンド/LP/レコード](https://auctions.yahoo.co.jp/jp/auction/p1191584115) ¥1,400（入札0） 終了01/02 23:28 目立った傷や汚れなし・個人
+- **Moondog** — [LP Band Moondog Matinee ECS80588 CAPITOL](https://auctions.yahoo.co.jp/jp/auction/g1256361065) ¥1,408（定額） 終了01/05 07:48 やや傷や汚れあり・ストア
+- **Moondog** — [米BrunswickオリジLP 黒MONO深溝 Moondog, Terry Gibbs, Tony Scott, Stuff Smith,etc.../V.A./ Jazztime U.S.A. Volume 2 1953年 BL 54001](https://auctions.yahoo.co.jp/jp/auction/p1239391545) ¥3,980（定額） 終了12/31 22:37 やや傷や汚れあり・個人
+- **Moondog** — [The Band Moondog Matinee/1973年作品Capitol Records ECP 80937](https://auctions.yahoo.co.jp/jp/auction/w1110532562) ¥1,200（入札0） 終了01/01 21:25 目立った傷や汚れなし・個人
+- **Moondog** — [ザ・バンド ムーンドッグ・マチネー◆THE BAND MOONDOG MATINEE◆輸入盤 SN-16004◆レコード◆即決◆](https://auctions.yahoo.co.jp/jp/auction/f1122738180) ¥1,495（定額） 終了12/31 23:08 傷や汚れあり・個人
+- **Moondog** — [LPA22691 ザ・バンド THE BAND / MOONDOG MATINEE 輸入盤LP 盤良好 USA](https://auctions.yahoo.co.jp/jp/auction/r1156842835) ¥4,400（入札0） 終了01/01 21:04 やや傷や汚れあり・ストア
+- **Moondog** — [The Band・Moondog Matinee Jap./obi sample white Label w./ Poster](https://auctions.yahoo.co.jp/jp/auction/w1165467958) ¥7,900（入札0） 即決¥8,000 終了12/31 21:28 目立った傷や汚れなし・個人
+- **Moondog** — [米LP Band Moondog Matinee SW11214 CAPITOL /00260](https://auctions.yahoo.co.jp/jp/auction/s1172135566) ¥858（定額） 終了01/01 09:53 やや傷や汚れあり・ストア
+- **Moondog** — [LP Moondog Hart Songs MANALP001 Managarm 未開封](https://auctions.yahoo.co.jp/jp/auction/o1244078239) ¥4,907（定額） 終了01/05 05:11 未使用・ストア
+- **Moondog** — [LP Band Moondog Matinee ESW11214 CAPITOL /00260](https://auctions.yahoo.co.jp/jp/auction/o1240731021) ¥1,628（定額） 終了01/01 12:58 やや傷や汚れあり・ストア
+- **Moondog** — [The Band / Moondog Matinee](https://auctions.yahoo.co.jp/jp/auction/e1076711200) ¥1,300（入札0） 終了01/03 21:04 目立った傷や汚れなし・個人
+- **Moondog** — [LP Band Moondog Matinee ECP80937 CAPITOL /00260](https://auctions.yahoo.co.jp/jp/auction/k1232364918) ¥638（定額） 終了01/01 04:04 やや傷や汚れあり・ストア
+- **Moondog** — [■POSTER COVER★BAND,THE CLEAN DISK MOONDOG MATINEE★ORIGINAL■](https://auctions.yahoo.co.jp/jp/auction/u1044139387) ¥4,950（入札0） 終了01/03 22:27 目立った傷や汚れなし・ストア
+- **Moondog** — [◎特選◎THE BAND/MOONDOG MATINEE1973'HOLLAND CAPITOL RE-ISSUE](https://auctions.yahoo.co.jp/jp/auction/r1133849897) ¥2,250（入札0） 即決¥2,300 終了01/05 22:19 傷や汚れあり・個人
+- **Moondog** — [ROCKNOW 帯付 LP 白見本 キャッシュマン アンド ウェスト ムーンドッグ セレナーデ IPP-80852 CASHMAN&WEST MOONDOG SERENADE promo 管3B4](https://auctions.yahoo.co.jp/jp/auction/v1081392949) ¥3,500（入札0） 終了01/02 22:24 やや傷や汚れあり・個人
+- **Moondog** — [■ LP ザ・バンド / ムーンドッグ・マチネー THE BAND MOONDOG MATINEE 1973年 東芝EMI株式会社 ECP-80937 ◇r70219](https://auctions.yahoo.co.jp/jp/auction/u1174088496) ¥1,640（入札0） 終了01/01 23:17 目立った傷や汚れなし・ストア
+- **Moondog** — [THE BAND MOONDOG MATINEE 国内盤](https://auctions.yahoo.co.jp/jp/auction/g1127345413) ¥980（入札0） 終了01/02 22:49 傷や汚れあり・個人
+- **Moondog** — [■即決 Moondog / Moondog s63906 260819av1 英オリジナル](https://auctions.yahoo.co.jp/jp/auction/b1241100243) ¥19,800（定額） 終了12/31 21:45 目立った傷や汚れなし・個人
+- **Moondog** — [LP Band Moondog Matinee ECS63043 CAPITOL /00260](https://auctions.yahoo.co.jp/jp/auction/j1191759725) ¥2,178（定額） 終了01/05 11:03 やや傷や汚れあり・ストア
+- **Moondog** — [米LP Band Moondog Matinee SN16004 CAPITOL /00260](https://auctions.yahoo.co.jp/jp/auction/g1212334816) ¥1,188（定額） 終了01/03 04:58 やや傷や汚れあり・ストア
+- **Moondog** — [LP Cashman & West Moondog Serenade IPP80852PROMO PROBE プロモ /00400](https://auctions.yahoo.co.jp/jp/auction/c1162940496) ¥1,628（定額） 終了01/06 13:32 目立った傷や汚れなし・ストア
+- **Moondog** — [レア！PROMO見本盤 白ラベル！日本盤LP ROCK NOW帯付き！The Band / Moondog Matinee 1973年 東芝CAPITOL ECP-80937 ポスター付き！非売品](https://auctions.yahoo.co.jp/jp/auction/x1103217187) ¥14,800（入札0） 終了12/31 22:32 やや傷や汚れあり・個人
+- **Moondog** — [◆ JAZZ TIME U.S.A. Vol.2 / TERRY GIBBS, TONY SCOTT, MOONDOG, GEORGE AULD ◆ Brunswick BL 54001 (blac/gold:dg) ◆ V](https://auctions.yahoo.co.jp/jp/auction/t1138918712) ¥8,800（入札0） 終了12/31 22:47 目立った傷や汚れなし・個人
+- **Moondog** — [LP(帯付,希少 ECS-63043 '84年盤 Rock/Blues)ザ・バンド(The Band)/ムーンドッグ・マチネー(Moondog Matinee)【同梱可能６枚まで】070725](https://auctions.yahoo.co.jp/jp/auction/e1193944137) ¥1,580（入札0） 終了01/05 20:44 目立った傷や汚れなし・個人
+- **Moondog** — [米LP Band Moondog Matinee (- Poster Cover) SW11214 CAPITOL /00400](https://auctions.yahoo.co.jp/jp/auction/h1152168511) ¥3,168（定額） 終了01/05 04:14 やや傷や汚れあり・ストア
+- **Moondog** — [x3｜【LP, SW11214, US-ORIGINAL, PURPLE LABEL, '73年】THE BAND - MOONDOG MATINEE](https://auctions.yahoo.co.jp/jp/auction/w1179950035) ¥7,182（入札0） 終了01/03 22:07 やや傷や汚れあり・個人
+- **Moondog** — [米LP Band Moondog Matinee B002271401 Capitol Records 未開封 /00260](https://auctions.yahoo.co.jp/jp/auction/g1203810438) ¥5,115（定額） 終了01/04 17:03 やや傷や汚れあり・ストア
+- **Moondog** — [【帯LP】ムーンドッグセレナーデ(IPP80852PROBE/東芝音工WLP白見本国内初回ROCKNOWobiCASHMAN AND WEST/MOONDOG SERENADEウェストコースト)](https://auctions.yahoo.co.jp/jp/auction/d93361430) ¥4,800（入札0） 終了01/04 07:02 目立った傷や汚れなし・個人
 - **Mittageisen** — [●MITTAGEISEN / Mittageisen - 超音波洗浄済 - ( Sw産Post-Punk/Dark Wave ) ※Swiss盤/インサート(歌詞)/美品【LUNA MB 8303】1983年発売](https://auctions.yahoo.co.jp/jp/auction/e1249977634) ¥9,800（入札0） 終了01/02 19:10 目立った傷や汚れなし・個人
 - **Meredith Monk** — [【オリジナル】MEREDITH MONK / DO YOU BE / メレディスモンク / ECM / 現代音楽 / VOICE PERFORMER](https://auctions.yahoo.co.jp/jp/auction/r1231268226) ¥8,500（入札0） 即決¥9,000 終了12/31 21:13 目立った傷や汚れなし・個人
 - **Meredith Monk** — [MIKE PATTON-pranzo oltranzia★奇怪オノマトペヴォイスコラージュ★henri chopin francois dufrene demetrio anton bruhin meredith monk](https://auctions.yahoo.co.jp/jp/auction/x1190111350) ¥1,500（定額） 終了01/03 20:57 やや傷や汚れあり・個人
 - **Meredith Monk** — [Meredith Monk メレディス・モンク - Key Record Store Day2017 1500枚限定再発アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/b1253574391) ¥8,480（定額） 終了01/04 00:56 未使用・個人
-- **Meo** — [N60 12◎ Meo Fine Corsa ◎Italo Disco](https://auctions.yahoo.co.jp/jp/auction/w1220384509) ¥4,100（定額） 終了12/31 01:34 目立った傷や汚れなし・個人
-- **Magic Dragon** — [LP ステージ101 Ballad Of Magic Dragon ETP8198 EXPRESS /00400](https://auctions.yahoo.co.jp/jp/auction/e1234029941) ¥438（定額） 終了12/31 08:23 やや傷や汚れあり・ストア
 - **Magic Dragon** — [米7” Peter, Paul & Mary Blowin In The Wind / Puff (The Magic Dragon) GWB7101 Warner Bros. Records /00080](https://auctions.yahoo.co.jp/jp/auction/s1216092500) ¥638（定額） 終了12/31 14:28 やや傷や汚れあり・ストア
-- **Libido** — [JULIUS PAPP / LIBIDO /DEEP HOUSE/バレアリック/JUSTIN HARRIS(FREAKS) MIXCD,SOME MORE FREAKY STUFF 収録](https://auctions.yahoo.co.jp/jp/auction/r256454054) ¥800（定額） 終了12/30 23:40 やや傷や汚れあり・個人
-- **Libido** — [Jovana - Jovana S/T LP (Limited Edition 250 Pink Vinyl) Fabrika Records / Libido Records Electro Cold Dark New Synth Wave](https://auctions.yahoo.co.jp/jp/auction/h1090913638) ¥3,980（定額） 終了12/31 08:39 未使用・個人
-- **Krakatau** — [新品 Krakatau - Terra Ignota (LP)(Fusion)](https://auctions.yahoo.co.jp/jp/auction/x1233420627) ¥6,300（入札0） 即決¥7,300 終了12/30 21:18 未使用・個人
+- **Lol Coxhill** — [LP Lol Coxhill, Pierre Courbois, Toverbal Sweet LANRH004 Lantern Heights 未開封](https://auctions.yahoo.co.jp/jp/auction/n1253445974) ¥3,569（定額） 終了01/06 02:01 未使用・ストア
+- **Lol Coxhill** — [STEPHEN MILLER/THE STORY SO FAR.../LOL COXHILL/.....OH REALLY?●LP](https://auctions.yahoo.co.jp/jp/auction/o1251894538) ¥5,000（定額） 終了01/01 23:32 やや傷や汚れあり・個人
+- **Lol Coxhill** — [LOL COXHILL & STEVE MILLER/COXHILL/MILLER.MILLER/COXHILL●LP](https://auctions.yahoo.co.jp/jp/auction/o1224149497) ¥5,000（定額） 終了01/04 23:32 やや傷や汚れあり・個人
+- **Lol Coxhill** — [LOL COXHILL/THE DUNOIS SOLOS●LP](https://auctions.yahoo.co.jp/jp/auction/e1251878850) ¥3,500（定額） 終了01/01 23:32 目立った傷や汚れなし・個人
+- **Lol Coxhill** — [３枚で送料無料【英Ogun】Lol Coxhill/The Joy Of Paranoia (Michael Garrick, etc)](https://auctions.yahoo.co.jp/jp/auction/h1189971258) ¥7,498（入札0） 終了12/31 22:58 目立った傷や汚れなし・個人
+- **Lol Coxhill** — [STEVE MILLER TRIO meets LOL COXHILL/MILLER'S TALE●2LP](https://auctions.yahoo.co.jp/jp/auction/q1231964371) ¥7,800（定額） 終了01/01 22:16 目立った傷や汚れなし・個人
+- **Lol Coxhill** — [Lol Coxhill & Steve Miller - Coxhill / Miller / Miller / Coxhill AVANT](https://auctions.yahoo.co.jp/jp/auction/k1062732825) ¥4,800（入札0） 終了12/31 19:53 目立った傷や汚れなし・個人
+- **Lol Coxhill** — [LOL COXHILL, PIERRE COURBOIS, JASPER VAN'T HOF/TOVERBAL SWEET●LP](https://auctions.yahoo.co.jp/jp/auction/c1166171158) ¥15,000（定額） 終了01/04 23:31 やや傷や汚れあり・個人
+- **Lol Coxhill** — [LOL COXHILL/EAR OF BEHOLDER●2LP](https://auctions.yahoo.co.jp/jp/auction/d1159894876) ¥19,000（定額） 終了01/03 22:49 やや傷や汚れあり・個人
+- **Lol Coxhill** — [F5F｜【LPレコード, Y RECORDS Y31, UK-ORIGINAL】PROMENADERS - PROMENADERS｜LOL COXHILL, DAVID TOOP, STEVE BERESFORD](https://auctions.yahoo.co.jp/jp/auction/g1238523100) ¥7,680（入札0） 終了01/03 22:18 やや傷や汚れあり・個人
+- **Lol Coxhill** — [RARE 美盤 Left Hand Right Hand - Humdrum UK 1990 ORIGINAL Tak Tak Tak TAK03 Lol Coxhill 6 Track 12” レコード LICCA*RECORDS 1244](https://auctions.yahoo.co.jp/jp/auction/t1205292125) ¥2,546（入札0） 即決¥2,980 終了12/31 22:03 目立った傷や汚れなし・個人
+- **Lol Coxhill** — [見本盤ＬＰ★ジョン・コンゴス/JOHN KONGOS「ジョン・コンゴス・デビュー / KONGOS」国内盤(MW 2054)～LOL COXHILL/リック・ウェイクマン](https://auctions.yahoo.co.jp/jp/auction/n1176365328) ¥3,800（入札0） 終了12/31 20:20 傷や汚れあり・個人
+- **Lol Coxhill** — [Lol Coxhill & Fred Frith /// French Gigs LP 名作！ レア盤](https://auctions.yahoo.co.jp/jp/auction/c1229310654) ¥6,000（入札0） 終了01/03 22:58 やや傷や汚れあり・個人
+- **Lol Coxhill** — [３枚で送料無料【独FMP】Johnny Rondo Duo (David Holland/Lol Coxhill)/Plus Mike Cooper](https://auctions.yahoo.co.jp/jp/auction/b459119794) ¥7,998（入札0） 終了01/01 22:46 目立った傷や汚れなし・個人
+- **Lol Coxhill** — [３枚で送料無料【伊Ictus】Lol Coxhill/Lid](https://auctions.yahoo.co.jp/jp/auction/x686516736) ¥9,498（入札0） 終了01/02 22:50 目立った傷や汚れなし・個人
+- **Lol Coxhill** — [３枚で送料無料【仏AAA】Lol Coxhill & Fred Frith/French Gigs](https://auctions.yahoo.co.jp/jp/auction/q1192004605) ¥8,498（入札0） 終了12/31 22:45 目立った傷や汚れなし・個人
+- **Lol Coxhill** — [Lol Coxhill ロル・コックスヒル/Pierre Courbois/Jasper Van't Hof - Toverbal Sweet 500枚限定再発アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/w1083435593) ¥8,480（定額） 終了01/03 00:30 未使用・個人
+- **Lol Coxhill** — [VARIOUS/SUDDEN DEPARTURE●LP BOURBONESE QUALK, LOL COXHILL, PAUL R KELDAY, THE PETER NORTHZ(at home), LA FONDATION, 他](https://auctions.yahoo.co.jp/jp/auction/1101949297) ¥9,800（定額） 終了12/31 21:24 やや傷や汚れあり・個人
+- **Lister** — [BROTHER D / CLAPPERS POWER /DUB ELECTRO HIP HOP/エレクトロ/LISTER HEWAN LOWE/PHILIP SMART/DUB ORGANIZER/U-ROY](https://auctions.yahoo.co.jp/jp/auction/x1074499100) ¥1,000（定額） 終了12/31 23:02 やや傷や汚れあり・個人
+- **Lister** — [The Firm（Lister/O'Connor) 「Arthur Daley He's Alright」英国BARK盤EPレコード](https://auctions.yahoo.co.jp/jp/auction/g152201965) ¥1,980（定額） 終了01/06 17:44 目立った傷や汚れなし・個人
+- **Libido** — [【即決】レア7”シングル LIBIDO / same リビドー 成田弥宇 SSE TRANS WECHSELBALG ステッカー付](https://auctions.yahoo.co.jp/jp/auction/m1239512938) ¥6,400（定額） 終了01/03 21:26 目立った傷や汚れなし・個人
+- **Libido** — [12inch レコード JULIUS PAPP / LIBIDO](https://auctions.yahoo.co.jp/jp/auction/k1229710640) ¥440（定額） 終了01/06 06:11 傷や汚れあり・ストア
+- **Libido** — [美盤 US盤 ピクチャー 10inch シングル Libido Boyz Godzilla c/w Barracuda リビドー・ボーイズ ゴジラ・バラクーダ](https://auctions.yahoo.co.jp/jp/auction/s1257302010) ¥7,800（入札0） 終了01/05 21:24 やや傷や汚れあり・個人
+- **Libido** — [JULIUS PAPP / LIBIDO /DEEP HOUSE/バレアリック/JUSTIN HARRIS(FREAKS) MIXCD,SOME MORE FREAKY STUFF 収録](https://auctions.yahoo.co.jp/jp/auction/r256454054) ¥800（定額） 終了01/06 23:40 やや傷や汚れあり・個人
+- **Libido** — [レコード/LP ピクチャー盤 ★BUCK O NINE★Libido](https://auctions.yahoo.co.jp/jp/auction/u354897123) ¥2,300（入札0） 即決¥4,500 終了01/01 03:17 目立った傷や汚れなし・個人
+- **Libido** — [Julius Papp / Libido](https://auctions.yahoo.co.jp/jp/auction/f160189749) ¥777（入札0） 終了01/02 21:11 中古・個人
+- **Libido** — [Jovana - Jovana S/T LP (Limited Edition 250 Pink Vinyl) Fabrika Records / Libido Records Electro Cold Dark New Synth Wave](https://auctions.yahoo.co.jp/jp/auction/h1090913638) ¥3,980（定額） 終了01/07 08:39 未使用・個人
+- **Libido** — [英12” Libido Second Coming TOP01F Top Banana Recording /00250](https://auctions.yahoo.co.jp/jp/auction/d1210092387) ¥603（定額） 終了01/06 08:50 やや傷や汚れあり・ストア
+- **Libido** — [仏7” Sonia F. Libido V.O. (Baby Lover) ITM1945 In The Mix /00080](https://auctions.yahoo.co.jp/jp/auction/l1190822223) ¥858（定額） 終了01/05 04:42 やや傷や汚れあり・ストア
+- **Libido** — [246559 BUCK O NINE / Libido: Picture(LP)](https://auctions.yahoo.co.jp/jp/auction/f1047634169) ¥3,176（入札0） 終了01/01 22:59 目立った傷や汚れなし・ストア
+- **Libido** — [◆セクシージャケット・ピクチャー・レコード◆ フェロモン◆BUCK O NINE◆LIBIDO◆1999年◆TVTレコーズ◆](https://auctions.yahoo.co.jp/jp/auction/s1198618617) ¥1,300（定額） 終了12/31 22:55 やや傷や汚れあり・個人
+- **Le Quatuor De Saxophones** — [LP Le Quatuor De Saxophones Deffa Lart Supreme De Quatuor De Saxophones 25AG487 CBS/SONY /00260](https://auctions.yahoo.co.jp/jp/auction/q1241048631) ¥418（定額） 終了01/04 13:09 目立った傷や汚れなし・ストア
 - **Klinik** — [Sonar Future Cries LP (Hands Productions V084) Dirk Ivens / Klinik / Dive/ Belgian EBM/ Techno / Industrial / Rhythmic Noise](https://auctions.yahoo.co.jp/jp/auction/s1139779497) ¥4,998（定額） 終了01/06 09:37 未使用・個人
 - **Karin Krog & John Surman** — [John Surman / Karin Krog / Pierre Favre / Such Winters of Memory / 国内盤 美盤 LP ECM 25MJ 3290](https://auctions.yahoo.co.jp/jp/auction/b1228586036) ¥4,800（入札0） 終了01/04 21:44 目立った傷や汚れなし・個人
 - **Karin Krog & John Surman** — [【コピス吉祥寺】KARIN KROG /JOHN SURMAN/オープン・スペース(YS2312MP)](https://auctions.yahoo.co.jp/jp/auction/d1213556287) ¥5,720（定額） 終了01/06 05:17 やや傷や汚れあり・ストア
@@ -1141,18 +1065,23 @@
 - **Jon Gibson** — [米LP Jon Gibson Standing On The One 602581 Constellation (2) /00260](https://auctions.yahoo.co.jp/jp/auction/o1162460866) ¥1,408（定額） 終了01/03 11:49 目立った傷や汚れなし・ストア
 - **Jon Gibson** — [豪LP David Behrman With Jon Gibson & Werner Durand ViewFinder / Hide & Seek BT082 Black Truffle /00260](https://auctions.yahoo.co.jp/jp/auction/d1174203761) ¥5,425（定額） 終了01/01 14:58 未使用・ストア
 - **Jon Gibson** — [米12 Jon Gibson Aint It Pretty RI9015 Man Records /00250](https://auctions.yahoo.co.jp/jp/auction/j1165631715) ¥603（定額） 終了01/04 06:22 やや傷や汚れあり・ストア
+- **John Lurie** — [John Lurie / Stranger Than Paradise And The Resurrection Of Albert Ayler LP美盤](https://auctions.yahoo.co.jp/jp/auction/v1250967259) ¥4,980（定額） 終了01/07 06:47 目立った傷や汚れなし・個人
+- **John Lurie** — [JOHN LURIE ジョン ルーリー LP見本盤 美品 Stranger Than Paradise/ストレンジャー ザン パラダイス](https://auctions.yahoo.co.jp/jp/auction/l1248940776) ¥4,900（入札0） 終了01/04 22:32 目立った傷や汚れなし・個人
+- **John Lurie** — [VA571●SJ-73213 JOHN LURIE「STRANGER THAN PARADISE」「THE RESURRECTION OF ALBERT AYLER」LPレコード(アナログ盤)輸入盤](https://auctions.yahoo.co.jp/jp/auction/1254588799) ¥4,840（定額） 終了01/04 06:44 目立った傷や汚れなし・ストア
+- **John Lurie** — [250341 JOHN LURIE: OST / Stranger Than Paradise And The Resurrection Of Albert Ayler(LP)](https://auctions.yahoo.co.jp/jp/auction/s1146326778) ¥7,576（入札0） 終了01/01 22:59 目立った傷や汚れなし・ストア
+- **John Lurie** — [美盤 ベルギー盤 LOUNGE LIZARDS John Lurie / Stranger Than Paradise and The Resurrection of Albert Ayler BENELUX 1985 ORIGINAL LP](https://auctions.yahoo.co.jp/jp/auction/k1253736250) ¥6,980（入札0） 即決¥7,480 終了12/31 22:26 目立った傷や汚れなし・個人
 - **Jo Kondo** — [【LP】北鎌倉中高校第7回定期演奏会(PLS138日本コロムビア製造1973年吹奏楽三善晃指揮近藤譲JO KONDO田辺直行斉藤みどり児島百代)](https://auctions.yahoo.co.jp/jp/auction/r50937822) ¥4,800（入札0） 終了01/04 07:10 目立った傷や汚れなし・個人
+- **Jeff Bruner** — [新品未開封！Jeff Bruner / Four Corners【EM Records / EM 1223LP】ジェフ・ブルーナー ミニマル カリプソ ポストパンクAfrica](https://auctions.yahoo.co.jp/jp/auction/s1230832130) ¥3,850（定額） 終了01/01 10:44 未使用・個人
 - **Jean Derome** — [■Karen Young! 極美品! SUN RAスタイル!★JEAN DEROME/CONFITURES★送料無料(条件有り)多数出品中!★オリジナル名盤■](https://auctions.yahoo.co.jp/jp/auction/n1040320521) ¥8,580（入札0） 終了01/01 22:14 目立った傷や汚れなし・ストア
+- **Jarrell** — [LP●Phillip Jarrell / I Sing My Songs For You USオリジナル盤 P6-10020S1 マッスル・ショールズ録音 ポップ・フォーク・ロック](https://auctions.yahoo.co.jp/jp/auction/x1093442374) ¥1,990（入札0） 終了12/31 23:43 傷や汚れあり・個人
+- **Jarrell** — [英12 Blake Jarrell & Starkid Apricot 3BB003PROMO 3 Beat Breaks プロモ /00250](https://auctions.yahoo.co.jp/jp/auction/l1165634135) ¥603（定額） 終了01/04 19:12 やや傷や汚れあり・ストア
 - **Jacques Coursil** — [Jacques Coursil Unit / Way Head / 仏オリジナル盤 LP actuel](https://auctions.yahoo.co.jp/jp/auction/h1218068738) ¥3,500（入札0） 終了01/04 21:53 やや傷や汚れあり・個人
 - **Jacques Coursil** — [Jacques Coursil - Black Suite](https://auctions.yahoo.co.jp/jp/auction/w1020741680) ¥3,000（入札0） 終了01/03 20:03 やや傷や汚れあり・個人
 - **Jacques Coursil** — [Jacques Coursil - Black Suite AVANT](https://auctions.yahoo.co.jp/jp/auction/k478803776) ¥3,800（入札0） 終了01/02 19:32 目立った傷や汚れなし・個人
 - **Jacques Coursil** — [Jacques Coursil Unit - Way Head BYG AVANT](https://auctions.yahoo.co.jp/jp/auction/c1211507052) ¥5,800（入札0） 終了01/03 19:52 目立った傷や汚れなし・個人
+- **Jacques Bekaert** — [Jacques Bekaert (Featuring David Rosenboom,小池令/小杉武久=The Taj-Mahal Travellers 他) 限定再発アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/p1176871182) ¥9,480（定額） 終了01/04 00:11 未使用・個人
 - **Ivory Playground** — [Gerard Stokkink/Ivory Playground/Atlantis Transit/Ray Lynch 他 Music For Dance & Theatre Vol 1/2 45回転アナログ・レコード2枚セット](https://auctions.yahoo.co.jp/jp/auction/v1129210963) ¥11,980（定額） 終了01/02 00:42 未使用・個人
-- **Intercommunal Free Dance Music Orchestra** — [美品！Intercommunal Free Dance Music Orchestra / L’Inter Communal LP reissue / Francois Tusques](https://auctions.yahoo.co.jp/jp/auction/1188553929) ¥3,980（入札0） 終了12/30 22:01 未使用に近い・個人
-- **Hydravion** — [【LP】Hydravion - S/T [6.23452] ドイツ盤 Decca Philippe Besombes 電子ロック コズミック プログレ シンフォニック Pink Floyd](https://auctions.yahoo.co.jp/jp/auction/r1254586646) ¥4,420（入札0） 終了12/31 21:12 やや傷や汚れあり・個人
-- **Hydravion** — [Hydravion イドラヴィオン (=Philippe Besombes) 英オリジナル中古アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/s1252033885) ¥6,980（定額） 終了12/31 00:37 やや傷や汚れあり・個人
 - **Home And Garden** — [HOME AND GARDEN NKEMDI/AN INVITATION/OSUNLADE YORUBA](https://auctions.yahoo.co.jp/jp/auction/n1256062960) ¥4,300（入札0） 終了01/03 20:32 目立った傷や汚れなし・個人
-- **Heldon** — [【帯のみ 国内盤LP用】 HELDON stand by エルドン GP706 キング 定価2500円 表側のみ](https://auctions.yahoo.co.jp/jp/auction/1246517398) ¥600（入札0） 終了12/30 23:26 傷や汚れあり・個人
 - **Heldon** — [HELDON LIVE IN PARIS 1975 帯付 輸入盤LP シュリンク付 限定盤カラーヴィニール](https://auctions.yahoo.co.jp/jp/auction/x1245196374) ¥3,800（入札0） 終了01/02 21:31 目立った傷や汚れなし・個人
 - **Heldon** — [美盤 LP 国内盤 エルドン / スタンド バイ Heldon / Stand By エルドン](https://auctions.yahoo.co.jp/jp/auction/k1253215107) ¥3,980（定額） 終了01/03 21:28 やや傷や汚れあり・個人
 - **Heldon** — [France プログレ Org LP ▼ Heldon - Stand By’79フランスEgg原盤 ▼ * フレンチProg * Crimson系 * エルドン * 仏初版 *](https://auctions.yahoo.co.jp/jp/auction/j1254667379) ¥18,490（入札0） 即決¥18,500 終了12/31 17:27 未使用に近い・個人
@@ -1160,22 +1089,21 @@
 - **Heldon** — [France プログレ Org LP ▼ Heldon - Heldon.6. Interface’77フランスCobra原盤 ▼ * フレンチProg * エルドン * Crimson 系 * 仏初版 *](https://auctions.yahoo.co.jp/jp/auction/t1254666850) ¥24,480（入札0） 即決¥24,500 終了12/31 17:21 未使用に近い・個人
 - **Heldon** — [オランダの実験的エレクトロ・サイケ・フォーク・プログレ[The Use Of Ashes/Firetree]限定100枚オリジナル!/Pearls Before Swine + Heldon](https://auctions.yahoo.co.jp/jp/auction/b1090240386) ¥9,500（入札0） 終了01/02 23:58 未使用に近い・個人
 - **Heldon** — [★仏LP HELDON/HELDON IV AGENTA NILSSON オリジナル☆](https://auctions.yahoo.co.jp/jp/auction/f1089053866) ¥5,610（定額） 終了01/06 10:04 目立った傷や汚れなし・ストア
-- **Heldon** — [SCHIZO/LE VOYAGEUR★シングル Pre HELDON](https://auctions.yahoo.co.jp/jp/auction/n1056923594) ¥8,800（定額） 終了12/30 22:04 やや傷や汚れあり・個人
 - **Heldon** — [仏LP●HELDON／Stand By フリップ風ギターリフが炸裂の事実上ラストアルバム 1979年Egg900578 全曲試聴済](https://auctions.yahoo.co.jp/jp/auction/d1246381240) ¥7,500（入札0） 終了01/03 22:17 傷や汚れあり・個人
 - **Heldon** — [日キング GXD 9009 シンセサイザー／AUDIO ADVICE／国内盤LP/送料全国一律880円追跡付/同梱2枚目以降無料【盤洗浄済】試聴可♪HELDON 他](https://auctions.yahoo.co.jp/jp/auction/k1063432946) ¥550（入札0） 終了01/03 23:02 やや傷や汚れあり・個人
 - **Heldon** — [France プログレ Org LP ▼ Heldon - IV’’Agneta Nilsson’’76フランスUrus原盤 ▼ フレンチProg * Crimson系 * エルドン * 仏初版](https://auctions.yahoo.co.jp/jp/auction/o1254668835) ¥32,980（入札0） 即決¥33,000 終了12/31 17:25 未使用に近い・個人
 - **Heldon** — [2discs LP Heldon Third (Its Always Rock n Roll) BB282 Bureau B 未開封 /00660](https://auctions.yahoo.co.jp/jp/auction/f1236366182) ¥7,544（定額） 終了01/01 04:29 未使用・ストア
-- **Heldon** — [◆オリジナル◆電子音/ダークアンビエント/ミニマル◆Heldon◆Richard Pihas◆Agneta Nilsson◆Undercover](https://auctions.yahoo.co.jp/jp/auction/f1254364519) ¥8,980（入札0） 終了12/30 21:52 やや傷や汚れあり・個人
-- **Heldon** — [【シュリンク/USオリジナル】Armand Van Heldon / Cha Cha 4トラック12inch BMG/LOGIC RECORDS LUS039 96年リリース](https://auctions.yahoo.co.jp/jp/auction/u1155133424) ¥450（入札0） 終了12/30 21:24 目立った傷や汚れなし・個人
 - **Heldon** — [Richard Pinhas リシャール・ピナス (=Heldon)/吉田 達也 (Acid Mothers)- Hakata Shibuya Live In Japan 2014 限定アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/m1200719862) ¥7,480（定額） 終了01/03 00:30 未使用・個人
-- **Heldon** — [★即決 Richard Pinhas Heldon / Perspective 240303-1 260909pr2 仏オリジナル](https://auctions.yahoo.co.jp/jp/auction/n1243698491) ¥8,900（定額） 終了12/30 22:39 目立った傷や汚れなし・個人
 - **Heldon** — [独LP Heldon Heldon IV ”Agneta Nilsson” BB283 Bureau B 未開封 /00260](https://auctions.yahoo.co.jp/jp/auction/c1212937222) ¥5,515（定額） 終了01/01 14:43 やや傷や汚れあり・ストア
 - **Heldon** — [LP Heldon Stand By BB331 Bureau B 未開封](https://auctions.yahoo.co.jp/jp/auction/r1247443400) ¥4,653（定額） 終了01/05 07:13 未使用・ストア
 - **Heldon** — [LP Heldon Heldon Iv ”agneta Nilsson” (Red Vinyl) BB283 BUREAU B 未開封 /00260](https://auctions.yahoo.co.jp/jp/auction/l1241348748) ¥6,360（定額） 終了01/01 03:16 未使用・ストア
 - **Heldon** — [Richard Pinhas (=Heldon エルドン) & Merzbow メルツバウ - The Koln Conzert Live 2008 限定アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/n1158952559) ¥9,480（定額） 終了01/06 00:50 未使用・個人
-- **Heldon** — [★即決 Ariel Kalma / French Archives 1977-1980 HELDON new age BALEARIC](https://auctions.yahoo.co.jp/jp/auction/k459907706) ¥14,800（定額） 終了12/30 22:31 未使用・個人
 - **Heldon** — [R (Robert) G Rough/Richard Pinhas (=Heldon エルドン) - End Of The Line Record Store Day 2024 限定アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/f1158951771) ¥7,480（定額） 終了01/06 00:53 未使用・個人
 - **Heldon** — [LP Heldon Stand By 900578 EGG](https://auctions.yahoo.co.jp/jp/auction/x1246366538) ¥8,778（定額） 終了01/05 05:28 やや傷や汚れあり・ストア
+- **Harry Miller** — [英RCA準オリジLP！橙ラベル Mike Westbrook Orchestra / Metropolis 1972年頃 Victor SF 8396 Harry Miller Alan Skidmore Kenny Wheeler](https://auctions.yahoo.co.jp/jp/auction/d1189063642) ¥9,980（定額） 終了12/31 22:38 目立った傷や汚れなし・個人
+- **Harry Miller** — [レア！英DERAMオリジLP マト両1W！Mike Westbrook Concert Band / Release 1969年 SML 1031 John Surman Harry Miller Paul Rutherford](https://auctions.yahoo.co.jp/jp/auction/n1222138054) ¥19,800（定額） 終了12/31 22:15 やや傷や汚れあり・個人
+- **Harry Miller** — [Radu Malfatti＆Harry Miller / Zwecknagel / 独オリジナル盤 FMP LP FreeJazz](https://auctions.yahoo.co.jp/jp/auction/e1217156015) ¥7,600（入札0） 終了01/04 21:39 目立った傷や汚れなし・個人
+- **Harry Miller** — [Andreas Boje, Thomas Wiedermann, Harry Miller, Manfred Kussatz - Berlin 'Bones AVANT FMP 白ラベル](https://auctions.yahoo.co.jp/jp/auction/o423540171) ¥5,800（入札0） 終了01/02 19:03 目立った傷や汚れなし・個人
 - **Hans-Joachim Roedelius** — [ドイツ盤 Cluster Grosses Wasser レコード クラスター Dieter Moebius Hans-Joachim Roedelius harmonia Brian Eno LP vinyl アナログ](https://auctions.yahoo.co.jp/jp/auction/u1254653393) ¥6,319（入札0） 即決¥6,320 終了01/05 12:50 目立った傷や汚れなし・個人
 - **Hans-Joachim Roedelius** — [Hans-Joachim Roedelius - Selbstportrait (Teil 1 Sanfte Musik) ドイツオリジナルLPレコード ブライアン・イーノ](https://auctions.yahoo.co.jp/jp/auction/g1220503890) ¥7,000（入札0） 終了01/01 23:39 やや傷や汚れあり・個人
 - **Hans-Joachim Roedelius** — [Hans-Joachim Roedelius - Geschenk Des Augenblicks = Gift Of The Mome ★和盤 LP q*si](https://auctions.yahoo.co.jp/jp/auction/t1088667805) ¥3,280（入札0） 終了12/31 21:33 目立った傷や汚れなし・個人
@@ -1184,7 +1112,6 @@
 - **Hans-Joachim Roedelius** — [2discs LP Hans-Joachim Roedelius & Tim S Lunz CURIO29 CURIOUS MUSIC 未開封 /00520](https://auctions.yahoo.co.jp/jp/auction/x1237061230) ¥7,394（定額） 終了01/01 03:09 未使用・ストア
 - **Hans-Joachim Roedelius** — [独LP Hans-Joachim Roedelius , Stefa Stunden BB089 Bureau B /00260](https://auctions.yahoo.co.jp/jp/auction/u1181889272) ¥5,216（定額） 終了01/01 06:10 未使用・ストア
 - **Hans-Joachim Roedelius** — [独LP Hans-Joachim Roedelius Geschenk Des Augenblicks = Gift Of The Moment BB62 Bureau B /00260](https://auctions.yahoo.co.jp/jp/auction/s1181877272) ¥5,216（定額） 終了01/01 03:03 未使用・ストア
-- **Hans-Joachim Roedelius** — [Hans-Joachim Roedelius Geschenk Des Augenblicks = Gift Of The Moment 1984静寂に漂うレーデリウスの宇宙。内なるアンビエンス。](https://auctions.yahoo.co.jp/jp/auction/q1196610878) ¥3,300（入札0） 即決¥3,500 終了12/30 21:26 やや傷や汚れあり・個人
 - **Hans-Joachim Roedelius** — [独LP Hans-Joachim Roedelius Piano Piano BB067 Bureau B /00260](https://auctions.yahoo.co.jp/jp/auction/x1181860849) ¥5,216（定額） 終了01/01 16:37 未使用・ストア
 - **Hans-Joachim Roedelius** — [英2discs LP Hans-Joachim Roedelius Piano Piano CY993 Song Cycle Records /00660](https://auctions.yahoo.co.jp/jp/auction/r1164495927) ¥3,665（定額） 終了01/02 11:23 未使用・ストア
 - **Hans-Joachim Roedelius** — [独LP Hans-Joachim Roedelius Offene Turen BB127 Bureau B /00260](https://auctions.yahoo.co.jp/jp/auction/v1181879271) ¥5,216（定額） 終了01/01 10:01 未使用・ストア
@@ -1195,39 +1122,47 @@
 - **Hans-Joachim Roedelius** — [独LP Hans-Joachim Roedelius Flieg Vogel Fliege BB125 Bureau B /00260](https://auctions.yahoo.co.jp/jp/auction/g1181883911) ¥5,216（定額） 終了01/01 11:30 未使用・ストア
 - **Guglielmo Papararo** — [イタリア盤 GUGLIELMO PAPARARO PHILOMUSICA ROMANA BLACK ROCK SCC1001 1LP](https://auctions.yahoo.co.jp/jp/auction/p1248488089) ¥878（入札0） 即決¥880 終了12/31 22:45 やや傷や汚れあり・ストア
 - **Guglielmo Papararo** — [April Orchestra Presente RCA Sound Vol 16 Guglielmo Papararo And Vittorio Montis RCA ZL 39116 France 1977 Abstract Experimental](https://auctions.yahoo.co.jp/jp/auction/j1177404949) ¥4,900（入札0） 終了01/01 22:55 やや傷や汚れあり・個人
-- **Grupo Um** — [LP Grupo Um Starting Point グルーポ・ウン Avant garde Jazz rock rare groove](https://auctions.yahoo.co.jp/jp/auction/k1239997625) ¥4,200（入札0） 終了12/30 23:30 未使用に近い・個人
 - **Grupo Um** — [GRUPO UM/STARTING POINT](https://auctions.yahoo.co.jp/jp/auction/t1134648963) ¥4,400（定額） 終了01/01 16:39 未使用・個人
 - **Grupo Um** — [LP Grupo Um Nineteen Seventy Seven FARO254LP FAR OUT 未開封 /00260](https://auctions.yahoo.co.jp/jp/auction/e1224839733) ¥5,415（定額） 終了01/01 12:33 未使用・ストア
-- **Grupo Um** — [新品 Grupo Um - Nineteen Seventy Seven (LP)(BrazillianJazz)](https://auctions.yahoo.co.jp/jp/auction/1219173892) ¥5,800（入札0） 即決¥6,800 終了12/30 21:55 未使用・個人
-- **Grupo Um** — [新品 GRUPO UM / STARTING POINT (LP)](https://auctions.yahoo.co.jp/jp/auction/b1085071020) ¥4,700（入札0） 即決¥5,700 終了12/30 21:12 未使用・個人
 - **Grupo Um** — [英LP Grupo Um Starting Point FARO235LP Far Out Recordings /00260](https://auctions.yahoo.co.jp/jp/auction/n1180003456) ¥5,909（定額） 終了01/01 16:27 未使用・ストア
-- **Giampiero Boneschi** — [Sealed未開封！V.A. / Barry 7's Connectors 2/Giuseppe De Luca/Giampiero Boneschi/Ennio Morricone/Piero Piccioni/Stefano Torossi/2LP](https://auctions.yahoo.co.jp/jp/auction/v1073472056) ¥5,800（入札0） 終了12/30 22:07 未使用・個人
-- **Gabriel Yared** — [△LPレコード ブラジル盤「Um Piano Ao Cair de Tarde Volume 2 Internacional」（Eldrado）Augusto Cesar de Aguiar Gabriel Yared](https://auctions.yahoo.co.jp/jp/auction/q1251957497) ¥1,500（定額） 終了12/30 21:58 やや傷や汚れあり・個人
 - **Frederic Rzewski** — [Steve Lacy & Alvin Curran - Frederic Rzewski / Threads (Horo)](https://auctions.yahoo.co.jp/jp/auction/m1150231790) ¥5,000（定額） 終了12/31 21:16 目立った傷や汚れなし・個人
 - **Frederic Rzewski** — [STEVE LACY & ALVIN CURRAN, FREDERIC RZEWSKI / Threads LP Vinyl record (アナログ盤・レコード)](https://auctions.yahoo.co.jp/jp/auction/x1141834829) ¥6,090（定額） 終了01/01 11:48 やや傷や汚れあり・ストア
-- **Francois Tusques** — [LP☆FRANCOIS TUSQUES/intercommunal music(帯付/ビクター,RCA-6097,￥2,000,'73)☆フランソワ・テュスク/WITH OBI/Free Jazz](https://auctions.yahoo.co.jp/jp/auction/u1204684924) ¥30,000（入札0） 終了12/30 21:55 目立った傷や汚れなし・個人
-- **Francois Bayle** — [★即決 Francois Bayle / L'oiseau Chanteur 836895dsy 251026av1 仏オリジナル。](https://auctions.yahoo.co.jp/jp/auction/l1205023278) ¥18,000（定額） 終了12/30 22:46 目立った傷や汚れなし・個人
-- **Florian Fricke** — [◆霊性/神秘/クラウト◆Popol Vuh◆Florian Fricke◆Werner Herzog◆Fitzcarraldo◆Aguirre◆Nosferatu◆Herz Aus Glas](https://auctions.yahoo.co.jp/jp/auction/n1234515878) ¥3,580（入札0） 終了12/30 21:51 やや傷や汚れあり・個人
+- **Francois Tusques** — [【LPレコード】FRANCOIS TUSQUES フランソア・テュスク / FREE JAZZ 1965年作 CACOPHONIC 20CACKLP 再発盤 未開封](https://auctions.yahoo.co.jp/jp/auction/q1174679063) ¥4,000（入札0） 終了01/03 22:23 未使用・個人
+- **Francois Tusques** — [美品！Intercommunal Free Dance Music Orchestra / L’Inter Communal LP reissue / Francois Tusques](https://auctions.yahoo.co.jp/jp/auction/1188553929) ¥3,980（入札0） 終了01/01 21:34 未使用に近い・個人
+- **Francois Tusques** — [【HMV渋谷】FRANCOIS TUSQUES/INTERCOMMUNAL MUSIC(SR10010)](https://auctions.yahoo.co.jp/jp/auction/v1241177445) ¥22,000（定額） 終了01/05 11:15 やや傷や汚れあり・ストア
+- **Francois Tusques** — [Francois Tusques フランソア・テュスク Avec Barney Wilen バルネ・ウィラン - Le Nouveau Jazz 500枚限定再発アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/k1082359194) ¥7,980（定額） 終了01/04 00:11 未使用・個人
+- **Francois Tusques** — [Francois Tusques フランソア・テュスク - La Chasse Au Snark 限定二枚組アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/w1082354588) ¥8,480（定額） 終了01/05 00:05 未使用・個人
+- **Francois Tusques** — [英LP Francois Tusques Alors Nosferatu Combina Un Plan Ingenieux 26CACKLP Cacophonic /00260](https://auctions.yahoo.co.jp/jp/auction/j1178958006) ¥5,112（定額） 終了01/05 07:11 未使用・ストア
+- **Francois Tusques** — [英LP Francois Tusques La Reine Des Vampires 1967 8CACKLP Cacophonic /00260](https://auctions.yahoo.co.jp/jp/auction/c1178943984) ¥4,066（定額） 終了01/06 01:08 未使用・ストア
+- **Francois Tusques** — [Francois Tusques フランソア・テュスク - Free Jazz ボーナス・トラック2曲追加収録限定再発アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/m1082355950) ¥7,980（定額） 終了01/04 00:08 未使用・個人
+- **Francis Bebey** — [Francis Bebey AFRICAN ELECTRONIC MUSIC 2LP](https://auctions.yahoo.co.jp/jp/auction/e1206781936) ¥7,800（入札0） 終了12/31 20:51 やや傷や汚れあり・個人
+- **Francis Bebey** — [■AFRO BEATS SYNTH★FRANCIS BEBEY/HEAVY GHETTO★OZILEKA FRENCH PRESS★ORIGINAL★送料無料(条件有り)■](https://auctions.yahoo.co.jp/jp/auction/g1222017280) ¥10,780（入札0） 終了01/02 22:26 目立った傷や汚れなし・ストア
+- **Francis Bebey** — [2014年 フランス盤2LP！シュリンク付 Francis Bebey / Psychedelic Sanza 1982 - 1984【Born Bad Records / BB064】カメルーン アフリカ](https://auctions.yahoo.co.jp/jp/auction/x1254459160) ¥5,980（入札0） 終了01/02 22:35 やや傷や汚れあり・個人
+- **Francis Bebey** — [2discs LP Francis Bebey Tresor Magnetique ASVN076 Africa Seven 未開封 /00520](https://auctions.yahoo.co.jp/jp/auction/t1230846702) ¥7,641（定額） 終了01/01 03:21 未使用・ストア
+- **Francis Bebey** — [英2LP Francis Bebey Tresor Magnetique ASVN076 Africa Seven 未開封 /00520](https://auctions.yahoo.co.jp/jp/auction/x1189681360) ¥7,871（定額） 終了01/01 12:44 やや傷や汚れあり・ストア
 - **Florian Fricke** — [Florian Fricke フローリアン・フリッケ of Popol Vuh ポポル・ヴー Spielt Mozart 1,000枚限定再発45回転二枚組アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/b1080980175) ¥6,980（定額） 終了01/01 00:04 未使用・個人
 - **Florian Fricke** — [Popol Vuh ポポル・ヴー/Florian Fricke - Kailash ボーナス・トラック1曲追加収録DVD付1000枚限定二枚組アナログ・レコード・ボックス](https://auctions.yahoo.co.jp/jp/auction/c1243496603) ¥17,980（定額） 終了01/06 00:53 未使用・個人
 - **Florian Fricke** — [米2discs LP Florian Fricke Spielt Mozart OWS28 One Way Static Records /00520](https://auctions.yahoo.co.jp/jp/auction/j1171835564) ¥5,148（定額） 終了01/03 18:04 未使用・ストア
-- **Evan Parker** — [【Po Torch】Schlippenbach Quartett / Das Hohe Lied (evan parker,paul lovens,alan silva](https://auctions.yahoo.co.jp/jp/auction/1243165642) ¥12,800（定額） 終了12/31 23:24 目立った傷や汚れなし・個人
 - **Ensemble 0** — [LP Tristan Perich, Ensemble 0 Open Symmetry (Coloured Vinyl) ERATP166LP ERASED TAPES 未開封 /00260](https://auctions.yahoo.co.jp/jp/auction/t1227464644) ¥6,578（定額） 終了01/01 04:22 未使用・ストア
+- **Eddy Detroit** — [激レア極上美盤!NM シュリンク付 Eddy Detroit Shock-a-Lock-a-Lickum LPレコード Assophon Records ASSOPHON007 Sun City Girls 試聴済/b8](https://auctions.yahoo.co.jp/jp/auction/p1244090655) ¥1,820（入札0） 終了12/31 22:44 やや傷や汚れあり・個人
 - **Dominique Andre** — [仏LP Dominique Andre Evasion BB140LP Born Bad Records /00260](https://auctions.yahoo.co.jp/jp/auction/o1180020962) ¥3,624（定額） 終了01/05 16:23 未使用・ストア
-- **Delired Cameleon Family** — [Delired Cameleon Family (=Cyrille Verdeaux, Clearlight クリアライト) Visa De Censure No X 500枚限定再発アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/w1081390148) ¥4,980（定額） 終了01/06 00:53 未使用・個人
 - **Decode** — [UK盤 DECODE WONDERWALL NEOTERIC LTD. NRLR2 1x12](https://auctions.yahoo.co.jp/jp/auction/t1249574568) ¥114（入札0） 終了01/02 22:58 やや傷や汚れあり・ストア
 - **Decode** — [英12 Ray Roc Jungle Kisses For You 12STAS3279PX DECODE プロモ /00250](https://auctions.yahoo.co.jp/jp/auction/r1165616328) ¥603（定額） 終了01/04 07:06 やや傷や汚れあり・ストア
+- **David Oliver** — [【Soul LP】David Oliver / Rain Fire](https://auctions.yahoo.co.jp/jp/auction/b1206932641) ¥3,000（定額） 終了01/02 18:30 目立った傷や汚れなし・個人
 - **David Behrman** — [電子音楽/実験音楽[David Behrman/Wave Train]David Tudor/Alvin Lucier/Gordon Mumma/Robert Ashley/Christoph Caskel/Sonic Arts Union](https://auctions.yahoo.co.jp/jp/auction/t1252439313) ¥13,300（入札0） 終了01/03 23:23 未使用に近い・個人
+- **Daniel Kobialka** — [BERNARD XOLOTL/DANIEL KOBIALKA/PROCESSION●LP](https://auctions.yahoo.co.jp/jp/auction/u1174684543) ¥2,500（定額） 終了01/02 22:05 目立った傷や汚れなし・個人
+- **Daniel Kobialka** — [●BERNARD XOLOTL WITH DANIEL KOBIALKA /Procession (83年作/仏産Prog/Electronic/Violin) ※英国LP/美品【NADA PULSE NP 007】1983年発売](https://auctions.yahoo.co.jp/jp/auction/d1190081370) ¥2,380（入札0） 終了01/02 19:08 目立った傷や汚れなし・個人
+- **Daniel Kobialka** — [■即決 Henry Brant Daniel Kobialka / Solar Moth Autumn Beyond S-1795 260721av1 米オリジナル、Masterisk刻印](https://auctions.yahoo.co.jp/jp/auction/1237027478) ¥4,900（定額） 終了12/31 21:50 目立った傷や汚れなし・個人
+- **Daniel Kobialka** — [【LP】 BERNARD XOLOTL DANIEL KOBIALKA / PROCESSION（イギリス盤）](https://auctions.yahoo.co.jp/jp/auction/p569327637) ¥1,500（入札0） 終了01/03 20:10 中古・個人
+- **Daniel Kobialka** — [LP■NEW AGE/AMBIENT/STEVEN HALPERN & DANIEL KOBIALKA/RECOLLECTIONS/GRAMAVISION C28Y0240/国内83年ORIG PROMO OBI帯 美品/アンビエント](https://auctions.yahoo.co.jp/jp/auction/t1228847011) ¥7,800（定額） 終了12/31 23:47 やや傷や汚れあり・個人
+- **Cyrille Verdeaux** — [France プログレ reissue LP ▼ Philippe Grancher - 3000 Miles Away’77フランスTAPIOCA ▼ * Cyrille Verdeaux * 仏再発盤 *](https://auctions.yahoo.co.jp/jp/auction/s1253585866) ¥2,880（入札0） 即決¥2,900 終了01/06 17:24 未使用に近い・個人
+- **Cyrille Verdeaux** — [Cyrille Verdeaux Messenger Of The Son 85年作 アメリカCatero盤 フレンチシンフォ シリル・ヴェルドー CLEARLIGHT 送料無料](https://auctions.yahoo.co.jp/jp/auction/n1235467102) ¥7,000（入札0） 終了01/02 21:29 目立った傷や汚れなし・個人
+- **Cyrille Verdeaux** — [Delired Cameleon Family (=Cyrille Verdeaux, Clearlight クリアライト) Visa De Censure No X 500枚限定再発アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/w1081390148) ¥4,980（定額） 終了01/06 00:53 未使用・個人
 - **Current 93** — [CURRENT 93 PRESENT : THE VENERABLE Chi, med Rig, dzin Lama, Rinpoche 1988年 UKアナログ盤LP](https://auctions.yahoo.co.jp/jp/auction/w1253215527) ¥5,000（定額） 終了01/01 21:52 目立った傷や汚れなし・個人
-- **Current 93** — [NURSE WITH WOUND / Merzbild Schwet ドイツ盤LP Current 93 Murray Fontana Orchestra Come Whitehouse THROBBING GRISTLE](https://auctions.yahoo.co.jp/jp/auction/u1222999624) ¥9,800（入札0） 終了12/30 21:32 未使用に近い・個人
-- **Current 93** — [Current 93 Like Swallowing Eclipses LP BOX レコード ゴス ゴシック Gothic Ambient Industrial Experimental Noise ANDREW LILES](https://auctions.yahoo.co.jp/jp/auction/r1195790785) ¥9,500（入札0） 終了12/30 22:30 未使用に近い・個人
 - **Current 93** — [93 Current 93 / Sickness Of Snakes / Nightmare Culture / LP / L.A.Y.L.A.H. Antirecords / LAY 14 ノイズ エクスペリメンタル](https://auctions.yahoo.co.jp/jp/auction/m1247314516) ¥6,000（入札0） 終了01/02 21:08 目立った傷や汚れなし・個人
-- **Current 93** — [激レア! Current 93 Sol Invictus Nurse With Wound/Horse Lex Talionis Lumbs Sister 3LP BOX + Abbatoirs Of Love The Summer Of Love/b2](https://auctions.yahoo.co.jp/jp/auction/s1238771916) ¥19,830（入札0） 終了12/30 22:17 やや傷や汚れあり・個人
 - **Current 93** — [NURSE WITH WOUND / To The Quiet Men From A Tiny Girl ドイツ盤LP Current 93 Murray Come Whitehouse THROBBING GRISTLE](https://auctions.yahoo.co.jp/jp/auction/k1223002411) ¥8,800（入札0） 終了01/01 21:35 未使用に近い・個人
 - **Current 93** — [■ 輸入UK盤 LP CURRENT'93 / LIVE AT BAR MALDOROR カレント93 インダストリアル 1987年 MI MORT M1 MORT MM I ◇r80309](https://auctions.yahoo.co.jp/jp/auction/s1222329665) ¥6,600（入札0） 終了12/31 23:17 やや傷や汚れあり・ストア
-- **Current 93** — [■ 輸入UK盤 LP CURRENT'93 / DAWN カレント93 ドーン インダストリアル 1987年 MALDOROR MAL 93 ◇r80309](https://auctions.yahoo.co.jp/jp/auction/b1222325581) ¥7,480（入札0） 終了12/30 23:31 目立った傷や汚れなし・ストア
 - **Current 93** — [■ 輸入BENELUX盤 LP CURRENT 93 / DOGS BLOOD RISING カレント93 1984年 A L・A・Y・L・A・H ANTI RECORD LAY 8 ◇r80316](https://auctions.yahoo.co.jp/jp/auction/k1223116969) ¥8,800（入札0） 終了12/31 23:12 目立った傷や汚れなし・ストア
-- **Current 93** — [CURRENT 93 / SWASTIKAS FOR NODDY (EU ORIGINAL)](https://auctions.yahoo.co.jp/jp/auction/k1252082327) ¥11,000（定額） 終了12/31 08:45 やや傷や汚れあり・ストア
 - **Current 93** — [CURRENT 93 / HAPPY BIRTHDAY PIGFACE CHRISTUS (EU ORIGINAL)](https://auctions.yahoo.co.jp/jp/auction/j1252090265) ¥4,345（定額） 終了01/01 04:23 やや傷や汚れあり・ストア
 - **Current 93** — [NURSE WITH WOUND / Gyllenskld, Geijerstam And I At Rydberg's ベルギー盤LP Current 93 Come Whitehouse THROBBING GRISTLE](https://auctions.yahoo.co.jp/jp/auction/t1223029173) ¥9,800（入札0） 終了01/01 21:10 未使用に近い・個人
 - **Current 93** — [LP Current 93 Dogs Blood Rising DOARXVILP CASHENS GAP 未開封 /00260](https://auctions.yahoo.co.jp/jp/auction/r1240549554) ¥5,819（定額） 終了01/01 19:51 未使用・ストア
@@ -1242,24 +1177,85 @@
 - **Current 93** — [Sol Invictus The Killing Tide LP Auerbach Tontrager AB037LP Modern Classical/Experimental/Neofolk/Crisis/Death In June/Current 93](https://auctions.yahoo.co.jp/jp/auction/u1091758019) ¥4,980（定額） 終了01/01 09:22 未使用・個人
 - **Current 93** — [CURRENT 93-Soft Black Stars (UK Ltd. 2 x Clear Vinyl LP)](https://auctions.yahoo.co.jp/jp/auction/m484489615) ¥25,000（定額） 終了01/03 12:59 やや傷や汚れあり・ストア
 - **Craig Leon** — [【激レア/非売品12】スネークマンショー / シーナ&ロケッツ In The '90s Adrian Sherwood/Craig Leon REMIX U.K.DUB ハウス レア盤 中古盤](https://auctions.yahoo.co.jp/jp/auction/q1245630350) ¥5,980（入札0） 終了01/05 04:46 やや傷や汚れあり・個人
+- **Charlemagne Palestine** — [Charlemagne Palestine / Holy 1 / Holy 2 / Holy 1+2 / 2LP / Alga Marghen / plana-P Alga 9 限定盤 エクスペリメンタル ミニマル](https://auctions.yahoo.co.jp/jp/auction/v1224500334) ¥5,000（入札0） 終了01/02 21:09 目立った傷や汚れなし・個人
+- **Charlemagne Palestine** — [Charlemagne Palestine Bells Studies 2015年 LPレコード 400枚限定 教会カリオンミニマル作品 Alga Marghen plana-P alga049](https://auctions.yahoo.co.jp/jp/auction/e1183015481) ¥5,480（定額） 終了01/01 13:24 目立った傷や汚れなし・個人
+- **Butch Morris** — [【美盤・USオリジナル】Butch Morris / In Touch...But Out Of Reach Kharma PK 9 ブッチ・モリス グラチャン・モンカー３世 Free Jazz LP](https://auctions.yahoo.co.jp/jp/auction/b1254188374) ¥9,500（入札0） 即決¥10,500 終了01/04 23:09 目立った傷や汚れなし・個人
+- **Butch Morris** — [Butch Morris / In Touch...But Out Of Reach (Kharma) Grachan Moncur Ⅲ - シュリンク](https://auctions.yahoo.co.jp/jp/auction/k1191593825) ¥12,800（定額） 終了12/31 22:09 目立った傷や汚れなし・個人
+- **Butch Morris** — [伊 Red 、 David Murray Quartet With Lawrence "Butch" Morris／Last Of The Hipman VPA 129](https://auctions.yahoo.co.jp/jp/auction/h1181405866) ¥2,800（定額） 終了01/03 20:40 傷や汚れあり・個人
+- **Butch Morris** — [Butch Morris - In Touch... But Out Of Reach AVANT](https://auctions.yahoo.co.jp/jp/auction/k1178127000) ¥14,800（入札0） 終了01/05 19:02 目立った傷や汚れなし・個人
+- **Butch Morris** — [３枚で送料無料【独Circle】David Murray & Low Class Conspiracy/Vol.II Holy Siege On Intrigue (Don Pullen,Butch Morris,Fred Hopkins](https://auctions.yahoo.co.jp/jp/auction/k438109228) ¥5,998（入札0） 終了12/31 22:54 目立った傷や汚れなし・個人
+- **Butch Morris** — [米12 Nublu Orchestra Conducted By Butch Morris Sketches Of NYC NUB12011 Nublu Records /00250](https://auctions.yahoo.co.jp/jp/auction/r1165617965) ¥603（定額） 終了01/04 07:17 目立った傷や汚れなし・ストア
+- **Butch Morris** — [イタリア盤★Last Of The Hipman / デヴィッド・マレイ （David Murray Quartet With Lawrence Butch Morris）★LP](https://auctions.yahoo.co.jp/jp/auction/q1220536263) ¥3,000（入札0） 終了01/03 22:04 中古・個人
+- **Butch Morris** — [David Murray Quartet With Lawrence "Butch" Morris - Last Of The Hipman AVANT](https://auctions.yahoo.co.jp/jp/auction/d1006634815) ¥2,500（入札0） 終了01/06 19:29 目立った傷や汚れなし・個人
+- **Butch Morris** — [３枚で送料無料【伊Red】David Murray Quartet with Laurence "Butch" Morris/Last Of The Hipman](https://auctions.yahoo.co.jp/jp/auction/v1193649215) ¥2,998（入札0） 終了01/02 22:47 目立った傷や汚れなし・個人
+- **Butch Morris** — [３枚で送料無料【仏Marge】David Murray/Let The Music Take You (Butch Morris, Johnny Dyani, etc)](https://auctions.yahoo.co.jp/jp/auction/w1142599529) ¥5,498（入札0） 終了01/02 22:54 目立った傷や汚れなし・個人
+- **Butch Morris** — [仏12 Nublu Orchestra Conducted By Butch Morris Untitled NUB12013 Nublu Records 未開封 /00250](https://auctions.yahoo.co.jp/jp/auction/q1165636066) ¥603（定額） 終了01/04 10:41 未使用に近い・ストア
 - **Bruire** — [◆MFC/BRUIRE / LE BARMAN A TORT DE SOURIRE (CAN LP)](https://auctions.yahoo.co.jp/jp/auction/q318854733) ¥2,580（定額） 終了01/01 00:42 やや傷や汚れあり・個人
-- **Brainticket** — [【SALE】年末特別5%OFF!! 危険極まりないクラウトロック！Brainticket / Psychonaut (German Original)](https://auctions.yahoo.co.jp/jp/auction/n1257543868) ¥34,328（定額） 終了12/31 09:55 やや傷や汚れあり・ストア
-- **Brainticket** — [CHICKEN LIPS /DJ-KICKS /2LP/GEORGE DUKE,BRAZILIAN LOVE AFFAIR/NINA HAGEN,AFRICAN REGGAE/BRAINTICKET,PLACES OF LIGHT/DISCO DUB](https://auctions.yahoo.co.jp/jp/auction/u1141659251) ¥2,800（定額） 終了12/30 23:15 やや傷や汚れあり・個人
-- **Billy Bang Sextet** — [【USオリジナル】Billy Bang Sextet feat.Frank Lowe / Sweet Space (Anima 12741) ビリー・バング / フリージャズ / ロフトジャズ / LP](https://auctions.yahoo.co.jp/jp/auction/s1255179651) ¥6,800（入札0） 即決¥9,800 終了12/31 23:26 目立った傷や汚れなし・個人
-- **Billy Bang** — [Billy Bang Quintet - Invitation - Soul Note ■](https://auctions.yahoo.co.jp/jp/auction/e1031146218) ¥2,500（定額） 終了12/31 10:27 中古・個人
-- **Bill Dixon** — [Bill Dixon - Son Of Sisyphus - Soul Note ■](https://auctions.yahoo.co.jp/jp/auction/l1218832471) ¥8,800（定額） 終了12/31 10:22 中古・個人
+- **Billy Bang** — [US盤LP●フリージャズ・オーケストラ●Billy Bang/ビリー バング「OUTLINE No.12」Butch Morris,David Murray(CELLULOID)](https://auctions.yahoo.co.jp/jp/auction/k1247852390) ¥2,000（入札0） 終了01/02 21:41 未使用に近い・個人
+- **Billy Bang** — [伊オリジナル盤【Billy Bang】Rainbow Gladiator (Soul Note SN 1016)](https://auctions.yahoo.co.jp/jp/auction/o1252328787) ¥1,800（入札0） 終了01/02 21:42 目立った傷や汚れなし・個人
+- **Billy Bang** — [【美盤・伊原盤】Billy Bang Quintet / Invitation / LP Soul Note SN 1036 ビリー・バング チャールズ テイラー フリージャズ オリジナル](https://auctions.yahoo.co.jp/jp/auction/r1255587267) ¥2,500（入札0） 即決¥3,000 終了01/04 23:17 目立った傷や汚れなし・個人
+- **Billy Bang** — [帯シュリンク(LP) BILLY BANG [アウトラインNO.12] ビリー・バング/Frank Lowe/Sunny Murray/ニューヨークの超先鋭レーベル/’83/25AP 2756](https://auctions.yahoo.co.jp/jp/auction/q1183550429) ¥1,400（定額） 終了01/03 22:27 目立った傷や汚れなし・個人
+- **Billy Bang** — [Jazz soul record ジャズ ソウル レコード BILLY BANG / RAINBOW GLADIATOR 1981](https://auctions.yahoo.co.jp/jp/auction/r1111687613) ¥1,000（入札0） 終了12/31 22:08 やや傷や汚れあり・個人
+- **Billy Bang** — [イタリア盤★The Fire From Within / ビリー・バング（Billy Bang Sextet）★LP](https://auctions.yahoo.co.jp/jp/auction/c1228678000) ¥3,200（入札0） 終了01/03 22:59 目立った傷や汚れなし・個人
+- **Billy Bang** — [【オリジナル】 BILLY BANG / DUO / ビリーバング / ANIMA / JOHN LINDBERG / SPIRITUAL / FREE JAZZ](https://auctions.yahoo.co.jp/jp/auction/k1229107665) ¥2,500（入札0） 即決¥3,000 終了12/31 21:27 やや傷や汚れあり・個人
+- **Billy Bang** — [イタリア盤★Invitation / ビリー・バング（Billy Bang Quintet）★LP](https://auctions.yahoo.co.jp/jp/auction/c1228677055) ¥2,500（入札0） 終了01/03 22:59 目立った傷や汚れなし・個人
+- **Billy Bang** — [イタリア盤★Rainbow Gladiator / ビリー・バング（Billy Bang Quintet）★LP](https://auctions.yahoo.co.jp/jp/auction/h1229419301) ¥3,000（入札0） 終了01/03 22:17 目立った傷や汚れなし・個人
+- **Billy Bang** — [Billy Bang / Distinction Without A Difference / オリジナル盤 hatHat Violin solo](https://auctions.yahoo.co.jp/jp/auction/b1217038250) ¥3,600（入札0） 終了01/04 21:46 目立った傷や汚れなし・個人
+- **Billy Bang** — [◆ STRING TRIO OF NEW YORK - BILLY BANG / Natural Balance ◆ Black Saint BSR 0098 (Italy) ◆](https://auctions.yahoo.co.jp/jp/auction/v1114484159) ¥1,800（入札0） 終了12/31 22:17 やや傷や汚れあり・個人
+- **Billy Bang** — [Billy Bang / Outline No.12 LPレコード ビリー・バング 1983年国内盤](https://auctions.yahoo.co.jp/jp/auction/e1249977756) ¥6,000（定額） 終了01/06 00:10 目立った傷や汚れなし・個人
+- **Billy Bang** — [◆ BILLY BANG / STRING TRIO OF NEW YORK / Common Goal ◆ Black Saint BSR-0058 (Italy) ◆](https://auctions.yahoo.co.jp/jp/auction/t1166243530) ¥2,800（入札0） 終了12/31 22:03 未使用に近い・個人
+- **Billy Bang** — [Billy Bang Quintet - Invitation - Soul Note ■](https://auctions.yahoo.co.jp/jp/auction/e1031146218) ¥2,500（定額） 終了01/07 10:27 中古・個人
+- **Billy Bang** — [William Parker,Billy Bang,Hamid Drake,ヴァイオリントリオ、静寂。](https://auctions.yahoo.co.jp/jp/auction/l1238644594) ¥1,700（入札0） 終了01/02 20:06 目立った傷や汚れなし・個人
+- **Billy Bang** — [ビリー・バング (Billy Bang) アウトライン No.12 国内盤LP CS 25AP 2756 STEREO 帯無し](https://auctions.yahoo.co.jp/jp/auction/j1189458282) ¥1,250（入札0） 終了01/01 21:38 目立った傷や汚れなし・個人
+- **Billy Bang** — [Billy Bang - Distinction Without A Difference Hat Hut AVANT](https://auctions.yahoo.co.jp/jp/auction/h1209794559) ¥3,800（入札0） 終了01/02 19:32 目立った傷や汚れなし・個人
+- **Billy Bang** — [Billy Bang Quintet - Rainbow Gladiator AVANT](https://auctions.yahoo.co.jp/jp/auction/q1059129313) ¥2,500（入札0） 終了01/01 19:28 目立った傷や汚れなし・個人
+- **Billy Bang** — [◆ BILLY BANG / Outline No.12 ◆ Celluloid CELL 5004 ◆ V](https://auctions.yahoo.co.jp/jp/auction/w1114990312) ¥1,800（入札0） 終了12/31 22:30 未使用に近い・個人
+- **Billy Bang** — [見本盤 ビリー・バンバン BILLY Bang Bang 白い風とすずらん c/w 海 EP 菅原孝 菅原進 小谷充 アン真理子 アン・真理子 浜口庫之助](https://auctions.yahoo.co.jp/jp/auction/g1100023254) ¥500（入札0） 終了01/01 21:25 やや傷や汚れあり・個人
+- **Billy Bang** — [【USオリジナル】Billy Bang Sextet feat.Frank Lowe / Sweet Space (Anima 12741) ビリー・バング / フリージャズ / ロフトジャズ / LP](https://auctions.yahoo.co.jp/jp/auction/s1255179651) ¥6,800（入札0） 即決¥9,800 終了12/31 23:26 目立った傷や汚れなし・個人
 - **Bill Dixon** — [伊 Soul Note オリジナル Bill Dixon ／In Italy - Volume Two SN 1011](https://auctions.yahoo.co.jp/jp/auction/b1243421522) ¥3,800（定額） 終了01/05 21:09 やや傷や汚れあり・個人
 - **Bill Dixon** — [【仏盤LP】アーチー・シェップ / ARCHIE SHEPP / BILL DIXON PEACE / BYG 529 101](https://auctions.yahoo.co.jp/jp/auction/t1218481689) ¥5,500（入札0） 終了12/31 22:21 目立った傷や汚れなし・個人
 - **Bill Dixon** — [伊 Soul Note オリジナル Bill Dixon ／In Italy - Volume One SN 1008](https://auctions.yahoo.co.jp/jp/auction/k1243428576) ¥3,800（定額） 終了01/05 21:10 やや傷や汚れあり・個人
 - **Bill Dixon** — [ARCHIE SHEPP - BILL DIXON / PEACE (BYG)](https://auctions.yahoo.co.jp/jp/auction/q1135922724) ¥4,800（定額） 終了12/31 21:07 やや傷や汚れあり・個人
 - **Bill Dixon** — [伊LP Bill Dixon In Italy - Volume One SN1008 Soul Note 未開封 /00260](https://auctions.yahoo.co.jp/jp/auction/h1200316215) ¥4,546（定額） 終了01/06 02:32 やや傷や汚れあり・ストア
-- **Bill Dixon** — [The Bill Dixon Archie Shepp Quartet - S/T - Savoy ■](https://auctions.yahoo.co.jp/jp/auction/g1111976002) ¥5,800（定額） 終了12/31 10:26 中古・個人
 - **Bill Dixon** — [Bill Dixon ビル・ディクソン - In Italy - Volume One 限定再発アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/l1080867199) ¥4,980（定額） 終了01/01 00:40 未使用・個人
 - **Bill Dixon** — [LP 美品 激情と静寂を繰り返し圧倒的な集団即興演奏を繰り広げるBN4000番台代表するフリー傑作 Bill Dixon(tp) CECIL TAYLOR/CONQUISTADOR!](https://auctions.yahoo.co.jp/jp/auction/l1226636647) ¥5,999（定額） 終了01/04 07:30 目立った傷や汚れなし・個人
 - **Bill Dixon** — [Archie Shepp-Bill Dixon Quartet - S/T Savoy あずき](https://auctions.yahoo.co.jp/jp/auction/b477535589) ¥11,800（入札0） 終了01/02 19:33 目立った傷や汚れなし・個人
-- **Bill Dixon** — [LP Archie Shepp, Bill Dixon Archie Shepp-bill Dixon Quartet MG12178 SAVOY](https://auctions.yahoo.co.jp/jp/auction/u1248335394) ¥24,178（定額） 終了12/31 02:57 やや傷や汚れあり・ストア
 - **Bill Dixon** — [米2LP Bill Dixon , Cecil Taylor Duets 1992 TPR241 Triple Point Records 未開封 /00660](https://auctions.yahoo.co.jp/jp/auction/e1187345386) ¥18,412（定額） 終了01/02 04:03 やや傷や汚れあり・ストア
 - **Bill Dixon** — [Bill Dixon ビル・ディクソン / Cecil Taylor セシル・テイラー - Duets 1992 665枚厳密制限限定二枚組アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/o1080868010) ¥24,980（定額） 終了01/04 00:10 未使用・個人
+- **Big City Orchestra** — [LP Big City Orchestra (2) Love Film Greats SIT60057 Fanfare](https://auctions.yahoo.co.jp/jp/auction/x1252700615) ¥713（定額） 終了01/05 05:44 やや傷や汚れあり・ストア
+- **Big City Orchestra** — [LP Big City Orchestra Western Film Greats SIT60060 FANFARE RECORDS](https://auctions.yahoo.co.jp/jp/auction/w1252705028) ¥748（定額） 終了01/05 12:28 やや傷や汚れあり・ストア
+- **Bassari** — [LP Orchestre Abass Orchestre Abass (De Bassari Togo) AADE010 Analog Africa 未開封 /00400](https://auctions.yahoo.co.jp/jp/auction/v1227466272) ¥5,737（定額） 終了01/01 13:14 未使用・ストア
+- **Asmus Tietchens** — [[LP] Asmus Tietchens - Stupor Mundi 美品, Discos Esplendor Geometrico, 90年, ノイズ, Abstract, Experimental, Industrial](https://auctions.yahoo.co.jp/jp/auction/h1241460389) ¥4,700（入札0） 終了01/02 22:48 目立った傷や汚れなし・個人
+- **Asmus Tietchens** — [ASMUS TIETCHENS/NOTTURNO●LP Limited Edition, Numbered](https://auctions.yahoo.co.jp/jp/auction/h1229197284) ¥8,800（定額） 終了12/31 23:18 やや傷や汚れあり・個人
+- **Asmus Tietchens** — [欧LP Dieter Moebius Solo Works Compiled By Asmus Tietchens (Kollektion BB422 Bureau B /00260](https://auctions.yahoo.co.jp/jp/auction/b1181876835) ¥5,216（定額） 終了01/01 16:59 未使用・ストア
 - **Andrzej Korzynski** — [Andrzej Korzynski アンジェイ・コジンスキー - Possession - Andrzej Zuawski's Motion Picture 限定リマスター再発アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/w1246519380) ¥8,480（定額） 終了01/03 00:38 未使用・個人
 - **Andrzej Korzynski** — [Andrzej Korzynski アンジェイ・コジンスキー Trzecia Czesc Nocy (Third Part Of The Night) 限定再発10インチ・アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/t1137026575) ¥8,480（定額） 終了01/02 00:56 未使用・個人
-- **Andrea Centazzo** — [LP★ELEKTRIKTUS / ELECTRONIC MIND WAVES (実験電子音楽,電子プログレ/ELECTRONIC/ANDREA CENTAZZO/ITALY ORIG イタリア・オリジナル盤!)](https://auctions.yahoo.co.jp/jp/auction/u1173181112) ¥25,000（入札0） 終了12/30 22:44 目立った傷や汚れなし・個人
+- **Andrea Centazzo** — [alvin curran / andrea centazzo / evan parker / real time / オリジナル 美盤 ictus0006 FreeJazz](https://auctions.yahoo.co.jp/jp/auction/s1228597261) ¥8,800（入札0） 終了01/04 21:55 やや傷や汚れあり・個人
+- **Andrea Centazzo** — [■即決 John Zorn Andrea Centazzo Eugene Chadbourne Tom Cora / Environment For Sextet ICTUSRE0004 FREE JAZZ 260319efj1](https://auctions.yahoo.co.jp/jp/auction/b1223305184) ¥7,900（定額） 終了12/31 22:04 目立った傷や汚れなし・個人
+- **Andrea Centazzo** — [Pierre Favre - Andrea Centazzo / Dialogues / オリジナル盤 ictus0004 drum percussion FreeJazz 美盤](https://auctions.yahoo.co.jp/jp/auction/c1232167998) ¥9,800（入札0） 終了01/04 21:47 目立った傷や汚れなし・個人
+- **Andrea Centazzo** — [andrea centazzo ＆ guido mazzon / Duetti Duets イタリアオリジナル盤 FreeJazz](https://auctions.yahoo.co.jp/jp/auction/q1190903361) ¥4,200（入札0） 終了01/04 21:53 やや傷や汚れあり・個人
+- **Andrea Centazzo** — [Pierre Favre, Andrea Centazzo - Dialogues AVANT](https://auctions.yahoo.co.jp/jp/auction/r1059924083) ¥4,800（入札0） 終了01/03 19:38 目立った傷や汚れなし・個人
+- **Andrea Centazzo** — [Andrea Centazzo / U.S.A. Concerts LP Ictus 0018 1978 Italy Original Free Improvisation Avant Garde Jazz](https://auctions.yahoo.co.jp/jp/auction/g1250565449) ¥5,800（定額） 終了01/04 22:25 やや傷や汚れあり・個人
+- **Andrea Centazzo** — [Rova Saxophone Quartet With Andrea Centazzo - The Bay AVANT](https://auctions.yahoo.co.jp/jp/auction/t735131166) ¥2,800（入札0） 終了01/06 19:38 目立った傷や汚れなし・個人
+- **Andrea Centazzo** — [伊LP Andrea Centazzo U.S.A. Concerts ICTUSRE0005 Ictus Records /00260](https://auctions.yahoo.co.jp/jp/auction/t1180010271) ¥5,747（定額） 終了01/01 18:15 未使用・ストア
+- **Andrea Centazzo** — [英LP Derek Bailey & Andrea CENTAZZO Drops ICTUSRE002LP ICTUS 未開封 /00260](https://auctions.yahoo.co.jp/jp/auction/o1203830559) ¥5,355（定額） 終了01/01 10:59 やや傷や汚れあり・ストア
+- **Andrea Centazzo** — [LP★ELEKTRIKTUS / ELECTRONIC MIND WAVES (実験電子音楽,電子プログレ/ELECTRONIC/ANDREA CENTAZZO/ITALY ORIG イタリア・オリジナル盤!)](https://auctions.yahoo.co.jp/jp/auction/u1173181112) ¥25,000（入札0） 終了01/06 22:44 目立った傷や汚れなし・個人
+- **Andrea Centazzo** — [３枚で送料無料３枚で送料無料【伊Ictus】Derek Bailey ・Andrea Centazzo/Drops](https://auctions.yahoo.co.jp/jp/auction/e386170272) ¥7,998（入札0） 終了01/04 22:52 目立った傷や汚れなし・個人
+- **Andrea Centazzo** — [伊LP Steve Lacy , Andrea Centazzo , Trio Live ICTUSRE0003 Ictus Records /00260](https://auctions.yahoo.co.jp/jp/auction/m1180014122) ¥5,375（定額） 終了01/01 08:59 未使用・ストア
+- **Andrea Centazzo** — [３枚で送料無料【伊Ictus】Steve Lacy-Andrea Centazzo/Clangs](https://auctions.yahoo.co.jp/jp/auction/b390489740) ¥9,498（入札0） 終了01/03 22:59 目立った傷や汚れなし・個人
+- **Andrea Centazzo** — [Derek Bailey デレク・ベイリー & Andrea Centazzo アンドレア・チェンタッツォ - Drops 限定リマスター再発アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/l1123602445) ¥6,480（定額） 終了01/04 00:12 未使用・個人
+- **Alvin Curran** — [Alvin Curran / The Works / Our Swimmer WELLE101 / 2021年再発](https://auctions.yahoo.co.jp/jp/auction/t1257428519) ¥3,800（入札0） 終了01/02 21:14 目立った傷や汚れなし・個人
+- **Alvin Curran** — [独LP Alvin Curran The Works WELLE101 Our Swimmer /00260](https://auctions.yahoo.co.jp/jp/auction/j1177013866) ¥5,053（定額） 終了01/05 18:49 未使用・ストア
+- **Alan Silva** — [【オリジナル】ALAN SILVA / LUNA SURFACE / FRANCE盤 / BYG / SPIRITUAL JAZZ / STRATA / ARCHIE SHEPP / GRACHAN MONCUR III](https://auctions.yahoo.co.jp/jp/auction/m1203567776) ¥4,500（入札0） 即決¥5,000 終了12/31 21:32 目立った傷や汚れなし・個人
+- **Alan Silva** — [■スピリチュアル! CHIAROSCURO!★ALAN SILVA/SHOUT★送料無料(条件有り)多数出品中!★オリジナル名盤■](https://auctions.yahoo.co.jp/jp/auction/u1040123247) ¥3,080（入札0） 終了01/03 22:38 目立った傷や汚れなし・ストア
+- **Alan Silva** — [Center Of The World - Frank Wright - Alan Silva / Same (Center Of The World) Free Jazz](https://auctions.yahoo.co.jp/jp/auction/1191590059) ¥8,800（定額） 終了01/03 21:31 やや傷や汚れあり・個人
+- **Alan Silva** — [Alan Silva - The Shout 未開封 sealed AVANT](https://auctions.yahoo.co.jp/jp/auction/j1177236727) ¥5,800（入札0） 終了01/01 19:36 目立った傷や汚れなし・個人
+- **Alan Silva** — [米LP Alan Silva & His Celestrial Co Luna Surface 529312 BYG 未開封 /00260](https://auctions.yahoo.co.jp/jp/auction/k1187339486) ¥2,750（定額） 終了01/06 01:38 やや傷や汚れあり・ストア
+- **Alan Silva** — [【Po Torch】Schlippenbach Quartett / Das Hohe Lied (evan parker,paul lovens,alan silva](https://auctions.yahoo.co.jp/jp/auction/1243165642) ¥12,800（定額） 終了12/31 23:24 目立った傷や汚れなし・個人
+- **Alan Silva** — [Burton Greene / Alan Silva - The Ongoing Strings Hat Hut AVANT](https://auctions.yahoo.co.jp/jp/auction/w1209770401) ¥5,800（入札0） 終了01/02 19:32 目立った傷や汚れなし・個人
+- **Alan Silva** — [◎希少帯付き DG / Sunny Murray / 前衛ドラムの芸術 / ESP-Disk' / 1967年JPオリジナル free jazz Byard Lancaster Alan Silva](https://auctions.yahoo.co.jp/jp/auction/o1212157999) ¥12,800（入札0） 終了01/02 22:48 傷や汚れあり・個人
+- **Alan Silva** — [NM！SMJ-7461！美盤LP！サニー・マレー Sunny Murray 前衛ドラムの芸術 Victor 初期 ESP BYARD LANCASTER ALAN SILVA FREE JAZZ 1967 JAPAN](https://auctions.yahoo.co.jp/jp/auction/r1249871647) ¥5,800（入札0） 終了01/02 21:13 目立った傷や汚れなし・個人
+- **Alan Silva** — [３枚で送料無料【仏America】Dave Burrell/After Love (Roscoe Mitchell, Alan Silva, Don Moye, etc)](https://auctions.yahoo.co.jp/jp/auction/v755378209) ¥5,498（入札0） 終了12/31 22:49 目立った傷や汚れなし・個人
+- **Alan Silva** — [JAZZ LP/FRANCE ORIG./美盤/Bobby Few - More Or Less Few/Alan Silva・Muhammad Ali/C-00508](https://auctions.yahoo.co.jp/jp/auction/c1182599118) ¥9,800（入札0） 終了01/01 21:40 目立った傷や汚れなし・個人
+- **Alan Silva** — [３枚で送料無料【仏Center of The World/Sun】Bobby Few, Alan Silva, Frank Wright/Few, Silva, Wright Solos et Duets](https://auctions.yahoo.co.jp/jp/auction/p763033039) ¥14,998（入札0） 終了01/02 22:56 目立った傷や汚れなし・個人
+- **Akio Suzuki** — [Akio Suzuki 鈴木昭男 - Zeitstudie ダウンロード・コード付限定リマスター再発アナログ・レコード](https://auctions.yahoo.co.jp/jp/auction/r1185745541) ¥8,480（定額） 終了01/05 00:50 未使用・個人

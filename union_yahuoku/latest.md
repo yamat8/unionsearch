@@ -2,11 +2,17 @@
 
 2026-12-31 時点。ヤフオクの「レコード」カテゴリで、sheyeye リストのアーティスト名を少しずつ検索しています（1回 200組、毎日13時・21時ごろ。リストの 2,412組をひととおり確認済み）。価格・入札数はそのアーティストを最後に確認したときのものです。
 
-いま出品中の一致 298点 → [一覧](matches.md) ・ 同じアーティストの別タイトル 1,232点（今日の新着 22点）→ [新着順の一覧](same_artist.md)
+いま出品中の一致 330点 → [一覧](matches.md) ・ 同じアーティストの別タイトル 1,435点（今日の新着 87点）→ [新着順の一覧](same_artist.md)
 
 
 ## 2026-12-31
 
+- **Julverne** / Coulonneux — [JULVERNE / COULONNEUX (オリジナル盤)](https://auctions.yahoo.co.jp/jp/auction/f1258401383) ¥14,135（定額） 終了01/07 16:48 ストア
+- **Michael Gregory Jackson** / Clarity — [Michael Gregory Jackson / Clarity LP レコード MJ-1000](https://auctions.yahoo.co.jp/jp/auction/e1258298031) ¥5,500（定額） 終了01/06 18:18 個人
+- **Vytas Brenner** / La Ofrenda De Vytas — [Ofrenda Con Vytas Brenner / En Vivo / Discomoda DCM-993 / 77年ベネズエラ盤 2LP](https://auctions.yahoo.co.jp/jp/auction/j1257887658) ¥3,500（定額） 終了01/02 21:00 個人（要確認）
+- **Vytas Brenner** / La Ofrenda De Vytas — [RARE ORIGINAL Ofrenda - Vytas Brenner Jayeche Discomoda DCM 955 Venezuela 1975 Latin Prog Rock jazz fusion](https://auctions.yahoo.co.jp/jp/auction/t1246388345) ¥15,000（入札0） 終了01/04 22:31 個人（要確認）
+- **Vytas Brenner** / La Ofrenda De Vytas — [RARE Ofrenda Con Vytas Brenner En Vivo ×2 LP Discomoda LP-993 Venezuela 1977 Electronic Rock Latin fusion](https://auctions.yahoo.co.jp/jp/auction/v1246407013) ¥6,000（入札0） 終了01/04 22:31 個人（要確認）
+- **Alvin Lucier** / Music On A Long Thin Wire — [ALVIN LUCIER MUSIC ON A LONG THIN WIRE LP](https://auctions.yahoo.co.jp/jp/auction/j1237371356) ¥30,000（入札0） 終了01/01 12:50 個人
 - **Ron Kuivila** / Fidelity — [Ron Kuivila Fidelity 1984 Vinyl LP Lovely Music VR 1722 Experimental Sound Art 海外 即決](https://auctions.yahoo.co.jp/jp/auction/l1258103224) ¥23,619（定額） 終了01/04 01:57 ストア
 - **Workshop De Lyon** / Musique Basalte — [LP,WORKSHOP DE LYON MUSIQUE BASALTE 輸入盤](https://auctions.yahoo.co.jp/jp/auction/t1258152024) ¥2,500（入札0） 終了01/05 22:58 個人
 - **Tracks** / Tracks Tracks Tracks — [PINK / DAYDREAM TRACKS 20・3H-293 ［レコード/record/LP］](https://auctions.yahoo.co.jp/jp/auction/p1246189781) ¥880（入札0） 終了12/31 21:43 ストア（要確認）
@@ -313,9 +319,3 @@
 - **Remy Couvez** / Paysages Interieurs Vielle a Roue — [【コピス吉祥寺】REMY COUVEZ/PAYSAGES INTeRIEURS (VIELLE a ROUE)(1383)](https://auctions.yahoo.co.jp/jp/auction/j1212739031) ¥7,700（定額） 終了12/30 05:05 ストア
 - **Beverly Glenn-Copeland** / ...Keyboard Fantasies... — [【HMV渋谷】BEVERLY GLENN-COPELAND/KEYBOARD FANTASIES(ICE011)](https://auctions.yahoo.co.jp/jp/auction/e1244074497) ¥8,800（定額） 終了12/31 15:47 ストア
 - **Louis Sclavis** / Chine — [■STRANGE AVANT GARDE JAZZ★LOUIS SCLAVIS/CHINE★1987 PARIS ORIGINAL★送料無料(条件有り)■](https://auctions.yahoo.co.jp/jp/auction/q1222018720) ¥5,280（入札0） 終了12/28 22:32 ストア
-- **里国隆** / 奄美の哭きうた — [【LP盤】奄美の哭きうた 里国隆 歌謡曲 ニューミュージック](https://auctions.yahoo.co.jp/jp/auction/m1247397594) ¥14,826（入札0） 終了12/28 22:14 ストア
-- **里国隆** / 奄美の哭きうた — [奄美の哭きうた 里国隆 LP アナログレコード 帯付き 再発盤 Record Store Day限定盤 新品未使用 青葉市子](https://auctions.yahoo.co.jp/jp/auction/s1229567814) ¥12,000（入札0） 終了12/27 21:54 個人
-- **里国隆** / 奄美の哭きうた — [和物LP★奄美の盲目の唄者★里国隆 / 奄美の哭きうた★帯付き・ライナー有★テイチク / BH1527★盤はほぼ新品同様★](https://auctions.yahoo.co.jp/jp/auction/c1133752089) ¥88,000（定額） 終了01/02 19:50 個人
-- **Oriental Wind** / Life Road — [★即決 FUSION Oriental Wind / Life Road Wk30263 esj3432 独オリジナル](https://auctions.yahoo.co.jp/jp/auction/h1181714091) ¥9,800（定額） 終了12/27 22:49 個人
-- **Carioca & Convidados** / Luar Do Sertao — [BRA盤82年オリジ！レア！Independente！Ze Eduardo Nazario参加！Carioca & Convidados/Luar Do Sertao](https://auctions.yahoo.co.jp/jp/auction/k1220213527) ¥14,400（入札0） 即決¥18,000 終了12/27 21:03 個人
-- **Rava** / String Band — [【オリジナル】ENRICO RAVA / STRING BAND / SOUL NOTE / DON CHERRY, CODONAにも通じるEXOTIC JAZZ傑作 / NANA VASCONCELOS / ECM](https://auctions.yahoo.co.jp/jp/auction/v1257526967) ¥6,500（入札0） 即決¥7,000 終了12/27 21:47 個人

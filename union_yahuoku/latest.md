@@ -1,12 +1,14 @@
 # sheyeye × ヤフオク 新着の履歴
 
-2027-01-01 時点。ヤフオクの「レコード」カテゴリで、sheyeye リストのアーティスト名を少しずつ検索しています（1回 200組、毎日13時・21時ごろ。リストの 2,412組をひととおり確認済み）。価格・入札数はそのアーティストを最後に確認したときのものです。
+2027-01-01 時点。ヤフオクの「レコード」カテゴリで、sheyeye リストのアーティスト名を少しずつ検索しています（1回 200組、毎日13時・21時ごろ。リストの 2,415組をひととおり確認済み）。価格・入札数はそのアーティストを最後に確認したときのものです。
 
-いま出品中の一致 269点 → [一覧](matches.md) ・ 同じアーティストの別タイトル 1,260点（今日の新着 15点）→ [新着順の一覧](same_artist.md)
+いま出品中の一致 276点 → [一覧](matches.md) ・ 同じアーティストの別タイトル 1,489点（今日の新着 36点）→ [新着順の一覧](same_artist.md)
 
 
 ## 2027-01-01
 
+- **Arica** / Heaven — [■詳細有 瞑想エスノグルーヴ呪術的★ARICA/Heaven★チリ精神世界 サイケ スピリチュアルジャズ★JustSunshineOriginal★送料無料条件有■](https://auctions.yahoo.co.jp/jp/auction/1258284153) ¥16,500（入札0） 終了01/06 22:04 ストア
+- **Michael Bundt** / Electri City — [[LP] Michael Bundt ミハエル・ブント Electri City エレクトリ・シティ 83年, Electro, Synth-pop, Experimental](https://auctions.yahoo.co.jp/jp/auction/k1253869290) ¥6,700（入札0） 終了01/02 22:53 個人
 - **Jan Steele / John Cage** / Voices And Instruments — [【輸入盤】Jan Steele / John Cage Voices And Instruments ヤン・スティール / ジョン・ケージ 未CD化 ブライアン・イーノ](https://auctions.yahoo.co.jp/jp/auction/j1258224368) ¥4,900（入札2） 終了01/05 22:56 個人
 
 ## 2026-12-31
@@ -320,5 +322,3 @@
 - **Harry Partch** / From The Music Of Harry Partch — [■詳細有 微細うねり圧倒的な没入感★JOHN CAGE/HARRY PARTCH★MONO1978 NEW WORLD Original★送料無料条件有■](https://auctions.yahoo.co.jp/jp/auction/d1254051286) ¥6,380（入札0） 終了12/29 22:07 ストア（要確認）
 - **Linda / Dakpa** / Banda Polyphony — [Linda (30) / Dakpa (2) Banda Polyphony](https://auctions.yahoo.co.jp/jp/auction/c1216316796) ¥3,500（入札0） 終了01/01 19:17 個人
 - **Ephat Mujuru** / The Spirit Of The People — [新品！2021年 USプレスLP！Ephat Mujuru & The Spirit Of The People / Mbavaira【Awesome Tapes From Africa / ATFA038】ムビラ アフリカ](https://auctions.yahoo.co.jp/jp/auction/d1199954746) ¥3,280（入札0） 終了12/27 22:18 個人
-- **Remy Couvez** / Paysages Interieurs Vielle a Roue — [【コピス吉祥寺】REMY COUVEZ/PAYSAGES INTeRIEURS (VIELLE a ROUE)(1383)](https://auctions.yahoo.co.jp/jp/auction/j1212739031) ¥7,700（定額） 終了12/30 05:05 ストア
-- **Beverly Glenn-Copeland** / ...Keyboard Fantasies... — [【HMV渋谷】BEVERLY GLENN-COPELAND/KEYBOARD FANTASIES(ICE011)](https://auctions.yahoo.co.jp/jp/auction/e1244074497) ¥8,800（定額） 終了12/31 15:47 ストア

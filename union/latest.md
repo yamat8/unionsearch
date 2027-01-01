@@ -1,9 +1,20 @@
 # sheyeye × diskunion 新着の履歴
 
-最終実行: 2026-12-31（毎日13時・21時ごろ）。いま販売中 121点 → [一覧](matches.md)
+最終実行: 2027-01-01（毎日13時・21時ごろ）。いま販売中 123点 → [一覧](matches.md)
 
-同じアーティストの別タイトル: 今回の新着 52点 → [新着順の一覧](same_artist.md)
+同じアーティストの別タイトル: 今回の新着 46点 → [新着順の一覧](same_artist.md)
 
+2027-01-01: sheyeye リストに 4点を追加しました。
+
+
+## 2027-01-01
+
+- **John Lurie** / Down By Law — [DOWN BY LAW](https://diskunion.net/used/detail/1002548349) 盤質B ¥5,750より 在庫2点（在庫+1）
+- **伊平たけ** / しかたなしの極楽 — [しかたなしの極楽](https://diskunion.net/used/detail/1006555487) 盤質B ¥6,750より 在庫3点（在庫+1）
+- **D-Day** / Grape Iris — [GRAPE IRIS](https://diskunion.net/used/detail/1002706819) 盤質B ¥4,150より 在庫5点（在庫+2）
+- **Deben Bhattacharya** / Music From The Far North — [MUSIC FROM THE FAR NORTH](https://diskunion.net/used/detail/1002538271) 盤質B ¥880より 在庫1点（新規）
+- **Folke Rabe / Bo Anders Persson** / Was?? / Proteinimperialism — [WAS?? / PROTEINIMPERIALISM](https://diskunion.net/used/detail/1002652225) 盤質B ¥7,850より 在庫1点（新規）
+- **John Greaves + Peter Blegvad + Lisa Herman** / Kew. Rhone. — [KEW.RHONE](https://diskunion.net/used/detail/1007365892) 盤質B ¥3,250より 在庫1点（新規）
 
 ## 2026-12-31
 

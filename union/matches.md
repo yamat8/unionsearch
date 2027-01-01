@@ -1,11 +1,14 @@
-# sheyeye × diskunion いま販売中の中古盤（121点）
+# sheyeye × diskunion いま販売中の中古盤（123点）
 
-2026-12-31 時点。sheyeye リスト 3,675点（V.A.を除く 3,151タイトル）のうち 110タイトルが diskunion で中古販売中です。確実 104点・要確認 17点。新しく見つかった順。
+2027-01-01 時点。sheyeye リスト 3,679点（V.A.を除く 3,155タイトル）のうち 112タイトルが diskunion で中古販売中です。確実 107点・要確認 16点。新しく見つかった順。
 
 [新着の履歴](latest.md) ・ [CSV](matches.csv) ・ [同じアーティストの別タイトル（新着順）](same_artist.md)
 
 | 初出 | 確度 | リストの名前 | diskunionの表記 | 盤質 | 在庫 | 中古価格 |
 |---|---|---|---|---|---|---|
+| 2027-01-01 | 確実 | **Deben Bhattacharya**<br>Music From The Far North | [MUSIC FROM THE FAR NORTH](https://diskunion.net/used/detail/1002538271)<br>DEBEN BHATTACHARYA / デベン・バッタチャリヤ | B | 1点 | ¥880より |
+| 2027-01-01 | 確実 | **Folke Rabe / Bo Anders Persson**<br>Was?? / Proteinimperialism | [WAS?? / PROTEINIMPERIALISM](https://diskunion.net/used/detail/1002652225)<br>FOLKE RABE / BO ANDERS PERSSON | B | 1点 | ¥7,850より |
+| 2027-01-01 | 確実 | **John Greaves + Peter Blegvad + Lisa Herman**<br>Kew. Rhone. | [KEW.RHONE](https://diskunion.net/used/detail/1007365892)<br>PETER BLEGVAD/JOHN GREAVES / ピーター・ブレグヴァド&ジョン・グリーヴス | B | 1点 | ¥3,250より |
 | 2026-12-31 | 確実 | **Annette Peacock**<br>Sky-skating | [SKY SKATING](https://diskunion.net/used/detail/1002891884)<br>ANNETTE PEACOCK / アネット・ピーコック | B+ | 1点 | ¥7,850より |
 | 2026-12-31 | 確実 | **Areski et Brigitte Fontaine**<br>Je Ne Connais Pas Cet Homme | [JE NE CONNAIS PAS CET HOMME](https://diskunion.net/used/detail/1000372155)<br>BRIGITTE FONTAINE / ブリジット・フォンテーヌ | B | 1点 | ¥2,650より |
 | 2026-12-31 | 要確認 | **David Toop / Max Eastley**<br>New And Rediscovered Musical Instruments | [NEW AND REDISCOVERED](https://diskunion.net/used/detail/1005015024)<br>MAX EASTLEY / DAVID TOOP | B | 1点 | ¥4,650より |
@@ -49,7 +52,6 @@
 | 2026-12-14 | 確実 | **Francis Bebey**<br>Ballades Africaines | [BALLADES AFRICAINES](https://diskunion.net/used/detail/1006803007)<br>FRANCIS BEBEY | B+ | 1点 | ¥19,850より |
 | 2026-12-14 | 確実 | **Interior**<br>Interior | [INTERIOR](https://diskunion.net/used/detail/1006847814)<br>INTERIOR | B+ | 1点 | ¥5,450より |
 | 2026-12-14 | 確実 | **King Zerand Orchestra**<br>King Zerand | [KING ZERAND](https://diskunion.net/used/detail/1007673034)<br>KING ZERAND ORCHESTRA | B | 1点 | ¥14,850より |
-| 2026-12-13 | 要確認 | **Anima**<br>Der Regt Mich Auf / A Controversy | [DER REGT MICH AUF](https://diskunion.net/used/detail/1005054255)<br>ANIMA / アニマ | B+ | 1点 | ¥14,850より |
 | 2026-12-13 | 確実 | **Aurora Moreno**<br>Aynadamar | [AYNADAMAR](https://diskunion.net/used/detail/1002892486)<br>AURORA MORENO / アウロラ・モレーノ | B | 1点 | ¥2,850より |
 | 2026-12-13 | 要確認 | **Wolfgang Dauner Group**<br>This Is Wolfgang Dauner | [WOLFGANG DAUNER / EBERHARD WEBER / JURGEN KARG / FRED BRACEFUL](https://diskunion.net/used/detail/1002606576)<br>WOLFGANG DAUNER / ウォルフガング・ダウナー | B | 1点 | ¥12,850より |
 | 2026-12-10 | 確実 | **0.720 Aleacion**<br>0.720 Aleacion | [0.720 ALEACION](https://diskunion.net/used/detail/1003245032)<br>0.720 ALEACION | B | 1点 | ¥3,650より |
@@ -67,7 +69,7 @@
 | 2026-12-10 | 確実 | **Christopher Hobbs / John Adams / Gavin Bryars**<br>Ensemble Pieces | [ENSEMBLE PIECES](https://diskunion.net/used/detail/1002573115)<br>CHRISTOPHER HOBBS / クリストファー・ホブス | B+ | 1点 | ¥4,650より |
 | 2026-12-10 | 確実 | **Claudio Rocchi**<br>La Norma Del Cielo (Volo Magico N. 2) | [LA NORMA DEL CIELO](https://diskunion.net/used/detail/1006381953)<br>CLAUDIO ROCCHI / クラウディオ・ロッキ | B+ | 1点 | ¥13,850より |
 | 2026-12-10 | 確実 | **Conrad Schnitzler**<br>Con | [CON](https://diskunion.net/used/detail/1006614042)<br>CONRAD SCHNITZLER / コンラッド・シュニッツラー | B+ | 1点 | ¥32,850より |
-| 2026-12-10 | 確実 | **D-Day**<br>Grape Iris | [GRAPE IRIS](https://diskunion.net/used/detail/1002706819)<br>D-DAY / ディーデイ | B | 3点 | ¥5,750より |
+| 2026-12-10 | 確実 | **D-Day**<br>Grape Iris | [GRAPE IRIS](https://diskunion.net/used/detail/1002706819)<br>D-DAY / ディーデイ | B | 5点 | ¥4,150より |
 | 2026-12-10 | 確実 | **David Toop / Max Eastley**<br>New And Rediscovered Musical Instruments | [NEW AND REDISCOVERED MUSICAL INSTRUMENTS](https://diskunion.net/used/detail/1002564506)<br>MAX EASTLEY / DAVID TOOP | B | 1点 | ¥7,850より |
 | 2026-12-10 | 要確認 | **Don Cherry**<br>Organic Music Society | [ORGANIC MUSIC](https://diskunion.net/used/detail/1002916216)<br>DON CHERRY / ドン・チェリー | B | 1点 | ¥49,850より |
 | 2026-12-10 | 確実 | **Dorothy Carter**<br>Troubadour | [TROUBADOUR (LP)](https://diskunion.net/used/detail/1008874731)<br>DOROTHY CARTER / ドロシー・カーター | B | 1点 | ¥4,050より |
@@ -79,7 +81,7 @@
 | 2026-12-10 | 確実 | **Hans Otte**<br>Das Buch Der Klange / The Book Of Sounds | [DAS BUCH DER KLANGE / THE BOOK OF SOUNDS](https://diskunion.net/used/detail/1008106201)<br>HANS OTTE / ハンス・オッテ | B | 1点 | ¥3,650より |
 | 2026-12-10 | 確実 | **Izumi Kobayashi**<br>iK.i | [iK.i](https://diskunion.net/used/detail/1008895229)<br>IZUMI "Mimi" KOBAYASHI / 小林泉美 | B | 4点 | ¥1,700より |
 | 2026-12-10 | 要確認 | **Jan Steele / John Cage**<br>Voices And Instruments | [VOICES AND INSTRUMEN](https://diskunion.net/used/detail/1002554169)<br>JAN STEELE/JOHN CAGE | B | 1点 | ¥5,450より |
-| 2026-12-10 | 確実 | **John Lurie**<br>Down By Law | [DOWN BY LAW](https://diskunion.net/used/detail/1002548349)<br>JOHN LURIE / ジョン・ルーリー | B | 1点 | ¥7,450より |
+| 2026-12-10 | 確実 | **John Lurie**<br>Down By Law | [DOWN BY LAW](https://diskunion.net/used/detail/1002548349)<br>JOHN LURIE / ジョン・ルーリー | B | 2点 | ¥5,750より |
 | 2026-12-10 | 確実 | **Jordi Sabates**<br>Ocells Del Mes Enlla | [OCELLS DEL MES ENLLA](https://diskunion.net/used/detail/1007339544)<br>JORDI SABATES | B | 1点 | ¥12,850より |
 | 2026-12-10 | 確実 | **Kudsi Erguner + Xavier Bellenger**<br>Ney & Kena: Conference Des Roseaux | [NEY & KENA CONFERENCE DES ROSEAUX](https://diskunion.net/used/detail/1002594785)<br>KUDSI ERGUNER / クドシ・エルグネル | B | 1点 | ¥3,050より |
 | 2026-12-10 | 確実 | **L'atelier Populaire De Chanson**<br>Grain De Pave | [GRAIN DE PAVE](https://diskunion.net/used/detail/1009258277)<br>L' ATELIER POPULAIRE DE CHANSON | B | 1点 | ¥15,850より |
@@ -121,7 +123,7 @@
 | 2026-12-10 | 確実 | **V.A.**<br>Jamiila - Songs From A Somali City | [JAMIILA SONGS FROM A SOMALI CITY](https://diskunion.net/used/detail/1003181908)<br>VA / V.A | B | 1点 | ¥14,850より |
 | 2026-12-10 | 確実 | **Wha-Ha-Ha**<br>げたはいてこなくちゃ | [げたはいてこなくちゃ](https://diskunion.net/used/detail/1002716569)<br>WHA-HA-HA | B | 2点 | ¥2,250より |
 | 2026-12-10 | 確実 | **Wha-ha-ha**<br>死ぬ時は別 | [死ぬ時は別](https://diskunion.net/used/detail/1002716550)<br>WHA-HA-HA | B | 2点 | ¥1,500より |
-| 2026-12-10 | 確実 | **伊平たけ**<br>しかたなしの極楽 | [しかたなしの極楽](https://diskunion.net/used/detail/1006555487)<br>TAKE IHIRA / 伊平たけ | B | 2点 | ¥9,850より |
+| 2026-12-10 | 確実 | **伊平たけ**<br>しかたなしの極楽 | [しかたなしの極楽](https://diskunion.net/used/detail/1006555487)<br>TAKE IHIRA / 伊平たけ | B | 3点 | ¥6,750より |
 | 2026-12-10 | 確実 | **佐久間正英**<br>Lisa | [LISA](https://diskunion.net/used/detail/1003238959)<br>MASAHIDE SAKUMA / 佐久間正英 | B | 1点 | ¥3,650より |
 | 2026-12-10 | 要確認 | **宮下伸**<br>三十絃と打楽器のための「積」/ 三十絃独奏のための「メッセージ」 | [宮下秀冽: 三十絃と打楽器のための「積」 / 宮下伸: 三十絃独奏のための「メッセージ」](https://diskunion.net/used/detail/1002846013)<br>SHIN MIYASHITA / 宮下伸 | B | 2点 | ¥2,950より |
 | 2026-12-10 | 要確認 | **宮下伸**<br>驚異のサウンド - 三十絃の世界 | [三十絃の世界](https://diskunion.net/used/detail/1005201752)<br>SHIN MIYASHITA / 宮下伸 | B | 2点 | ¥1,100より |

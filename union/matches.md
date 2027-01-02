@@ -1,6 +1,6 @@
-# sheyeye × diskunion いま販売中の中古盤（123点）
+# sheyeye × diskunion いま販売中の中古盤（121点）
 
-2027-01-02 時点。sheyeye リスト 3,679点（V.A.を除く 3,155タイトル）のうち 112タイトルが diskunion で中古販売中です。確実 107点・要確認 16点。新しく見つかった順。
+2027-01-02 時点。sheyeye リスト 3,679点（V.A.を除く 3,155タイトル）のうち 110タイトルが diskunion で中古販売中です。確実 105点・要確認 16点。新しく見つかった順。
 
 [新着の履歴](latest.md) ・ [CSV](matches.csv) ・ [同じアーティストの別タイトル（新着順）](same_artist.md)
 
@@ -8,13 +8,11 @@
 |---|---|---|---|---|---|---|
 | 2027-01-01 | 確実 | **Deben Bhattacharya**<br>Music From The Far North | [MUSIC FROM THE FAR NORTH](https://diskunion.net/used/detail/1002538271)<br>DEBEN BHATTACHARYA / デベン・バッタチャリヤ | B | 1点 | ¥880より |
 | 2027-01-01 | 確実 | **Folke Rabe / Bo Anders Persson**<br>Was?? / Proteinimperialism | [WAS?? / PROTEINIMPERIALISM](https://diskunion.net/used/detail/1002652225)<br>FOLKE RABE / BO ANDERS PERSSON | B | 1点 | ¥7,850より |
-| 2027-01-01 | 確実 | **John Greaves + Peter Blegvad + Lisa Herman**<br>Kew. Rhone. | [KEW.RHONE](https://diskunion.net/used/detail/1007365892)<br>PETER BLEGVAD/JOHN GREAVES / ピーター・ブレグヴァド&ジョン・グリーヴス | B | 1点 | ¥3,250より |
 | 2026-12-31 | 確実 | **Annette Peacock**<br>Sky-skating | [SKY SKATING](https://diskunion.net/used/detail/1002891884)<br>ANNETTE PEACOCK / アネット・ピーコック | B+ | 1点 | ¥7,850より |
 | 2026-12-31 | 確実 | **Areski et Brigitte Fontaine**<br>Je Ne Connais Pas Cet Homme | [JE NE CONNAIS PAS CET HOMME](https://diskunion.net/used/detail/1000372155)<br>BRIGITTE FONTAINE / ブリジット・フォンテーヌ | B | 1点 | ¥2,650より |
 | 2026-12-31 | 要確認 | **David Toop / Max Eastley**<br>New And Rediscovered Musical Instruments | [NEW AND REDISCOVERED](https://diskunion.net/used/detail/1005015024)<br>MAX EASTLEY / DAVID TOOP | B | 1点 | ¥4,650より |
 | 2026-12-31 | 確実 | **Deux Filles**<br>Silence & Wisdom | [SILENCE & WISDOM](https://diskunion.net/used/detail/1002948986)<br>DEUX FILLES / ドゥ・フィーユ | B | 1点 | ¥26,850より |
 | 2026-12-31 | 確実 | **Harald Weiss**<br>Trommelgefluster | [TROMMELGEFLUSTER](https://diskunion.net/used/detail/1006231780)<br>HARALD WEISS | B | 1点 | ¥1,500より |
-| 2026-12-31 | 確実 | **Lindsay Cooper**<br>Rags | [RAGS](https://diskunion.net/used/detail/1002576126)<br>LINDSAY COOPER / リンジー・クーパー | B | 1点 | ¥1,900より |
 | 2026-12-31 | 確実 | **Lost Gringos**<br>Nippon Samba | [NIPPON SAMBA](https://diskunion.net/used/detail/1002603551)<br>LOST GRINGOS / ロスト・グリンゴス | B | 1点 | ¥6,750より |
 | 2026-12-31 | 確実 | **V.A.**<br>ビルマの竪琴 | [ビルマの竪琴](https://diskunion.net/used/detail/1002749450)<br>V.A. (世界の民族音楽シリーズ) | B | 1点 | ¥780より |
 | 2026-12-31 | 確実 | **佐久間正英**<br>Lisa | [LISA](https://diskunion.net/used/detail/1008496011)<br>MASAHIDE SAKUMA / 佐久間正英 | A | 1点 | ¥1,900より |

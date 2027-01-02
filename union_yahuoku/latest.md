@@ -1,9 +1,15 @@
 # sheyeye × ヤフオク 新着の履歴
 
-2027-01-01 時点。ヤフオクの「レコード」カテゴリで、sheyeye リストのアーティスト名を少しずつ検索しています（1回 200組、毎日13時・21時ごろ。リストの 2,415組をひととおり確認済み）。価格・入札数はそのアーティストを最後に確認したときのものです。
+2027-01-02 時点。ヤフオクの「レコード」カテゴリで、sheyeye リストのアーティスト名を少しずつ検索しています（1回 200組、毎日13時・21時ごろ。リストの 2,415組をひととおり確認済み）。価格・入札数はそのアーティストを最後に確認したときのものです。
 
-いま出品中の一致 276点 → [一覧](matches.md) ・ 同じアーティストの別タイトル 1,489点（今日の新着 36点）→ [新着順の一覧](same_artist.md)
+いま出品中の一致 257点 → [一覧](matches.md) ・ 同じアーティストの別タイトル 1,460点（今日の新着 22点）→ [新着順の一覧](same_artist.md)
 
+
+## 2027-01-02
+
+- **Nu Creative Methods** / Le Marchand De Calicots — [LP,NU CREATIVE METHODS LEMARCHAND DE CALICOT 輸入盤](https://auctions.yahoo.co.jp/jp/auction/c1245375050) ¥12,000（入札0） 終了01/06 22:30 個人（要確認）
+- **Hubert Bognermayr & Harald Zuschrader** / Erdenklang — [48200491;【Germany盤】Hubert Bognermayr & Harald Zuschrader / Erdenklang](https://auctions.yahoo.co.jp/jp/auction/g1258367942) ¥550（入札0） 終了01/07 22:21 ストア
+- **森下登喜彦** / 妖怪幻想 水木しげる — [妖怪幻想 水木しげる LPレコード 帯付 森下登喜彦 KVX-1039 LP 現状品](https://auctions.yahoo.co.jp/jp/auction/n1253097310) ¥5,000（入札0） 終了01/03 22:18 個人
 
 ## 2027-01-01
 
@@ -319,6 +325,3 @@
 - **Harry Partch** / The World Of Harry Partch — [LP Harry Partch World Of Harry Partch (180g) P751492 COLUMBIA 未開封](https://auctions.yahoo.co.jp/jp/auction/k1244958116) ¥2,827（定額） 終了12/31 10:05 ストア
 - **Harry Partch** / The World Of Harry Partch — [■即決 現代音楽 Harry Partch / the World of Harry Partch mq31227 av1673 米盤72年Quad-4chプレス ハリー・パーチ](https://auctions.yahoo.co.jp/jp/auction/g1130846122) ¥6,800（定額） 終了12/27 22:36 個人
 - **Harry Partch** / From The Music Of Harry Partch — [2discs LP Harry Partch Delusion Of The Fury - A Ritual Of Dream And Delusi P749311 Columbia Masterworks 未開封](https://auctions.yahoo.co.jp/jp/auction/l1249081051) ¥4,488（定額） 終了12/29 19:39 ストア（要確認）
-- **Harry Partch** / From The Music Of Harry Partch — [■詳細有 微細うねり圧倒的な没入感★JOHN CAGE/HARRY PARTCH★MONO1978 NEW WORLD Original★送料無料条件有■](https://auctions.yahoo.co.jp/jp/auction/d1254051286) ¥6,380（入札0） 終了12/29 22:07 ストア（要確認）
-- **Linda / Dakpa** / Banda Polyphony — [Linda (30) / Dakpa (2) Banda Polyphony](https://auctions.yahoo.co.jp/jp/auction/c1216316796) ¥3,500（入札0） 終了01/01 19:17 個人
-- **Ephat Mujuru** / The Spirit Of The People — [新品！2021年 USプレスLP！Ephat Mujuru & The Spirit Of The People / Mbavaira【Awesome Tapes From Africa / ATFA038】ムビラ アフリカ](https://auctions.yahoo.co.jp/jp/auction/d1199954746) ¥3,280（入札0） 終了12/27 22:18 個人

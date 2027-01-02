@@ -2,11 +2,13 @@
 
 2027-01-02 時点。ヤフオクの「レコード」カテゴリで、sheyeye リストのアーティスト名を少しずつ検索しています（1回 200組、毎日13時・21時ごろ。リストの 2,415組をひととおり確認済み）。価格・入札数はそのアーティストを最後に確認したときのものです。
 
-いま出品中の一致 257点 → [一覧](matches.md) ・ 同じアーティストの別タイトル 1,460点（今日の新着 22点）→ [新着順の一覧](same_artist.md)
+いま出品中の一致 270点 → [一覧](matches.md) ・ 同じアーティストの別タイトル 1,558点（今日の新着 38点）→ [新着順の一覧](same_artist.md)
 
 
 ## 2027-01-02
 
+- **皆川達夫** / 洋楽事始 サカラメンタ提要/隠れキリシタンのオラショ — [洋楽事始 2枚組LP サカラメンタ提要 隠れキリシタンのオラショ 皆川達夫 現地録音 土着信仰 呪術 グレゴリオ聖歌 海老沢有道 遠藤周作](https://auctions.yahoo.co.jp/jp/auction/n1257841234) ¥7,000（定額） 終了01/02 21:32 個人（要確認）
+- **Willem Breuker** / Twenty Minutes In The Life Of Bill Moons — [Willem Breuker - Twenty minutes in the life of Bill Moons◇Free Jazz Improvisation](https://auctions.yahoo.co.jp/jp/auction/q1214850733) ¥4,000（定額） 終了01/03 22:54 個人
 - **Nu Creative Methods** / Le Marchand De Calicots — [LP,NU CREATIVE METHODS LEMARCHAND DE CALICOT 輸入盤](https://auctions.yahoo.co.jp/jp/auction/c1245375050) ¥12,000（入札0） 終了01/06 22:30 個人（要確認）
 - **Hubert Bognermayr & Harald Zuschrader** / Erdenklang — [48200491;【Germany盤】Hubert Bognermayr & Harald Zuschrader / Erdenklang](https://auctions.yahoo.co.jp/jp/auction/g1258367942) ¥550（入札0） 終了01/07 22:21 ストア
 - **森下登喜彦** / 妖怪幻想 水木しげる — [妖怪幻想 水木しげる LPレコード 帯付 森下登喜彦 KVX-1039 LP 現状品](https://auctions.yahoo.co.jp/jp/auction/n1253097310) ¥5,000（入札0） 終了01/03 22:18 個人
@@ -323,5 +325,3 @@
 - **:zoviet-france:** / Gris — [:ZOVIET-FRANCE:(SOVIET-FRANCE)/GRIS●10inch](https://auctions.yahoo.co.jp/jp/auction/w1253838168) ¥8,800（定額） 終了12/30 20:46 個人
 - **Harry Partch** / From The Music Of Harry Partch — [LP US Orig ブックレット付 Harry Partch / Thirty Years Of Lyrical And Dramatic Music / 1962年 Gate 5](https://auctions.yahoo.co.jp/jp/auction/w1230853781) ¥38,000（入札0） 終了01/01 21:02 個人（要確認）
 - **Harry Partch** / The World Of Harry Partch — [LP Harry Partch World Of Harry Partch (180g) P751492 COLUMBIA 未開封](https://auctions.yahoo.co.jp/jp/auction/k1244958116) ¥2,827（定額） 終了12/31 10:05 ストア
-- **Harry Partch** / The World Of Harry Partch — [■即決 現代音楽 Harry Partch / the World of Harry Partch mq31227 av1673 米盤72年Quad-4chプレス ハリー・パーチ](https://auctions.yahoo.co.jp/jp/auction/g1130846122) ¥6,800（定額） 終了12/27 22:36 個人
-- **Harry Partch** / From The Music Of Harry Partch — [2discs LP Harry Partch Delusion Of The Fury - A Ritual Of Dream And Delusi P749311 Columbia Masterworks 未開封](https://auctions.yahoo.co.jp/jp/auction/l1249081051) ¥4,488（定額） 終了12/29 19:39 ストア（要確認）
